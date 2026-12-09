@@ -14,7 +14,7 @@ import DateDropdown from "@/components/forms/DateDropdown";
 
 function buildTimeSlots(startMins: number, endMins: number): string[] {
   const slots: string[] = [];
-  for (let mins = startMins; mins <= endMins; mins += 30) {
+  for (let mins = startMins; mins <= endMins; mins += 60) {
     const h = String(Math.floor(mins / 60)).padStart(2, "0");
     const m = String(mins % 60).padStart(2, "0");
     slots.push(`${h}:${m}`);
@@ -30,6 +30,7 @@ const TIME_SLOTS = buildTimeSlots(OPEN_MINS, CLOSE_MINS);
 // rule (applied below) is what actually restricts which of these are bookable.
 const PRIVATE_VIEWING_TIME_SLOTS = TIME_SLOTS;
 
+const TIME_WINDOWS = ["10:00 - 12:00", "15:00 - 17:00"] as const;
 const SHOWROOM_OPTIONS = ["DXB", "AUH", "Private Viewing"] as const;
 const PRIVATE_VIEWING_NOTICE_HOURS = 4;
 
@@ -46,7 +47,7 @@ function isSlotWithinNotice(
   referenceTime: number = Date.now()
 ): boolean {
   if (!date || !time) return false;
-  const slot = new Date(`${date}T${time}:00`);
+  const slot = new Date(`${date}T${time.split(" ")[0]}:00`);
   const earliestAllowed = new Date(referenceTime + noticeHours * 60 * 60 * 1000);
   return slot < earliestAllowed;
 }
@@ -96,10 +97,10 @@ type FormValues = z.infer<typeof schema>;
 function SectionHeader({ index, title }: { index: number; title: string }) {
   return (
     <div className="flex items-center gap-3 py-2">
-      <span className="flex items-start rounded-[12px] bg-mhero-black px-[9px] py-1 text-[11px] font-medium uppercase leading-[1.4] tracking-widest2 text-white">
+      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
         {index}
       </span>
-      <h3 className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-black">{title}</h3>
+      <h3 className="text-base font-semibold leading-[1.4] text-mhero-black">{title}</h3>
     </div>
   );
 }
@@ -167,6 +168,7 @@ export default function TestDriveForm() {
     handleSubmit,
     watch,
     setValue,
+    getValues,
     formState: { errors, isSubmitting },
     reset,
   } = useForm<FormValues>({
@@ -206,6 +208,16 @@ export default function TestDriveForm() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("date")) return;
+    const d = new Date();
+    d.setDate(d.getDate() + 1);
+    const ds = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    if (!getValues("date")) setValue("date", ds);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const detailsReady = !!(selectedShowroom && selectedDate && selectedTime);
   const isPrivateViewing = selectedShowroom === "Private Viewing";
   const visibleTimeSlots = isPrivateViewing ? PRIVATE_VIEWING_TIME_SLOTS : TIME_SLOTS;
   const slotDisabled = (t: string) =>
@@ -269,14 +281,18 @@ export default function TestDriveForm() {
       : null;
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-10" noValidate>
+    <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-10 bg-white p-6 shadow-[0_20px_60px_rgba(0,0,0,0.08)] sm:p-10 lg:p-14" noValidate>
       <SectionHeader index={1} title={dict.testDrive.chooseYourMhero} />
-      <div className="bg-mhero-primary px-4 py-3 text-sm text-mhero-black">
-        {locale === "ar"
+      <div className="flex items-center gap-3 border border-mhero-primary bg-mhero-primary/20 px-4 py-3 text-sm text-mhero-black">
+        <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5">
+          <circle cx="10" cy="10" r="8" />
+          <path d="M10 9v5M10 6.5v.01" strokeLinecap="round" />
+        </svg>
+        <span>{locale === "ar"
           ? "يرجى ملاحظة أن رخصة قيادة إماراتية سارية مطلوبة لتجربة القيادة."
-          : "Note that a valid UAE license is required for the test drive."}
+          : "Note that a valid UAE license is required for the test drive."}</span>
       </div>
-      <div className="grid gap-8 lg:grid-cols-[640px_1fr]">
+      <div className="grid gap-8 lg:grid-cols-2">
         <div className="relative aspect-square w-full self-start overflow-hidden bg-white">
           {selectedModel && (
             <Image
@@ -284,12 +300,13 @@ export default function TestDriveForm() {
               src={carImages[selectedModel.slug]}
               alt={selectedModel.name}
               fill
-              sizes="(min-width: 1024px) 640px, 100vw"
+              sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"
             />
           )}
         </div>
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-4">
+          <div className="grid grid-cols-2 gap-3">
           {models.map((m) => {
             const isActive = m.slug === selectedModelSlug;
             return (
@@ -300,22 +317,23 @@ export default function TestDriveForm() {
                   setValue("model", m.slug);
                   setValue("variant", m.variants[0]?.id ?? "");
                 }}
-                className={`flex items-center gap-4 border p-3 text-start transition-colors ${
-                  isActive ? "border-mhero-black" : "border-mhero-fog hover:border-mhero-black/40"
+                className={`flex flex-col border text-start transition-colors ${
+                  isActive ? "border-mhero-primary bg-mhero-primary/10" : "border-mhero-fog hover:border-mhero-black/40"
                 }`}
               >
-                <div className="relative h-20 w-20 shrink-0 overflow-hidden bg-mhero-fog">
-                  <Image src={carImages[m.slug]} alt={m.name} fill sizes="80px" className="object-cover" />
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+                  <Image src={carImages[m.slug]} alt={m.name} fill sizes="(min-width: 1024px) 20vw, 50vw" className="object-cover" />
                 </div>
-                <div className="flex flex-col gap-1">
-                  <p className="text-sm font-semibold leading-[1.4] text-mhero-black">{m.name}</p>
-                  <p className="text-sm text-mhero-steel">
+                <div className="flex flex-col gap-0.5 bg-mhero-fog/40 p-3">
+                  <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[2px] text-mhero-black">{m.name}</p>
+                  <p className="text-xs text-mhero-steel">
                     {dict.common.startingFrom} {formatCurrency(m.startingPrice, m.currency)}
                   </p>
                 </div>
               </button>
             );
           })}
+          </div>
           {selectedModel && selectedModel.variants.length > 0 && (
             <>
               <p className="text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
@@ -347,7 +365,8 @@ export default function TestDriveForm() {
       </div>
 
       <SectionHeader index={2} title={dict.testDrive.whenAndWhere} />
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2">
+        <div className="md:col-span-2">
         <FormField label={dict.testDrive.preferredShowroom} required error={errors.showroom?.message}>
           <ShowroomSelect
             value={selectedShowroom}
@@ -362,9 +381,10 @@ export default function TestDriveForm() {
                 setValue("time", "", { shouldValidate: true });
               }
             }}
-            placeholder="—"
+            placeholder={locale === "ar" ? "اختر المعرض" : "Select showroom"}
           />
         </FormField>
+        </div>
         <FormField label={dict.forms.preferredDate} required error={errors.date?.message}>
           <DateDropdown
             value={selectedDate}
@@ -377,15 +397,49 @@ export default function TestDriveForm() {
               }
             }}
           />
+          <p className="text-xs text-mhero-steel">{locale === "ar" ? "يمكن الحجز حتى 3 أشهر مقدمًا." : "Bookable up to 3 months ahead."}</p>
         </FormField>
         <FormField label={dict.forms.preferredTime} required error={errors.time?.message}>
-          <LightSelect
-            value={selectedTime}
-            onChange={(v) => setValue("time", v, { shouldValidate: true })}
-            placeholder={dict.forms.selectTime}
-            disabled={!!noSlotsMessage}
-            options={timeOptions}
-          />
+          <div className="grid grid-cols-4 gap-2">
+            {timeOptions.map((o) => (
+              <button
+                key={o.value}
+                type="button"
+                disabled={o.disabled || !!noSlotsMessage}
+                aria-pressed={selectedTime === o.value}
+                onClick={() => setValue("time", o.value, { shouldValidate: true })}
+                className={`border py-3 text-xs font-medium tracking-wider transition-colors ${
+                  selectedTime === o.value
+                    ? "border-mhero-black bg-mhero-black text-white"
+                    : o.disabled
+                    ? "cursor-not-allowed border-mhero-fog text-mhero-ash line-through"
+                    : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"
+                }`}
+              >
+                {o.label}
+              </button>
+            ))}
+          </div>
+          <p className="mt-4 text-xs text-mhero-steel">
+            {locale === "ar" ? "لا يوجد موعد مناسب؟ اختر فترة زمنية مفضلة" : "No suitable slot? Pick a preferred window instead"}
+          </p>
+          <div className="grid grid-cols-2 gap-2">
+            {TIME_WINDOWS.map((w) => (
+              <button
+                key={w}
+                type="button"
+                aria-pressed={selectedTime === w}
+                onClick={() => setValue("time", w, { shouldValidate: true })}
+                className={`border py-3 text-xs font-medium tracking-wider transition-colors ${
+                  selectedTime === w
+                    ? "border-mhero-black bg-mhero-black text-white"
+                    : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"
+                }`}
+              >
+                {w}
+              </button>
+            ))}
+          </div>
         </FormField>
       </div>
       {selectedShowroom === "Private Viewing" && (
@@ -408,8 +462,19 @@ export default function TestDriveForm() {
         <p className="border border-mhero-fog bg-mhero-fog/30 px-4 py-3 text-sm text-mhero-steel">{noSlotsMessage}</p>
       )}
 
-      <SectionHeader index={3} title={dict.testDrive.yourDetails} />
-      <div className="grid gap-6 md:grid-cols-3">
+      <div
+        className={`flex flex-col gap-10 transition-opacity ${detailsReady ? "" : "pointer-events-none opacity-40"}`}
+        aria-disabled={!detailsReady}
+      >
+      <div className="flex flex-wrap items-baseline gap-3">
+        <SectionHeader index={3} title={dict.testDrive.yourDetails} />
+        {!detailsReady && (
+          <span className="text-xs text-mhero-steel">
+            {locale === "ar" ? "أكمل التاريخ والوقت والمعرض للمتابعة" : "Complete date, time, and showroom to continue"}
+          </span>
+        )}
+      </div>
+      <div className="grid gap-6 md:grid-cols-[140px_1fr_1fr]">
         <FormField label={dict.forms.title} required error={errors.title?.message}>
           <LightSelect
             value={watch("title")}
@@ -435,9 +500,21 @@ export default function TestDriveForm() {
           <input className="input-field-light" type="email" placeholder="name@example.com" {...register("email")} />
         </FormField>
         <FormField label={dict.forms.phoneNumber}>
-          <input className="input-field-light" type="tel" placeholder="+971 50 123 4567" {...register("phone")} />
+          <div className="flex">
+            <span className="flex items-center whitespace-nowrap border border-e-0 border-mhero-fog bg-white px-4 text-sm text-mhero-steel">🇦🇪 +971</span>
+            <input className="input-field-light" type="tel" placeholder="50 123 4567" {...register("phone")} />
+          </div>
         </FormField>
       </div>
+
+      <FormField label={locale === "ar" ? "ملاحظات إضافية (اختياري)" : "Additional notes (optional)"}>
+        <textarea
+          rows={3}
+          className="input-field-light"
+          placeholder={locale === "ar" ? "أي شيء يجب أن يعرفه فريقنا قبل زيارتك؟" : "Anything our team should know before your visit?"}
+          {...register("notes")}
+        />
+      </FormField>
 
       <div className="flex flex-col gap-4">
         <label className="flex cursor-pointer items-center gap-3 text-sm text-mhero-steel">
@@ -457,7 +534,14 @@ export default function TestDriveForm() {
         </label>
       </div>
 
-      <div>
+      </div>
+
+      <div className="flex flex-col gap-4 border-t border-mhero-fog pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <p className="max-w-sm text-xs text-mhero-steel">
+          {locale === "ar"
+            ? "بإرسالك هذا الطلب، فإنك توافق على التواصل معك بشأنه. لا يلزم أي دفع للحجز."
+            : "By submitting, you agree to be contacted about this test drive request. No payment is required to book."}
+        </p>
         <button type="submit" disabled={isSubmitting} className="btn-primary">
           {isSubmitting ? dict.forms.booking : dict.testDrive.confirmRequest}
         </button>

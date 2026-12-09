@@ -32,7 +32,7 @@ export default function TestDrivePage() {
           {steps.map((step, i) => (
             <div key={step.title} className="flex flex-col gap-1.5">
               <div className="flex items-center gap-3">
-                <span className="bg-mhero-black px-2 py-1 text-[11px] font-medium uppercase leading-[1.4] tracking-widest2 text-white">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <p className="text-sm font-semibold leading-[1.4] text-mhero-black">{step.title}</p>
@@ -43,9 +43,15 @@ export default function TestDrivePage() {
         </div>
       </div>
 
-      <section data-tone="light" className="section-y bg-white">
+      <section data-tone="light" className="section-y bg-mhero-fog/30">
         <div className="container-mhero">
-          <TestDriveForm />
+          <div className="mb-8">
+            <h2 className="text-2xl font-semibold text-mhero-black sm:text-3xl">{dict.testDrive.requestTitle}</h2>
+            <p className="mt-2 text-sm text-mhero-steel">{dict.testDrive.requestSubtitle}</p>
+          </div>
+          <div className="mx-auto max-w-5xl">
+            <TestDriveForm />
+          </div>
         </div>
       </section>
     </>

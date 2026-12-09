@@ -435,6 +435,8 @@ const en = {
     yourDetails: "Your Details",
     requestPrivateDrive: "Request a Private Drive",
     requestPrivateDriveDescription: "Complete the form and our team will contact you to confirm timing and location.",
+    requestTitle: "Request a private drive",
+    requestSubtitle: "Complete the form and our team will contact you to confirm timing and location.",
     chooseYourMhero: "Choose Your MHERO",
     whenAndWhere: "When & Where",
     preferredShowroom: "Preferred Showroom",

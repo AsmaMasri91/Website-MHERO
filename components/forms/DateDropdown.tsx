@@ -2,21 +2,6 @@
 
 import { useState } from "react";
 
-function SelectChevron({ open }: { open: boolean }) {
-  return (
-    <svg
-      width="12"
-      height="8"
-      viewBox="0 0 12 8"
-      fill="none"
-      aria-hidden="true"
-      className={`shrink-0 transition-transform duration-300 ${open ? "rotate-180" : ""}`}
-    >
-      <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
 function pad2(n: number) {
   return String(n).padStart(2, "0");
 }
@@ -24,7 +9,12 @@ function pad2(n: number) {
 export function formatDateDisplay(dateStr: string, locale: string): string {
   if (!dateStr) return "";
   const d = new Date(`${dateStr}T00:00:00`);
-  return d.toLocaleDateString(locale === "ar" ? "ar-AE" : "en-GB", { day: "2-digit", month: "2-digit", year: "numeric" });
+  return d.toLocaleDateString(locale === "ar" ? "ar-AE" : "en-GB", {
+    weekday: "short",
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  });
 }
 
 export default function DateDropdown({
@@ -43,6 +33,8 @@ export default function DateDropdown({
   const [open, setOpen] = useState(false);
   const today = new Date();
   today.setHours(0, 0, 0, 0);
+  const maxDate = new Date(today);
+  maxDate.setMonth(maxDate.getMonth() + 3);
   const initial = value ? new Date(`${value}T00:00:00`) : today;
   const [viewYear, setViewYear] = useState(initial.getFullYear());
   const [viewMonth, setViewMonth] = useState(initial.getMonth());
@@ -76,7 +68,10 @@ export default function DateDropdown({
         <span className={value ? "text-mhero-black" : "text-mhero-ash"}>
           {value ? formatDateDisplay(value, locale) : placeholder}
         </span>
-        <SelectChevron open={open} />
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="shrink-0 text-mhero-steel">
+          <rect x="3" y="4.5" width="14" height="12.5" rx="1" />
+          <path d="M3 8.5h14M7 3v3M13 3v3" strokeLinecap="round" />
+        </svg>
       </button>
 
       {open && !disabled && (
@@ -122,7 +117,7 @@ export default function DateDropdown({
               {cells.map((d, i) => {
                 if (!d) return <div key={`b-${i}`} />;
                 const dateStr = toDateStr(d);
-                const unavailable = d < today;
+                const unavailable = d < today || d > maxDate;
                 const isSelected = dateStr === value;
                 return (
                   <button

@@ -428,6 +428,8 @@ const ar: Dictionary = {
     yourDetails: "بياناتك",
     requestPrivateDrive: "اطلب تجربة قيادة خاصة",
     requestPrivateDriveDescription: "أكمل النموذج وسيتواصل معك فريقنا لتأكيد التوقيت والموقع.",
+    requestTitle: "اطلب تجربة قيادة خاصة",
+    requestSubtitle: "أكمل النموذج وسيتواصل معك فريقنا لتأكيد الموعد والموقع.",
     chooseYourMhero: "اختر سيارة MHERO الخاصة بك",
     whenAndWhere: "الوقت والمكان",
     preferredShowroom: "صالة العرض المفضلة",
