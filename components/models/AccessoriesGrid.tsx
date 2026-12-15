@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import Image from "next/image";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 
@@ -27,42 +26,22 @@ export default function AccessoriesGrid({
   factoryOptionalEquipment,
   factoryOptionalEquipmentTabLabel = "Factory Optional Equipment",
 }: AccessoriesGridProps) {
-  const hasTabs = !!factoryOptionalEquipment && factoryOptionalEquipment.length > 0;
-  const [active, setActive] = useState<"accessories" | "factory">("accessories");
-
-  const items = active === "accessories" ? accessories : factoryOptionalEquipment ?? [];
+  const groups = [
+    { title: accessoriesTabLabel, items: accessories },
+    ...(factoryOptionalEquipment && factoryOptionalEquipment.length > 0
+      ? [{ title: factoryOptionalEquipmentTabLabel, items: factoryOptionalEquipment }]
+      : []),
+  ];
 
   return (
-    <div>
-      {hasTabs && (
-        <div className="mb-8 flex gap-8 border-b border-mhero-fog">
-          <button
-            onClick={() => setActive("accessories")}
-            aria-current={active === "accessories"}
-            className={`-mb-px border-b-2 pb-3 text-sm font-medium transition-colors ${
-              active === "accessories"
-                ? "border-mhero-black text-mhero-black"
-                : "border-transparent text-mhero-steel hover:text-mhero-black"
-            }`}
-          >
-            {accessoriesTabLabel}
-          </button>
-          <button
-            onClick={() => setActive("factory")}
-            aria-current={active === "factory"}
-            className={`-mb-px border-b-2 pb-3 text-sm font-medium transition-colors ${
-              active === "factory"
-                ? "border-mhero-black text-mhero-black"
-                : "border-transparent text-mhero-steel hover:text-mhero-black"
-            }`}
-          >
-            {factoryOptionalEquipmentTabLabel}
-          </button>
-        </div>
-      )}
-
+    <div className="flex flex-col gap-12">
+      {groups.map((group) => (
+        <div key={group.title}>
+          {groups.length > 1 && (
+            <h3 className="mb-6 text-xl font-bold text-mhero-black">{group.title}</h3>
+          )}
       <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4">
-        {items.map((name) => (
+        {group.items.map((name) => (
           <div
             key={name}
             className="overflow-hidden border border-mhero-fog bg-white transition-all duration-500 ease-premium hover:-translate-y-1 hover:shadow-md"
@@ -78,6 +57,8 @@ export default function AccessoriesGrid({
           </div>
         ))}
       </div>
+        </div>
+      ))}
     </div>
   );
 }

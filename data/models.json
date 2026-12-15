@@ -24,19 +24,15 @@
         "items": [
           {
             "label": "0–100 km/h",
-            "value": "3.8s"
-          },
-          {
-            "label": "Top Speed",
-            "value": "230 km/h"
+            "value": "6.0s"
           },
           {
             "label": "Horsepower",
-            "value": "650 hp"
+            "value": "804 hp"
           },
           {
             "label": "Torque",
-            "value": "980 Nm"
+            "value": "1050 Nm"
           }
         ]
       },
@@ -45,11 +41,11 @@
         "items": [
           {
             "label": "Range (WLTP)",
-            "value": "530 km"
+            "value": "834 km"
           },
           {
             "label": "Battery Capacity",
-            "value": "108 kWh"
+            "value": "65.88 kWh"
           }
         ]
       }
@@ -118,18 +114,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "Standard AWD",
+        "id": "mhero-1",
+        "name": "MHERO I",
         "priceDelta": 0,
-        "powerHp": "650 hp",
-        "rangeKm": "530 km"
-      },
-      {
-        "id": "performance",
-        "name": "Performance AWD",
-        "priceDelta": 35000,
-        "powerHp": "720 hp",
-        "rangeKm": "495 km"
+        "powerHp": "804 hp",
+        "rangeKm": "834 km"
       }
     ],
     "detailPage": {
@@ -354,19 +343,15 @@
         "items": [
           {
             "label": "0–100 km/h",
-            "value": "4.6s"
-          },
-          {
-            "label": "Top Speed",
-            "value": "210 km/h"
+            "value": "5.2s"
           },
           {
             "label": "Horsepower",
-            "value": "480 hp"
+            "value": "677 hp"
           },
           {
             "label": "Torque",
-            "value": "700 Nm"
+            "value": "848 Nm"
           }
         ]
       },
@@ -375,11 +360,11 @@
         "items": [
           {
             "label": "Range (WLTP)",
-            "value": "610 km"
+            "value": "1300 km"
           },
           {
             "label": "Battery Capacity",
-            "value": "94 kWh"
+            "value": "31.7 kWh"
           }
         ]
       }
@@ -448,18 +433,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "Standard RWD",
+        "id": "mhero-2",
+        "name": "Prime",
         "priceDelta": 0,
-        "powerHp": "480 hp",
-        "rangeKm": "610 km"
-      },
-      {
-        "id": "performance",
-        "name": "Performance AWD",
-        "priceDelta": 28000,
-        "powerHp": "560 hp",
-        "rangeKm": "560 km"
+        "powerHp": "677 hp",
+        "rangeKm": "1300 km"
       }
     ],
     "detailPage": {
@@ -699,19 +677,15 @@
         "items": [
           {
             "label": "0–100 km/h",
-            "value": "4.6s"
-          },
-          {
-            "label": "Top Speed",
-            "value": "210 km/h"
+            "value": "5.2s"
           },
           {
             "label": "Horsepower",
-            "value": "480 hp"
+            "value": "677 hp"
           },
           {
             "label": "Torque",
-            "value": "700 Nm"
+            "value": "848 Nm"
           }
         ]
       },
@@ -720,11 +694,11 @@
         "items": [
           {
             "label": "Range (WLTP)",
-            "value": "610 km"
+            "value": "1300 km"
           },
           {
             "label": "Battery Capacity",
-            "value": "94 kWh"
+            "value": "31.7 kWh"
           }
         ]
       }
@@ -793,18 +767,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "Standard AWD",
+        "id": "mhero-2-terrain",
+        "name": "Terrain",
         "priceDelta": 0,
-        "powerHp": "480 hp",
-        "rangeKm": "610 km"
-      },
-      {
-        "id": "performance",
-        "name": "Performance AWD",
-        "priceDelta": 28000,
-        "powerHp": "560 hp",
-        "rangeKm": "560 km"
+        "powerHp": "677 hp",
+        "rangeKm": "1300 km"
       }
     ],
     "detailPage": {

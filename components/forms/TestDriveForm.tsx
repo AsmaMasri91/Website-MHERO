@@ -334,7 +334,7 @@ export default function TestDriveForm() {
             );
           })}
           </div>
-          {selectedModel && selectedModel.variants.length > 0 && (
+          {selectedModel && selectedModel.variants.length > 1 && (
             <>
               <p className="text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
                 {dict.models.variant}

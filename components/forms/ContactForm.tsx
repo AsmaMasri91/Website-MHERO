@@ -34,7 +34,7 @@ const defaultValues: FormValues = {
   email: "",
   dialCode: "+971",
   phone: "",
-  model: "",
+  model: "mhero-1",
   location: "",
   message: "",
 };

@@ -501,7 +501,7 @@ function DropSlot({
             </div>
           )}
 
-          {model.variants.length > 0 && entry && (
+          {model.variants.length > 1 && entry && (
             <div className="mt-4">
               <p className="mb-2 text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
                 {dict.models.selectVariant}

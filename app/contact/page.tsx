@@ -12,11 +12,10 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   const { dict } = getServerDictionary();
   const rows = [
-    [dict.contact.headOffice, dict.contact.headOfficeAddress],
     [dict.contact.phone, dict.contact.phoneValue],
-    [dict.contact.emailLabel, dict.contact.emailValue],
     [dict.contact.whatsapp, dict.contact.whatsappMessage],
     [dict.contact.warranty, dict.contact.warrantyValue],
+    [dict.contact.emailLabel, dict.contact.emailValue],
   ];
 
   return (
@@ -35,9 +34,9 @@ export default function ContactPage() {
               {dict.contact.salesServiceEnquiries}
             </h2>
             {rows.map(([label, value]) => (
-              <div key={label} className="flex flex-col gap-1 border-b border-mhero-fog py-3">
-                <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{label}</p>
-                <p className="text-base text-mhero-black">{value}</p>
+              <div key={label} className="flex flex-col gap-1">
+                <p className="text-[11px] font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{label}</p>
+                <p className="text-sm text-mhero-black">{value}</p>
               </div>
             ))}
           </div>

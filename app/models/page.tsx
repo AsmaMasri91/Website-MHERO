@@ -69,7 +69,7 @@ export default function ModelsOverviewPage() {
                 <p className="relative text-sm text-white">
                   {dict.common.startingFrom} {formatCurrency(model.startingPrice, model.currency)}
                 </p>
-                {model.variants.length > 0 && (
+                {model.variants.length > 1 && (
                   <ul className="relative flex gap-2" aria-label={dict.models.variant}>
                     {model.variants.map((v) => (
                       <li

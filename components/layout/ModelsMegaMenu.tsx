@@ -103,14 +103,29 @@ export default function ModelsMegaMenu({
             )}
 
             {mhero2Prime && mhero2Terrain && (
-              <div className="overflow-hidden rounded-2xl border border-white/10 bg-mhero-black">
+              <div className="group/card overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors hover:border-white/30 focus-within:border-white/30">
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <Image
                     src={modelImages[mhero2Prime.slug]}
                     alt="MHERO II"
                     fill
-                    className="scale-110 object-cover"
+                    className="scale-110 object-cover transition-transform duration-700 ease-premium group-hover/card:scale-[1.18]"
                   />
+                  <div className="absolute inset-x-0 bottom-0 flex translate-y-2 gap-2 bg-gradient-to-t from-black/85 to-transparent p-4 pt-12 opacity-0 transition-all duration-300 group-focus-within/card:translate-y-0 group-focus-within/card:opacity-100 group-hover/card:translate-y-0 group-hover/card:opacity-100">
+                    {[
+                      { slug: mhero2Prime.slug, label: locale === "ar" ? "برايم" : "Prime" },
+                      { slug: mhero2Terrain.slug, label: locale === "ar" ? "تيرين" : "Terrain" },
+                    ].map((v) => (
+                      <Link
+                        key={v.slug}
+                        href={`/models/${v.slug}`}
+                        onClick={onNavigate}
+                        className="flex-1 border border-white/30 bg-black/50 px-3 py-2.5 text-center text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-mhero-black"
+                      >
+                        {v.label}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
                 <div className="p-4">
                   <div className="flex items-center gap-2">
@@ -120,22 +135,6 @@ export default function ModelsMegaMenu({
                   <p className="mt-1 text-xs text-white/50">
                     {locale === "ar" ? "اختر الفئة" : "Choose your variant"}
                   </p>
-                  <div className="mt-3 flex gap-2">
-                    <Link
-                      href={`/models/${mhero2Prime.slug}`}
-                      onClick={onNavigate}
-                      className="flex-1 border border-white/15 px-3 py-2 text-center text-xs font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
-                    >
-                      {locale === "ar" ? "برايم" : "Prime"}
-                    </Link>
-                    <Link
-                      href={`/models/${mhero2Terrain.slug}`}
-                      onClick={onNavigate}
-                      className="flex-1 border border-white/15 px-3 py-2 text-center text-xs font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
-                    >
-                      {locale === "ar" ? "تيرين" : "Terrain"}
-                    </Link>
-                  </div>
                 </div>
               </div>
             )}

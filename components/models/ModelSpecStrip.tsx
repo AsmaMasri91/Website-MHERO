@@ -59,12 +59,12 @@ export default function ModelSpecStrip({ model }: { model: VehicleModel }) {
   if (model.variants.length === 0) return null;
 
   const variant = model.variants[active] ?? model.variants[0];
-  const drivetrain = variant.name.match(/\b(AWD|RWD|FWD|4WD)\b/i)?.[1].toUpperCase() ?? "—";
+  const battery = model.specs[1]?.items[1];
   const accel = model.specs[0]?.items[0]?.value ?? "—";
 
   const stats: { label: string; value: string; icon?: ReactNode }[] = [
     { label: dict.models.zeroToHundred, value: accel, icon: icons.speed },
-    { label: dict.models.drivetrain, value: drivetrain, icon: icons.drive },
+    { label: battery?.label ?? "", value: battery?.value ?? "—", icon: icons.drive },
     { label: dict.models.range, value: variant.rangeKm, icon: icons.range },
     { label: dict.models.power, value: variant.powerHp, icon: icons.power },
     {

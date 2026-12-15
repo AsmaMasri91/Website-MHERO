@@ -24,19 +24,15 @@
         "items": [
           {
             "label": "٠–١٠٠ كم/س",
-            "value": "٣.٨ ثانية"
-          },
-          {
-            "label": "السرعة القصوى",
-            "value": "٢٣٠ كم/س"
+            "value": "6.0s"
           },
           {
             "label": "القوة الحصانية",
-            "value": "٦٥٠ حصان"
+            "value": "804 hp"
           },
           {
             "label": "عزم الدوران",
-            "value": "٩٨٠ نيوتن.م"
+            "value": "1050 Nm"
           }
         ]
       },
@@ -45,11 +41,11 @@
         "items": [
           {
             "label": "المدى (WLTP)",
-            "value": "٥٣٠ كم"
+            "value": "834 km"
           },
           {
             "label": "سعة البطارية",
-            "value": "١٠٨ كيلوواط/ساعة"
+            "value": "65.88 kWh"
           }
         ]
       }
@@ -129,18 +125,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "قياسي بدفع رباعي",
+        "id": "mhero-1",
+        "name": "MHERO I",
         "priceDelta": 0,
-        "powerHp": "٦٥٠ حصان",
-        "rangeKm": "٥٣٠ كم"
-      },
-      {
-        "id": "performance",
-        "name": "أداء بدفع رباعي",
-        "priceDelta": 35000,
-        "powerHp": "٧٢٠ حصان",
-        "rangeKm": "٤٩٥ كم"
+        "powerHp": "804 hp",
+        "rangeKm": "834 km"
       }
     ],
     "detailPage": {
@@ -365,19 +354,15 @@
         "items": [
           {
             "label": "٠–١٠٠ كم/س",
-            "value": "٤.٦ ثانية"
-          },
-          {
-            "label": "السرعة القصوى",
-            "value": "٢١٠ كم/س"
+            "value": "5.2s"
           },
           {
             "label": "القوة الحصانية",
-            "value": "٤٨٠ حصان"
+            "value": "677 hp"
           },
           {
             "label": "عزم الدوران",
-            "value": "٧٠٠ نيوتن.م"
+            "value": "848 Nm"
           }
         ]
       },
@@ -386,11 +371,11 @@
         "items": [
           {
             "label": "المدى (WLTP)",
-            "value": "٦١٠ كم"
+            "value": "1300 km"
           },
           {
             "label": "سعة البطارية",
-            "value": "٩٤ كيلوواط/ساعة"
+            "value": "31.7 kWh"
           }
         ]
       }
@@ -459,18 +444,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "قياسي بدفع خلفي",
+        "id": "mhero-2",
+        "name": "Prime",
         "priceDelta": 0,
-        "powerHp": "٤٨٠ حصان",
-        "rangeKm": "٦١٠ كم"
-      },
-      {
-        "id": "performance",
-        "name": "أداء بدفع رباعي",
-        "priceDelta": 28000,
-        "powerHp": "٥٦٠ حصان",
-        "rangeKm": "٥٦٠ كم"
+        "powerHp": "677 hp",
+        "rangeKm": "1300 km"
       }
     ],
     "detailPage": {
@@ -702,19 +680,15 @@
         "items": [
           {
             "label": "٠–١٠٠ كم/س",
-            "value": "٤.٦ ثانية"
-          },
-          {
-            "label": "السرعة القصوى",
-            "value": "٢١٠ كم/س"
+            "value": "5.2s"
           },
           {
             "label": "القوة الحصانية",
-            "value": "٤٨٠ حصان"
+            "value": "677 hp"
           },
           {
             "label": "عزم الدوران",
-            "value": "٧٠٠ نيوتن.م"
+            "value": "848 Nm"
           }
         ]
       },
@@ -723,11 +697,11 @@
         "items": [
           {
             "label": "المدى (WLTP)",
-            "value": "٦١٠ كم"
+            "value": "1300 km"
           },
           {
             "label": "سعة البطارية",
-            "value": "٩٤ كيلوواط/ساعة"
+            "value": "31.7 kWh"
           }
         ]
       }
@@ -796,18 +770,11 @@
     ],
     "variants": [
       {
-        "id": "standard",
-        "name": "قياسي بدفع رباعي",
+        "id": "mhero-2-terrain",
+        "name": "Terrain",
         "priceDelta": 0,
-        "powerHp": "٤٨٠ حصان",
-        "rangeKm": "٦١٠ كم"
-      },
-      {
-        "id": "performance",
-        "name": "أداء بدفع رباعي",
-        "priceDelta": 28000,
-        "powerHp": "٥٦٠ حصان",
-        "rangeKm": "٥٦٠ كم"
+        "powerHp": "677 hp",
+        "rangeKm": "1300 km"
       }
     ],
     "detailPage": {
