@@ -117,8 +117,8 @@ export const OFFER_LANDING = {
     ],
   },
   faq: {
-    eyebrow: "FAQ",
-    title: "Questions",
+    eyebrow: "Good to know",
+    title: "Your questions answered",
     items: [
       ["How long does the 0% offer run?", "It is a limited period offer. The date is not fixed, so this page is the place to check whether it is still running."],
       ["Does 0% mean the price goes up instead?", "No. The total you repay across the term is the price of the vehicle. This is a subvention arrangement, which means the profit the bank would normally charge is covered under that arrangement rather than moved into the price."],
