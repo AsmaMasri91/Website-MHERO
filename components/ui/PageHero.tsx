@@ -13,6 +13,8 @@ export default function PageHero({
   imageLabel,
   image,
   aside,
+  badge,
+  actions,
   compact,
   tall,
 }: {
@@ -22,6 +24,10 @@ export default function PageHero({
   imageLabel: string;
   image?: string;
   aside?: ReactNode;
+  /** Small status label above the title. */
+  badge?: ReactNode;
+  /** Buttons under the description. */
+  actions?: ReactNode;
   /** Figma "Hero/Page" layout: 560px visible below the header, photo fills with object-cover. */
   compact?: boolean;
   /** Figma Offers hero: 760px below the header with the form aside. */
@@ -75,11 +81,12 @@ export default function PageHero({
         >
           <Breadcrumbs current={title} />
         </motion.div>
+        {badge && <div className="mb-4">{badge}</div>}
         <motion.h1
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="max-w-3xl text-start text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl"
+          className="heading-1 max-w-3xl text-start"
         >
           {title}
         </motion.h1>
@@ -93,6 +100,7 @@ export default function PageHero({
             {description}
           </motion.p>
         )}
+        {actions && <div className="mt-8 flex flex-wrap gap-4">{actions}</div>}
         </div>
         {aside && (
           <motion.div

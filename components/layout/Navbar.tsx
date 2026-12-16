@@ -10,7 +10,9 @@ import LanguageToggle from "@/components/layout/LanguageToggle";
 import ModelsMegaMenu from "@/components/layout/ModelsMegaMenu";
 import SocialIcons from "@/components/layout/SocialIcons";
 import { useLocale } from "@/components/i18n/LocaleProvider";
+import { COMING_SOON_MODELS } from "@/lib/comingSoon";
 import { getModels } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export default function Navbar() {
   const { locale, dict } = useLocale();
@@ -117,7 +119,7 @@ export default function Navbar() {
         {/* Logo top-left */}
         <Link href="/" className="shrink-0" aria-label="MHERO home">
           <Image
-            src="/images/mhero-logo.png"
+            src={IMAGES.root.mheroLogo}
             alt="MHERO"
             width={392}
             height={79}
@@ -214,7 +216,7 @@ export default function Navbar() {
           >
             <div className="container-mhero flex h-20 items-center justify-between">
               <Image
-                src="/images/mhero-logo.png"
+                src={IMAGES.root.mheroLogo}
                 alt="MHERO"
                 width={392}
                 height={79}
@@ -251,6 +253,17 @@ export default function Navbar() {
                         </span>
                       )}
                     </Link>
+                  ))}
+                  {COMING_SOON_MODELS.map((m) => (
+                    <div
+                      key={m.slug}
+                      className="flex items-center justify-between gap-3 border border-white/10 px-5 py-4 text-base font-semibold text-white/60"
+                    >
+                      {m.name}
+                      <span className="bg-white/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest2 text-white">
+                        {dict.models.comingSoon}
+                      </span>
+                    </div>
                   ))}
                   <div className="mt-2 flex flex-col gap-2">
                     {modelsCtas.map((cta) => (

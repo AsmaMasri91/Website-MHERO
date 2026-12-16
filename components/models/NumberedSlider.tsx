@@ -74,7 +74,7 @@ export default function NumberedSlider({
           aria-roledescription="slide"
           aria-label={`${index + 1} of ${total}`}
         >
-          <h2 className="text-2xl font-bold tracking-tight text-white md:text-4xl">{eyebrow}</h2>
+          <h2 className="heading-2 text-white">{eyebrow}</h2>
           <p className="mt-4 text-sm font-semibold tabular-nums text-mhero-accent-light" aria-hidden="true">
             {index + 1}/{total}
           </p>
@@ -87,7 +87,7 @@ export default function NumberedSlider({
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.4 }}
               >
-                <h3 id={headingId} className="mt-3 text-xl font-bold tracking-tight text-white md:text-2xl">
+                <h3 id={headingId} className="heading-3 mt-3 text-white">
                   {active.title}
                 </h3>
                 <p className="mt-4 max-w-md text-white/70">{active.body}</p>

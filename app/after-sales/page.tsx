@@ -4,6 +4,7 @@ import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getServices } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "After Sales",
@@ -12,8 +13,8 @@ export const metadata: Metadata = {
 
 // Photos supplied in the Figma design; the other two cards use a plain tinted block.
 const SERVICE_IMAGES: Record<string, string> = {
-  "scheduled-maintenance": "/images/models/service-maintenance.webp",
-  "software-updates": "/images/models/service-software.webp",
+  "scheduled-maintenance": IMAGES.models.serviceMaintenance,
+  "software-updates": IMAGES.models.serviceSoftware,
 };
 
 export default function AfterSalesPage() {
@@ -26,7 +27,7 @@ export default function AfterSalesPage() {
         compact
         title={dict.afterSales.title}
         description={dict.afterSales.description}
-        image="/images/heroes/after-sales-hero.webp"
+        image={IMAGES.heroes.afterSalesHero}
         imageLabel="MHERO after sales service centre"
       />
 
@@ -36,7 +37,7 @@ export default function AfterSalesPage() {
             <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
               {dict.afterSales.eyebrow}
             </p>
-            <h2 className="text-4xl font-bold leading-[1.2] tracking-[-0.9px] text-mhero-black">
+            <h2 className="heading-2 text-mhero-black">
               {dict.afterSales.servicesTitle}
             </h2>
             <p className="max-w-[640px] text-base text-mhero-steel">{dict.afterSales.servicesDescription}</p>
@@ -57,7 +58,7 @@ export default function AfterSalesPage() {
                   )}
                 </div>
                 <div className="flex flex-col gap-2.5 p-6">
-                  <h3 className="text-lg font-bold leading-[1.35] text-mhero-black">{service.title}</h3>
+                  <h3 className="heading-4 text-mhero-black">{service.title}</h3>
                   <p className="text-sm text-mhero-steel">{service.description}</p>
                 </div>
               </div>
@@ -68,7 +69,7 @@ export default function AfterSalesPage() {
 
       <section data-tone="dark" className="section-y bg-[#0c0c0d] text-center text-white">
         <div className="container-mhero flex flex-col items-center gap-5">
-          <h2 className="text-4xl font-bold leading-[1.2] tracking-[-0.9px]">{dict.afterSales.bookServiceCtaTitle}</h2>
+          <h2 className="heading-2">{dict.afterSales.bookServiceCtaTitle}</h2>
           <p className="text-lg leading-[1.6]">{dict.afterSales.bookServiceCtaDescription}</p>
           <Link href="/after-sales/book-service" className="btn-primary">
             {dict.afterSales.bookService}

@@ -38,7 +38,7 @@ export default function CabinTabs({ tabs, image }: { tabs: CabinTab[]; image?: s
         )}
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/85" />
         <div className="absolute inset-x-0 bottom-0 p-8">
-          <h3 className="text-2xl font-bold leading-[1.3] text-white">{tab.heading}</h3>
+          <h3 className="heading-3 text-white">{tab.heading}</h3>
           <p className="mt-2 max-w-xl text-white/80">{tab.body}</p>
         </div>
       </div>

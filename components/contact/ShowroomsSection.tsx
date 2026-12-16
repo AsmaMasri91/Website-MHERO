@@ -4,16 +4,9 @@ import { useState } from "react";
 import Image from "next/image";
 import Section from "@/components/ui/Section";
 import { useLocale } from "@/components/i18n/LocaleProvider";
+import { LOCATIONS, type LocationType } from "@/lib/showrooms";
 
-type LocationType = "showroom" | "service";
 type Filter = "all" | LocationType;
-
-// Map positions taken from the Google Maps listings.
-const LOCATIONS = [
-  { id: "abuDhabi", type: "showroom", coords: "24.4917471,54.357316", image: "/images/al-ghurair-showroom.png" },
-  { id: "dubai", type: "showroom", coords: "25.2570309,55.3329931", image: "/images/al-ghurair-showroom.png" },
-  { id: "alQuoz", type: "service", coords: "25.1360183,55.2422688", image: "/images/models/service-maintenance.webp" },
-] as const;
 
 const FILTERS: Filter[] = ["all", "showroom", "service"];
 
@@ -28,7 +21,7 @@ export default function ShowroomsSection() {
   return (
     <Section id="showrooms" tone="tint" className="!bg-mhero-white">
       <div className="mb-8 flex max-w-2xl flex-col gap-4 md:mb-10">
-        <h2 className="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl">{t.title}</h2>
+        <h2 className="heading-2">{t.title}</h2>
         <p className="text-base text-mhero-steel md:text-lg">
           {t.description} {t.callPrefix}{" "}
           <a href={PHONE_HREF} className="link-underline whitespace-nowrap font-semibold text-mhero-black">
@@ -78,7 +71,7 @@ export default function ShowroomsSection() {
                 >
                   {t.types[location.type]}
                 </span>
-                <h3 className="text-lg font-bold leading-[1.35]">{name}</h3>
+                <h3 className="heading-4">{name}</h3>
                 <p className="text-sm text-mhero-steel">{address}</p>
                 <p className="mb-auto text-xs font-medium uppercase leading-[1.6] tracking-[2px] text-mhero-steel">
                   {hours}

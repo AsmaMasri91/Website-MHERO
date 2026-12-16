@@ -3,6 +3,7 @@
 import { useState } from "react";
 import PageHero from "@/components/ui/PageHero";
 import { useLocale } from "@/components/i18n/LocaleProvider";
+import { IMAGES } from "@/lib/images";
 
 export default function FaqsPage() {
   const { dict } = useLocale();
@@ -14,7 +15,7 @@ export default function FaqsPage() {
         compact
         title={dict.faqs.title}
         description={dict.faqs.eyebrow}
-        image="/images/heroes/contact-hero.webp"
+        image={IMAGES.heroes.contactHero}
         imageLabel="MHERO support"
       />
       <section data-tone="light" className="section-y bg-white">

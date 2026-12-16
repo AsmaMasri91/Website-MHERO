@@ -43,7 +43,7 @@ function Blocks({ blocks }: { blocks: PolicyBlock[] }) {
       {blocks.map((block, i) => {
         if (block.type === "h3") {
           return (
-            <h3 key={i} className="pt-2 text-lg font-bold text-mhero-black">
+            <h3 key={i} className="heading-4 pt-2 text-mhero-black">
               {block.text}
             </h3>
           );
@@ -122,7 +122,7 @@ export default function TabbedPolicy({
       </aside>
 
       <div className="min-w-0">
-        <h2 className="text-2xl font-bold tracking-tight text-mhero-black md:text-3xl">
+        <h2 className="heading-2 text-mhero-black">
           {isIntro ? introTitle : activeSection?.title}
         </h2>
         <div className="mt-6">

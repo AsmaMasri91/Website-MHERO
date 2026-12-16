@@ -5,6 +5,7 @@ import { NewsArticle } from "@/lib/types";
 import ArticleLayout from "@/components/discover/ArticleLayout";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getNews } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const newsEn = newsData as NewsArticle[];
 
@@ -39,7 +40,7 @@ export default function NewsDetailPage({
         month: "long",
         day: "numeric",
       })}
-      image="/images/gallery/blog-life-with-mhero.webp"
+      image={IMAGES.gallery.blogLifeWithMhero}
       imageLabel={article.imageLabel}
       body={article.body}
       backHref="/discover/news"

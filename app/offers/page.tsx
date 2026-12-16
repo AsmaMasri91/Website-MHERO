@@ -3,9 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 import PageHero from "@/components/ui/PageHero";
+import NoOfferLive from "@/components/offers/NoOfferLive";
 import OffersHeroForm from "@/components/forms/OffersHeroForm";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getOffers } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Offers",
@@ -14,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function OffersPage() {
   const { locale, dict } = getServerDictionary();
-  const offers = getOffers(locale);
+  const offers = getOffers(locale).filter((o) => o.live !== false);
 
   return (
     <>
@@ -22,10 +24,19 @@ export default function OffersPage() {
         tall
         title={dict.offers.title}
         description={dict.offers.description}
-        image="/images/heroes/offers-hero.webp"
+        image={IMAGES.heroes.offersHero}
         imageLabel="MHERO current offers"
         aside={<OffersHeroForm />}
       />
+      {offers.length === 0 ? (
+        <NoOfferLive
+          title={dict.offers.noOfferTitle}
+          body={dict.offers.noOfferBody}
+          registerLabel={dict.offers.noOfferRegister}
+          modelsLabel={dict.offers.noOfferModels}
+          driveLabel={dict.offers.noOfferDrive}
+        />
+      ) : (
       <section data-tone="light" className="section-y bg-white">
         <div className="container-mhero grid gap-8 md:grid-cols-2">
           {offers.map((offer) => (
@@ -52,7 +63,7 @@ export default function OffersPage() {
                     {offer.cardEyebrow}
                   </p>
                 )}
-                <h3 className="text-2xl font-bold leading-[1.3] text-mhero-black">
+                <h3 className="heading-3 text-mhero-black">
                   {offer.cardTitle ?? offer.title}
                 </h3>
                 <div className="mb-auto flex flex-col gap-3 text-base text-mhero-steel">
@@ -73,6 +84,7 @@ export default function OffersPage() {
           ))}
         </div>
       </section>
+      )}
     </>
   );
 }

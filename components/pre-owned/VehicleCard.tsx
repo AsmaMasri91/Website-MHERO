@@ -26,7 +26,7 @@ export default function VehicleCard({ vehicle }: { vehicle: PreOwnedVehicle }) {
       <PlaceholderImage label={vehicle.imageLabel} aspect="aspect-[4/3]" showLabel={false} />
       <div className="p-6">
         <div className="flex items-start justify-between gap-4">
-          <h3 className="text-base font-bold text-mhero-black">
+          <h3 className="heading-4 text-mhero-black">
             {dict.preOwned.certifiedPreOwned} {vehicle.model}
           </h3>
           <p className="shrink-0 whitespace-nowrap text-sm font-bold text-mhero-accent-dark">

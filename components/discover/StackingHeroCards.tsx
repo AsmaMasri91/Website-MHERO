@@ -1,12 +1,13 @@
 "use client";
 
 import Image from "next/image";
+import { IMAGES } from "@/lib/images";
 
 const CARDS = [
-  { src: "/images/heroes/heroes-h1.png", alt: "High-Tech — pioneering cutting-edge innovation" },
-  { src: "/images/heroes/heroes-h2.png", alt: "Electric — state-of-the-art performance" },
-  { src: "/images/heroes/heroes-h3.png", alt: "Revolution — setting new standards" },
-  { src: "/images/heroes/heroes-h4.png", alt: "Off-Road — redefining adventure" },
+  { src: IMAGES.heroes.heroesH1, alt: "High-Tech — pioneering cutting-edge innovation" },
+  { src: IMAGES.heroes.heroesH2, alt: "Electric — state-of-the-art performance" },
+  { src: IMAGES.heroes.heroesH3, alt: "Revolution — setting new standards" },
+  { src: IMAGES.heroes.heroesH4, alt: "Off-Road — redefining adventure" },
 ];
 
 export default function StackingHeroCards() {

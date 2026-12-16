@@ -6,10 +6,11 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Section from "@/components/ui/Section";
 import { useLocale } from "@/components/i18n/LocaleProvider";
+import { IMAGES } from "@/lib/images";
 
 const carImages: Record<string, string> = {
-  "mhero-1": "/images/best-of-both-mhero-1.webp",
-  "mhero-2": "/images/models/mhero-2-best-of-both.webp",
+  "mhero-1": IMAGES.root.bestOfBothMhero1,
+  "mhero-2": IMAGES.models.mhero2BestOfBoth,
 };
 
 function TabButton({

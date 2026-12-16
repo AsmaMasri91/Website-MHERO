@@ -95,7 +95,8 @@
       "No down payment, subject to bank approval",
       "Nothing to pay until 2027",
       "Salaried applicants from AED 10,000"
-    ]
+    ],
+    "live": true
   },
   {
     "slug": "0-percent-finance-mhero-2",
@@ -193,6 +194,7 @@
       "No down payment, subject to bank approval",
       "Nothing to pay until 2027",
       "Salaried applicants from AED 10,000"
-    ]
+    ],
+    "live": true
   }
 ]

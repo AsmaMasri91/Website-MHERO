@@ -96,7 +96,7 @@ export default function HotspotFeature({
                   <p className="text-xs font-semibold uppercase tracking-widest2 text-mhero-accent-light">
                     {String(activeIndex! + 1).padStart(2, "0")} / {String(features.length).padStart(2, "0")}
                   </p>
-                  <h3 className="mt-4 text-3xl font-bold">{active.title}</h3>
+                  <h3 className="heading-3 mt-4">{active.title}</h3>
                   <p className="mt-4 text-white/60">{active.body}</p>
                 </div>
 

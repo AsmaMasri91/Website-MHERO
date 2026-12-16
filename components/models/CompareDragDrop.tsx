@@ -7,11 +7,12 @@ import { VehicleModel } from "@/lib/types";
 import { formatCurrency } from "@/lib/financeMath";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { getModels } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const modelImages: Record<string, string> = {
-  "mhero-1": "/images/models/mhero-1-campaign.png",
-  "mhero-2": "/images/models/mhero-2-campaign.png",
-  "mhero-2-terrain": "/images/models/mhero-2-campaign.png",
+  "mhero-1": IMAGES.models.mhero1Campaign,
+  "mhero-2": IMAGES.models.mhero2Campaign,
+  "mhero-2-terrain": IMAGES.models.mhero2Campaign,
 };
 
 function comparePrice(model: VehicleModel): number {
@@ -277,7 +278,7 @@ export default function CompareDragDrop() {
       {activeSlots.length > 0 && (
         <div className="mt-14">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-mhero-fog pb-4">
-            <h3 className="text-xl font-bold text-mhero-black md:text-2xl">{dict.models.specComparison}</h3>
+            <h2 className="heading-3 text-mhero-black">{dict.models.specComparison}</h2>
             <label className="flex cursor-pointer items-center gap-3 text-sm text-mhero-steel">
               {dict.models.showDifferencesOnly}
               <span
@@ -470,7 +471,7 @@ function DropSlot({
               className="object-cover"
             />
           </div>
-          <h3 className="mt-4 text-lg font-bold">{model.name}</h3>
+          <h2 className="heading-4 mt-4">{model.name}</h2>
           <p className="text-sm text-mhero-steel">{model.tagline}</p>
 
           {model.colours.length > 0 && entry && (

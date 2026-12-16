@@ -5,7 +5,10 @@ import PageHero from "@/components/ui/PageHero";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 import { formatCurrency } from "@/lib/financeMath";
 import { getServerDictionary } from "@/lib/i18n/server";
+import ComingSoonCard from "@/components/models/ComingSoonCard";
+import { COMING_SOON_MODELS } from "@/lib/comingSoon";
 import { getModels } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Models",
@@ -22,7 +25,7 @@ export default function ModelsOverviewPage() {
         compact
         title={dict.models.listingTitle}
         description={dict.models.listingDescription}
-        image="/images/heroes/models-hero.png"
+        image={IMAGES.heroes.modelsHero}
         imageLabel="MHERO model range"
       />
       <section data-tone="dark" className="section-y bg-[#0c0c0d] text-white">
@@ -31,7 +34,7 @@ export default function ModelsOverviewPage() {
             <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px]">
               {dict.home.rangeEyebrow}
             </p>
-            <h2 className="text-4xl font-bold leading-[1.2] tracking-[-0.9px]">{dict.home.rangeTitle}</h2>
+            <h2 className="heading-2">{dict.home.rangeTitle}</h2>
             <p className="max-w-[640px] text-base">{dict.home.rangeDescription}</p>
           </div>
 
@@ -64,7 +67,7 @@ export default function ModelsOverviewPage() {
                     {model.powertrain}
                   </span>
                 )}
-                <h3 className="relative text-2xl font-bold leading-[1.3] text-white">{model.name}</h3>
+                <h3 className="heading-3 relative text-white">{model.name}</h3>
                 <p className="relative text-sm text-white">{model.tagline}</p>
                 <p className="relative text-sm text-white">
                   {dict.common.startingFrom} {formatCurrency(model.startingPrice, model.currency)}
@@ -82,6 +85,9 @@ export default function ModelsOverviewPage() {
                   </ul>
                 )}
               </Link>
+            ))}
+            {COMING_SOON_MODELS.map((m) => (
+              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} variant="listing" />
             ))}
           </div>
         </div>

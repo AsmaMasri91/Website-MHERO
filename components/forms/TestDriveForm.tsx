@@ -9,8 +9,10 @@ import Link from "next/link";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { getModels } from "@/lib/i18n/data";
 import { formatCurrency } from "@/lib/financeMath";
+import { SHOWROOMS } from "@/lib/showrooms";
 import LightSelect from "@/components/forms/LightSelect";
 import DateDropdown from "@/components/forms/DateDropdown";
+import { IMAGES } from "@/lib/images";
 
 function buildTimeSlots(startMins: number, endMins: number): string[] {
   const slots: string[] = [];
@@ -31,7 +33,7 @@ const TIME_SLOTS = buildTimeSlots(OPEN_MINS, CLOSE_MINS);
 const PRIVATE_VIEWING_TIME_SLOTS = TIME_SLOTS;
 
 const TIME_WINDOWS = ["10:00 - 12:00", "15:00 - 17:00"] as const;
-const SHOWROOM_OPTIONS = ["DXB", "AUH", "Private Viewing"] as const;
+const SHOWROOM_OPTIONS = [...SHOWROOMS.map((l) => l.code), "Private Viewing"] as string[];
 const PRIVATE_VIEWING_NOTICE_HOURS = 4;
 
 /**
@@ -53,9 +55,9 @@ function isSlotWithinNotice(
 }
 
 const carImages: Record<string, string> = {
-  "mhero-1": "/images/models/mhero-1-campaign.png",
-  "mhero-2": "/images/models/mhero-2-campaign.png",
-  "mhero-2-terrain": "/images/models/mhero-2-campaign.png",
+  "mhero-1": IMAGES.models.mhero1Campaign,
+  "mhero-2": IMAGES.models.mhero2Campaign,
+  "mhero-2-terrain": IMAGES.models.mhero2Campaign,
 };
 
 const schema = z
@@ -100,7 +102,7 @@ function SectionHeader({ index, title }: { index: number; title: string }) {
       <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
         {index}
       </span>
-      <h3 className="text-base font-semibold leading-[1.4] text-mhero-black">{title}</h3>
+      <h3 className="heading-4 text-mhero-black">{title}</h3>
     </div>
   );
 }
@@ -248,7 +250,7 @@ export default function TestDriveForm() {
   if (submitted) {
     return (
       <div className="border border-mhero-fog bg-white p-10 text-center">
-        <h3 className="text-2xl font-bold text-mhero-black">
+        <h3 className="heading-3 text-mhero-black">
           {locale === "ar" ? "تم طلب تجربة القيادة" : "Test Drive Requested"}
         </h3>
         <p className="mt-3 text-mhero-steel">

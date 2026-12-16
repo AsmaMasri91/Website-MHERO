@@ -5,14 +5,15 @@ import { BlogPost } from "@/lib/types";
 import ArticleLayout from "@/components/discover/ArticleLayout";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getBlog } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const postsEn = blogData as BlogPost[];
 
 // Hero photos from the Figma design (the first article uses the photo drawn in its frame).
 const POST_HERO_IMAGES: Record<string, string> = {
-  "life-with-mhero-model-1": "/images/gallery/blog-battery-care.webp",
-  "understanding-battery-care": "/images/gallery/blog-battery-care.webp",
-  "design-philosophy-behind-mhero": "/images/gallery/blog-design-philosophy.webp",
+  "life-with-mhero-model-1": IMAGES.gallery.blogBatteryCare,
+  "understanding-battery-care": IMAGES.gallery.blogBatteryCare,
+  "design-philosophy-behind-mhero": IMAGES.gallery.blogDesignPhilosophy,
 };
 
 export function generateStaticParams() {

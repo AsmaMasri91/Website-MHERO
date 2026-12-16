@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import TestDriveForm from "@/components/forms/TestDriveForm";
 import { getServerDictionary } from "@/lib/i18n/server";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Book a Test Drive",
@@ -23,7 +24,7 @@ export default function TestDrivePage() {
         compact
         title={dict.common.bookTestDrive}
         description={dict.testDrive.description}
-        image="/images/heroes/test-drive-hero.webp"
+        image={IMAGES.heroes.testDriveHero}
         imageLabel="Book a MHERO test drive"
       />
 
@@ -46,7 +47,7 @@ export default function TestDrivePage() {
       <section data-tone="light" className="section-y bg-mhero-fog/30">
         <div className="container-mhero">
           <div className="mb-8">
-            <h2 className="text-2xl font-semibold text-mhero-black sm:text-3xl">{dict.testDrive.requestTitle}</h2>
+            <h2 className="heading-2 text-mhero-black">{dict.testDrive.requestTitle}</h2>
             <p className="mt-2 text-sm text-mhero-steel">{dict.testDrive.requestSubtitle}</p>
           </div>
           <div className="mx-auto max-w-5xl">

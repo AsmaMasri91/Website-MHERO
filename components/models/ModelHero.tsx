@@ -71,7 +71,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="max-w-[900px] text-4xl font-extrabold uppercase leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl"
+          className="heading-1 max-w-[900px] uppercase text-white"
         >
           {d.heroHeadline}
         </motion.h1>

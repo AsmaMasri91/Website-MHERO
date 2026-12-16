@@ -3,6 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import Section from "@/components/ui/Section";
 import CompareDragDrop from "@/components/models/CompareDragDrop";
 import { getServerDictionary } from "@/lib/i18n/server";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Compare Models",
@@ -18,7 +19,7 @@ export default function ComparePage() {
         compact
         title={dict.models.compareTitle}
         description={dict.models.compareDescription}
-        image="/images/heroes/contact-hero.webp"
+        image={IMAGES.heroes.contactHero}
         imageLabel="Compare MHERO models"
       />
       <Section>

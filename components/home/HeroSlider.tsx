@@ -86,7 +86,7 @@ export default function HeroSlider() {
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             className="max-w-xl"
           >
-            <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl">
+            <h1 className="heading-1 text-white">
               {slide.title}
             </h1>
             <p className="mt-5 text-base text-white/70 md:text-lg">

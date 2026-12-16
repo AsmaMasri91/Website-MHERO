@@ -70,7 +70,7 @@ export default function OffersHeroForm() {
     <div className="bg-white p-6 text-mhero-black sm:p-8">
       {submitted ? (
         <div role="status" className="py-6 text-center">
-          <h2 className="text-xl font-bold">{o.formSuccessTitle}</h2>
+          <h2 className="heading-3">{o.formSuccessTitle}</h2>
           <p className="mt-3 text-sm text-mhero-steel">{o.formSuccessBody}</p>
           <button type="button" onClick={() => setSubmitted(false)} className="btn-dark mt-6 w-full">
             {o.formAnother}
@@ -78,7 +78,7 @@ export default function OffersHeroForm() {
         </div>
       ) : (
         <>
-          <h2 className="text-2xl font-bold leading-[1.3]">{o.formTitle}</h2>
+          <h2 className="heading-2">{o.formTitle}</h2>
           <p className="mt-4 text-sm text-mhero-steel">{o.formSubtitle}</p>
           <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-4 space-y-4">
             <Field id="oh-name" label={dict.forms.fullName} error={errors.fullName?.message}>

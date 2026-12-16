@@ -3,6 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import ArticleCard from "@/components/ui/ArticleCard";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getNews } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "News",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 
 // Photo from the Figma news article frame.
 const NEWS_IMAGES: Record<string, string> = {
-  "mhero-opens-flagship-showroom": "/images/gallery/blog-life-with-mhero.webp",
+  "mhero-opens-flagship-showroom": IMAGES.gallery.blogLifeWithMhero,
 };
 
 export default function NewsListPage() {
@@ -24,13 +25,14 @@ export default function NewsListPage() {
         compact
         title={dict.discover.newsTitle}
         description={dict.discover.newsDescription}
-        image="/images/gallery/blog-life-with-mhero.webp"
+        image={IMAGES.gallery.blogLifeWithMhero}
         imageLabel="MHERO newsroom"
       />
       <section data-tone="light" className="section-y bg-white">
         <div className="container-mhero grid gap-6 md:grid-cols-3">
           {news.map((article) => (
             <ArticleCard
+              headingLevel={2}
               key={article.slug}
               href={`/discover/news/${article.slug}`}
               image={NEWS_IMAGES[article.slug]}

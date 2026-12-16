@@ -3,12 +3,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale } from "@/components/i18n/LocaleProvider";
+import ComingSoonCard from "@/components/models/ComingSoonCard";
+import { COMING_SOON_MODELS } from "@/lib/comingSoon";
 import { getModels } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const modelImages: Record<string, string> = {
-  "mhero-1": "/images/models/mhero-1-campaign.png",
-  "mhero-2": "/images/models/mhero-2-campaign.png",
-  "mhero-2-terrain": "/images/models/mhero-2-campaign.png",
+  "mhero-1": IMAGES.models.mhero1Campaign,
+  "mhero-2": IMAGES.models.mhero2Campaign,
+  "mhero-2-terrain": IMAGES.models.mhero2Campaign,
 };
 
 export default function ModelsMegaMenu({
@@ -50,7 +53,7 @@ export default function ModelsMegaMenu({
           {/* Left rail */}
           <div className="col-span-3 flex flex-col border-e border-white/10 pe-8">
             <p className="eyebrow mb-3">{dict.nav.modelsRange}</p>
-            <h3 className="text-xl font-bold leading-tight text-white">
+            <h3 className="heading-3 text-white">
               {dict.nav.exploreEveryModel}
             </h3>
             <p className="mt-3 text-sm text-white/50">
@@ -76,68 +79,38 @@ export default function ModelsMegaMenu({
             </div>
           </div>
 
-          {/* Model cards */}
-          <div className="col-span-9 grid grid-cols-2 gap-4">
-            {mhero1 && (
+          {/* Model cards: one card per model, plus announced models */}
+          <div className="col-span-9 grid grid-cols-4 gap-4">
+            {[mhero1, mhero2Prime, mhero2Terrain].filter(Boolean).map((model) => (
               <Link
-                href={`/models/${mhero1.slug}`}
+                key={model!.slug}
+                href={`/models/${model!.slug}`}
                 onClick={onNavigate}
-                className="group/card overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors hover:border-white/30"
+                className="group/card flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors hover:border-white/30"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <Image
-                    src={modelImages[mhero1.slug]}
-                    alt={mhero1.name}
+                    src={modelImages[model!.slug]}
+                    alt={model!.name}
                     fill
+                    sizes="20vw"
                     className="scale-110 object-cover transition-transform duration-700 ease-premium group-hover/card:scale-[1.18]"
                   />
                 </div>
                 <div className="p-4">
-                  <div className="flex items-center gap-2">
-                    <h4 className="text-base font-bold">{mhero1.name}</h4>
-                    {mhero1.powertrain && <PowertrainTag value={mhero1.powertrain} />}
-                  </div>
-                  <p className="mt-1 text-xs text-white/50">{mhero1.shortDescription}</p>
+                  <h4 className="heading-4">{model!.name}</h4>
+                  {model!.powertrain && (
+                    <div className="mt-2">
+                      <PowertrainTag value={model!.powertrain} />
+                    </div>
+                  )}
+                  <p className="mt-2 text-xs text-white/50">{model!.tagline}</p>
                 </div>
               </Link>
-            )}
-
-            {mhero2Prime && mhero2Terrain && (
-              <div className="group/card overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors hover:border-white/30 focus-within:border-white/30">
-                <div className="relative aspect-[4/3] w-full overflow-hidden">
-                  <Image
-                    src={modelImages[mhero2Prime.slug]}
-                    alt="MHERO II"
-                    fill
-                    className="scale-110 object-cover transition-transform duration-700 ease-premium group-hover/card:scale-[1.18]"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 flex translate-y-2 gap-2 bg-gradient-to-t from-black/85 to-transparent p-4 pt-12 opacity-0 transition-all duration-300 group-focus-within/card:translate-y-0 group-focus-within/card:opacity-100 group-hover/card:translate-y-0 group-hover/card:opacity-100">
-                    {[
-                      { slug: mhero2Prime.slug, label: locale === "ar" ? "برايم" : "Prime" },
-                      { slug: mhero2Terrain.slug, label: locale === "ar" ? "تيرين" : "Terrain" },
-                    ].map((v) => (
-                      <Link
-                        key={v.slug}
-                        href={`/models/${v.slug}`}
-                        onClick={onNavigate}
-                        className="flex-1 border border-white/30 bg-black/50 px-3 py-2.5 text-center text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-mhero-black"
-                      >
-                        {v.label}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-                <div className="p-4">
-                  <div className="flex items-center gap-2">
-                    <h4 className="text-base font-bold">MHERO II</h4>
-                    {mhero2Prime.powertrain && <PowertrainTag value={mhero2Prime.powertrain} />}
-                  </div>
-                  <p className="mt-1 text-xs text-white/50">
-                    {locale === "ar" ? "اختر الفئة" : "Choose your variant"}
-                  </p>
-                </div>
-              </div>
-            )}
+            ))}
+            {COMING_SOON_MODELS.map((m) => (
+              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} variant="menu" />
+            ))}
           </div>
         </div>
       </div>

@@ -11,6 +11,7 @@ export default function ArticleCard({
   title,
   excerpt,
   cta,
+  headingLevel = 3,
 }: {
   href: string;
   image?: string;
@@ -19,7 +20,10 @@ export default function ArticleCard({
   title: string;
   excerpt: string;
   cta: string;
+  /** Use 2 on listing pages where the cards are the top-level sections. */
+  headingLevel?: 2 | 3;
 }) {
+  const Heading = headingLevel === 2 ? "h2" : "h3";
   return (
     <Link
       href={href}
@@ -40,7 +44,7 @@ export default function ArticleCard({
       </div>
       <div className="flex flex-col gap-3 p-6">
         <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{meta}</p>
-        <h3 className="text-lg font-bold leading-[1.35] text-mhero-black">{title}</h3>
+        <Heading className="heading-4 text-mhero-black">{title}</Heading>
         <p className="text-sm text-mhero-steel">{excerpt}</p>
         <span className="text-sm font-semibold leading-[1.4] text-mhero-black">
           {cta}{" "}

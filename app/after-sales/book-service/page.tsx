@@ -3,6 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import Section from "@/components/ui/Section";
 import ServiceBookingForm from "@/components/forms/ServiceBookingForm";
 import { getServerDictionary } from "@/lib/i18n/server";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Book a Service",
@@ -24,7 +25,7 @@ export default function BookServicePage() {
         compact
         title={dict.afterSales.bookServiceTitle}
         description={dict.afterSales.bookServiceHeroDescription}
-        image="/images/heroes/book-service-hero.webp"
+        image={IMAGES.heroes.bookServiceHero}
         imageLabel="MHERO service centre appointment"
       />
 

@@ -315,7 +315,73 @@
           "value": "2,080 mm"
         }
       ],
-      "dimensionsImageLabel": "MHERO I dimension line drawing"
+      "dimensionsImageLabel": "MHERO I dimension line drawing",
+      "exteriorEyebrow": "Exterior",
+      "interiorEyebrow": "Interior",
+      "exteriorItems": [
+        {
+          "title": "Making a Bold Entrance",
+          "body": "The commanding vehicle front is complemented by numerous edges and corners, as well as prominent air intakes on the hood. Striking LED headlights, adorned with a band of light, amplify the bold presence.",
+          "imageLabel": "MHERO I front three-quarter on the road"
+        },
+        {
+          "title": "A Departure With Presence",
+          "body": "Edgy and functional, the MHERO I's rear design captivates with its prominent vertically stacked taillights and rearward-extending trunk extension, adding an additional 20 litres of cargo space.",
+          "imageLabel": "MHERO I rear three-quarter off-road"
+        },
+        {
+          "title": "Tougher Than Granite",
+          "body": "The MHERO I excels beyond paved roads, setting new standards in off-road performance. Its rugged design ensures exceptional capability even in the toughest terrains, making every adventure an exhilarating experience.",
+          "imageLabel": "MHERO I climbing rocky terrain"
+        },
+        {
+          "title": "Unstoppable Traction",
+          "body": "The MHERO I is equipped with three differential locks. In challenging terrain, these locks ensure continuous traction for each wheel, guaranteeing the relentless progress of the MHERO I.",
+          "imageLabel": "MHERO I differential lock traction"
+        },
+        {
+          "title": "Rear Wheel Intelligent Driving",
+          "body": "With a minimum turning radius of 5.1 meters, the Rear Wheel Steering Assistance offers exceptional agility, making the MHERO I maneuverable in tight spaces and urban environments, despite its size.",
+          "imageLabel": "MHERO I rear wheel steering"
+        },
+        {
+          "title": "Crab Moving Mode",
+          "body": "Crab Moving Mode synchronizes the rear wheels with the front ones, allowing diagonal movement at low speeds, up to 10.6°. This feature enables the MHERO I to effortlessly navigate off-road trails or maneuver with ease in parking situations.",
+          "imageLabel": "MHERO I crab moving mode"
+        }
+      ],
+      "interiorItems": [
+        {
+          "title": "Premium Cockpit",
+          "body": "Experience the epitome of luxury in the MHERO I's premium cockpit. Crafted with fine wood, satin-finished steel, and sumptuous leather, every detail exudes sophistication. The intelligent interactive cockpit features a multifunctional gear and driving mode selector, reminiscent of a private jet.",
+          "imageLabel": "MHERO I premium cockpit interior"
+        },
+        {
+          "title": "Multimedia",
+          "body": "A central infotainment display keeps the driver connected with navigation, media, and vehicle settings at a glance, paired with an immersive sound system tuned for the cabin.",
+          "imageLabel": "MHERO I multimedia display"
+        },
+        {
+          "title": "Driving Assistance",
+          "body": "An array of driving assistance systems supports the driver across diverse routes and terrains, from lane monitoring to surround-view cameras.",
+          "imageLabel": "MHERO I driving assistance display"
+        },
+        {
+          "title": "Comfort & Climate",
+          "body": "Intelligent climate control and active noise cancellation keep passengers comfortable throughout the journey, whatever the terrain outside.",
+          "imageLabel": "MHERO I climate controls"
+        },
+        {
+          "title": "Rear Seat Amenities",
+          "body": "Rear passengers enjoy generous space, dedicated climate zones, and a front and rear sunroof that floods the cabin with natural light.",
+          "imageLabel": "MHERO I rear seats"
+        },
+        {
+          "title": "40-20-40 Split",
+          "body": "A versatile 40-20-40 split rear bench folds to suit passengers, cargo, or both — adapting the cabin to whatever the journey demands.",
+          "imageLabel": "MHERO I folded rear seats"
+        }
+      ]
     }
   },
   {

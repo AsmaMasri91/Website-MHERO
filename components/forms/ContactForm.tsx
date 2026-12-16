@@ -9,6 +9,7 @@ import { getModels } from "@/lib/i18n/data";
 import LightSelect from "@/components/forms/LightSelect";
 import PhoneField from "@/components/forms/PhoneField";
 import { FormField } from "@/components/forms/TestDriveForm";
+import { SHOWROOMS } from "@/lib/showrooms";
 import { buildMailDraft, openMailDraft } from "@/lib/forms/mailDraft";
 
 const required = z.string().trim().min(1, "Required");
@@ -48,7 +49,7 @@ function StepHeading({ index, title }: { index: number; title: string }) {
       >
         {index}
       </span>
-      <h3 className="text-base font-semibold text-mhero-black">{title}</h3>
+      <h3 className="heading-4 text-mhero-black">{title}</h3>
     </div>
   );
 }
@@ -82,10 +83,12 @@ export default function ContactForm() {
     { value: "ms", label: dict.forms.titleMs },
     { value: "dr", label: dict.forms.titleDr },
   ];
-  const locations = [
-    { value: "abu-dhabi", label: dict.contact.locationAbuDhabi },
-    { value: "dubai", label: dict.contact.locationDubai },
-  ];
+  const cityLabels: Record<string, string> = {
+    abuDhabi: dict.contact.locationAbuDhabi,
+    dubai: dict.contact.locationDubai,
+  };
+  // Same list as the Showrooms section below.
+  const locations = SHOWROOMS.map((l) => ({ value: l.formValue, label: cityLabels[l.id] ?? dict.showrooms.locations[l.id].name }));
   const modelOptions = models.map((m) => ({ value: m.slug, label: m.name }));
 
   const onSubmit = (values: FormValues) => {
@@ -113,7 +116,7 @@ export default function ContactForm() {
         role="status"
         className="flex flex-col items-start gap-4 border border-mhero-fog bg-white p-6 shadow-[0_20px_60px_rgba(20,20,22,0.07)] sm:p-10"
       >
-        <h2 className="text-2xl font-bold leading-[1.3] text-mhero-black">{dict.contact.draftTitle}</h2>
+        <h2 className="heading-2 text-mhero-black">{dict.contact.draftTitle}</h2>
         <p className="text-mhero-steel">{dict.contact.draftBody}</p>
         <p className="text-sm text-mhero-steel">
           {dict.contact.draftFallback}{" "}
@@ -140,7 +143,7 @@ export default function ContactForm() {
       noValidate
     >
       <div className="flex flex-col gap-2 border-b border-mhero-fog pb-8">
-        <h2 className="text-2xl font-bold leading-[1.3] text-mhero-black md:text-3xl">{dict.contact.sendMessage}</h2>
+        <h2 className="heading-2 text-mhero-black">{dict.contact.sendMessage}</h2>
         <p className="text-base text-mhero-steel">{dict.contact.sendMessageDescription}</p>
       </div>
 

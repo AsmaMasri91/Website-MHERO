@@ -137,6 +137,8 @@ export interface Offer {
   cardTitle?: string;
   cardHighlights?: string[];
   validUntil: string;
+  /** Set to false to switch the offer off: /offers then shows the "no offer live" page. */
+  live?: boolean;
   terms: string[];
   termsSections?: OfferTermsSection[];
 }

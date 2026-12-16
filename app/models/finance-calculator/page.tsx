@@ -3,6 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import Section from "@/components/ui/Section";
 import FinanceCalculator from "@/components/finance/FinanceCalculator";
 import { getServerDictionary } from "@/lib/i18n/server";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Finance Calculator",
@@ -22,7 +23,7 @@ export default function FinanceCalculatorPage({
         compact
         title={dict.finance.title}
         description={dict.finance.description}
-        image="/images/models/cabin-premium.webp"
+        image={IMAGES.models.cabinPremium}
         imageLabel="MHERO finance calculator"
       />
       <Section>

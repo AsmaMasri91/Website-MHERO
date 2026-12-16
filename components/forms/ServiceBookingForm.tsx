@@ -254,7 +254,7 @@ function Accordion({
         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mhero-black text-xs font-bold text-white">
           {index}
         </span>
-        <h3 className="flex-1 text-sm font-semibold uppercase tracking-widest2 text-mhero-black">{title}</h3>
+        <h3 className="heading-label flex-1 text-mhero-black">{title}</h3>
         <ChevronIcon open={open} />
       </button>
       {open && <div className="border-t border-mhero-fog p-6 pt-6">{children}</div>}
@@ -411,7 +411,7 @@ function TermsModal({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4">
       <div className="max-h-[85vh] w-full max-w-[560px] overflow-y-auto border border-mhero-fog bg-white p-6 md:p-8">
-        <h3 className="text-2xl font-bold text-mhero-black">{heading}</h3>
+        <h3 className="heading-3 text-mhero-black">{heading}</h3>
         <p className="mt-4 text-sm font-bold text-mhero-black">{subheading}</p>
         <p className="mt-2 text-sm leading-relaxed text-mhero-steel">{intro}</p>
         {sections.map((section) => (
@@ -690,7 +690,7 @@ export default function ServiceBookingForm() {
               <path d="M5 13l4 4L19 7" stroke="#1a1a1a" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
-          <h3 className="mt-4 text-2xl font-bold text-mhero-black">{sb.bookingConfirmed}</h3>
+          <h3 className="heading-3 mt-4 text-mhero-black">{sb.bookingConfirmed}</h3>
 
           <dl className="mt-6 space-y-2 text-start text-sm">
             <div className="flex justify-between border-b border-mhero-fog pb-2">
@@ -779,7 +779,7 @@ export default function ServiceBookingForm() {
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-6" noValidate>
       <div className="border border-mhero-fog bg-white p-6 md:p-8">
-        <h2 className="text-2xl font-bold leading-tight text-mhero-black md:text-3xl">
+        <h2 className="heading-2 text-mhero-black">
           {sb.pageTitleLine1}
           <br />
           {sb.pageTitleLine2}
@@ -1198,7 +1198,7 @@ export default function ServiceBookingForm() {
 
       {showFormBody && (
         <div>
-          <h3 className="mb-4 border-b border-mhero-fog pb-4 text-sm font-semibold uppercase tracking-widest2 text-mhero-black">
+          <h3 className="heading-label mb-4 border-b border-mhero-fog pb-4 text-mhero-black">
             {sb.pickupDropoffHeading}
           </h3>
           <div className="flex flex-wrap gap-x-8 gap-y-6">

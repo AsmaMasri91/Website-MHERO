@@ -3,6 +3,7 @@ import PageHero from "@/components/ui/PageHero";
 import ArticleCard from "@/components/ui/ArticleCard";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getBlog } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -11,9 +12,9 @@ export const metadata: Metadata = {
 
 // Photos supplied in the Figma design.
 const POST_IMAGES: Record<string, string> = {
-  "life-with-mhero-model-1": "/images/gallery/blog-life-with-mhero.webp",
-  "understanding-battery-care": "/images/gallery/blog-battery-care.webp",
-  "design-philosophy-behind-mhero": "/images/gallery/blog-design-philosophy.webp",
+  "life-with-mhero-model-1": IMAGES.gallery.blogLifeWithMhero,
+  "understanding-battery-care": IMAGES.gallery.blogBatteryCare,
+  "design-philosophy-behind-mhero": IMAGES.gallery.blogDesignPhilosophy,
 };
 
 export default function BlogListPage() {
@@ -26,13 +27,14 @@ export default function BlogListPage() {
         compact
         title={dict.discover.blogTitle}
         description={dict.discover.blogDescription}
-        image="/images/heroes/blog-hero.webp"
+        image={IMAGES.heroes.blogHero}
         imageLabel="MHERO blog"
       />
       <section data-tone="light" className="section-y bg-white">
         <div className="container-mhero grid gap-6 md:grid-cols-3">
           {posts.map((post) => (
             <ArticleCard
+              headingLevel={2}
               key={post.slug}
               href={`/discover/blog/${post.slug}`}
               image={POST_IMAGES[post.slug]}

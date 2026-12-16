@@ -7,11 +7,12 @@ import { VehicleModel } from "@/lib/types";
 import { calculateLoan, formatCurrency } from "@/lib/financeMath";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { getModels } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const modelImages: Record<string, string> = {
-  "mhero-1": "/images/models/mhero-1-campaign.png",
-  "mhero-2": "/images/models/mhero-2-campaign.png",
-  "mhero-2-terrain": "/images/models/mhero-2-campaign.png",
+  "mhero-1": IMAGES.models.mhero1Campaign,
+  "mhero-2": IMAGES.models.mhero2Campaign,
+  "mhero-2-terrain": IMAGES.models.mhero2Campaign,
 };
 
 interface Selection {
@@ -63,7 +64,7 @@ export default function FinanceCalculator({
       {/* Left: select vehicle */}
       <div>
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h3 className="text-xl font-bold">{dict.finance.selectVehicleHeading}</h3>
+          <h2 className="heading-3">{dict.finance.selectVehicleHeading}</h2>
           <p className="text-sm text-mhero-steel">
             {dict.common.startingFrom} <span className="font-semibold text-mhero-black">{formatCurrency(lowestPrice, selected.model.currency)}</span>
           </p>
@@ -127,7 +128,7 @@ export default function FinanceCalculator({
       {/* Right: configure plan + summary */}
       <div className="flex flex-col gap-6">
         <div className="rounded-2xl border border-mhero-fog bg-white p-8 shadow-sm">
-          <h3 className="text-xl font-bold text-mhero-black">{dict.finance.configurePlan}</h3>
+          <h2 className="heading-3 text-mhero-black">{dict.finance.configurePlan}</h2>
           <p className="mt-1 text-sm text-mhero-steel">{dict.finance.configurePlanDescription}</p>
 
           <div className="mt-8">

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import SocialIcons from "@/components/layout/SocialIcons";
+import { IMAGES } from "@/lib/images";
 
 export default function Footer() {
   const { dict } = useLocale();
@@ -58,7 +59,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-[1fr_repeat(4,auto)] lg:gap-x-36">
           <div className="col-span-2 md:col-span-1">
             <Image
-              src="/images/mhero-logo.png"
+              src={IMAGES.root.mheroLogo}
               alt="MHERO"
               width={392}
               height={79}
@@ -71,9 +72,9 @@ export default function Footer() {
 
           {columns.map((col) => (
             <div key={col.title} className="lg:w-max">
-              <h3 className="text-sm font-semibold uppercase tracking-widest2 text-white/60">
+              <h2 className="heading-label text-white/60">
                 {col.title}
-              </h3>
+              </h2>
               <ul className="mt-5 space-y-4">
                 {col.links.map((link) => (
                   <li key={link.href}>

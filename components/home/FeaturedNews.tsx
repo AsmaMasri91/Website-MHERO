@@ -41,7 +41,7 @@ export default function FeaturedNews() {
                   { year: "numeric", month: "long", day: "numeric" }
                 )}
               </p>
-              <h3 className="mt-3 text-lg font-bold text-mhero-black">
+              <h3 className="heading-4 mt-3 text-mhero-black">
                 {article.title}
               </h3>
               <p className="mt-2 text-sm text-mhero-steel">

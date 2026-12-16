@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
+import { IMAGES } from "@/lib/images";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -36,7 +37,7 @@ export default function LogoStoryHero({
         >
           <div className="relative h-16 w-16 md:h-24 md:w-24">
             <Image
-              src="/images/about-logo-statue.png"
+              src={IMAGES.root.aboutLogoStatue}
               alt="MHERO heritage emblem"
               fill
               className="object-contain"
@@ -45,7 +46,7 @@ export default function LogoStoryHero({
           </div>
           <div className="relative h-12 w-12 md:h-16 md:w-16">
             <Image
-              src="/images/about-logo-m.png"
+              src={IMAGES.root.aboutLogoM}
               alt="MHERO M mark"
               fill
               className="object-contain"
@@ -54,15 +55,15 @@ export default function LogoStoryHero({
           </div>
         </motion.div>
 
-        <motion.h1
+        <motion.h2
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.9, ease: EASE }}
-          className="mt-10 text-3xl font-bold leading-tight tracking-tight md:text-5xl"
+          className="heading-2 mt-10"
         >
           <span className="block font-extrabold">{headlineLine1}</span>
           <span className="block font-normal">{headlineLine2}</span>
-        </motion.h1>
+        </motion.h2>
 
         <motion.p
           initial={{ opacity: 0, y: 16 }}

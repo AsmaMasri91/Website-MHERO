@@ -8,6 +8,7 @@ import FilterSidebar, { Filters } from "@/components/pre-owned/FilterSidebar";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { getPreOwned } from "@/lib/i18n/data";
 import { PreOwnedVehicle } from "@/lib/types";
+import { IMAGES } from "@/lib/images";
 
 export default function PreOwnedPage() {
   const { locale, dict } = useLocale();
@@ -71,7 +72,7 @@ export default function PreOwnedPage() {
         compact
         title={dict.preOwned.title}
         description={dict.preOwned.description}
-        image="/images/heroes/legal-hero.webp"
+        image={IMAGES.heroes.legalHero}
         imageLabel="Certified pre-owned MHERO vehicles"
       />
       <Section>
@@ -91,7 +92,7 @@ export default function PreOwnedPage() {
 
           <div>
             <div className="mb-6 flex items-baseline justify-between">
-              <h2 className="text-2xl font-bold tracking-tight text-mhero-black md:text-3xl">
+              <h2 className="heading-2 text-mhero-black">
                 {dict.preOwned.availableNow}
               </h2>
               <p className="text-sm text-mhero-steel">

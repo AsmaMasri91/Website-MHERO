@@ -6,6 +6,7 @@ import LogoStoryHero from "@/components/discover/LogoStoryHero";
 import StackingHeroCards from "@/components/discover/StackingHeroCards";
 import NumberedSlider from "@/components/models/NumberedSlider";
 import { getServerDictionary } from "@/lib/i18n/server";
+import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -20,7 +21,7 @@ export default function AboutPage() {
       <PageHero
         compact
         title={dict.discover.aboutTitle}
-        image="/images/heroes/about-hero.webp"
+        image={IMAGES.heroes.aboutHero}
         imageLabel="MHERO brand studio"
       />
 
@@ -38,7 +39,7 @@ export default function AboutPage() {
         <p className="max-w-4xl text-lg text-white/70">{dict.discover.technologyParkBody}</p>
         <div className="relative mt-12 aspect-[3/2] w-full overflow-hidden md:aspect-[21/9]">
           <Image
-            src="/images/mhero-technology-park.png"
+            src={IMAGES.root.mheroTechnologyPark}
             alt="MHERO Technology Park aerial view"
             fill
             className="object-cover"
@@ -54,7 +55,7 @@ export default function AboutPage() {
         </div>
         <div className="mt-12">
           <div className="relative aspect-[21/9] w-full overflow-hidden">
-            <Image src="/images/gallery/night-exterior.webp" alt="Night exterior lighting signature" fill className="object-cover" />
+            <Image src={IMAGES.gallery.nightExterior} alt="Night exterior lighting signature" fill className="object-cover" />
           </div>
         </div>
       </Section>

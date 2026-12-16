@@ -41,7 +41,7 @@ export default function DesignGallery({ slides }: { slides: DesignGallerySlide[]
       </div>
 
       <div className="mt-6 max-w-2xl">
-        <h3 className="text-lg font-bold text-mhero-black">{slide.heading}</h3>
+        <h3 className="heading-4 text-mhero-black">{slide.heading}</h3>
         <p className="mt-2 text-sm text-mhero-steel">{slide.body}</p>
       </div>
     </div>

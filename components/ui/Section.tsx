@@ -49,7 +49,7 @@ export default function Section({
               )}
               {title && (
                 <h2
-                  className="text-start text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl"
+                  className="heading-2 text-start"
                 >
                   {title}
                 </h2>

@@ -35,7 +35,7 @@ export default function StatementSection({
   return (
     <section data-tone="light" className="section-y bg-white">
       <div className="container-mhero">
-        <h2 className="max-w-3xl text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-mhero-black">
+        <h2 className="heading-2 max-w-3xl text-mhero-black">
           {headline}
         </h2>
         <p className="mt-6 max-w-2xl text-base text-mhero-steel md:text-lg">{body}</p>

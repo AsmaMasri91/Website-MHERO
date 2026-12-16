@@ -5,7 +5,7 @@ export default function SpecsTable({ groups }: { groups: ModelSpecGroup[] }) {
     <div className="grid gap-8 md:grid-cols-3">
       {groups.map((group) => (
         <div key={group.label} className="rounded-2xl border border-mhero-fog bg-white p-6 shadow-sm">
-          <h3 className="text-sm font-semibold uppercase tracking-widest2 text-mhero-black">
+          <h3 className="heading-label text-mhero-black">
             {group.label}
           </h3>
           <dl className="mt-4 space-y-3">

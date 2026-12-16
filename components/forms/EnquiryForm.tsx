@@ -65,7 +65,7 @@ export default function EnquiryForm({ subject }: { subject: string }) {
               className="w-full max-w-md rounded-2xl border border-white/10 bg-mhero-charcoal p-8 text-white"
             >
               <div className="flex items-center justify-between">
-                <h3 className="text-lg font-bold">
+                <h3 className="heading-4">
                   {locale === "ar" ? `استفسار — ${subject}` : `Enquire — ${subject}`}
                 </h3>
                 <button onClick={close} aria-label="Close" className="text-white/50 hover:text-white">
