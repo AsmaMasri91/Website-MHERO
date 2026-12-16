@@ -35,7 +35,7 @@ export default function PageHero({
 }) {
   return (
     <section
-      className={`relative flex items-end overflow-hidden bg-mhero-black ${tall ? "min-h-[840px]" : compact ? "min-h-[640px]" : "min-h-[88vh]"}`}
+      className={`relative flex items-end overflow-clip bg-mhero-black ${tall ? "aspect-[3/4] lg:aspect-[16/9]" : compact ? "aspect-[3/4] sm:aspect-[16/9] lg:aspect-[9/4]" : "aspect-[3/4] sm:aspect-[4/3] lg:aspect-[16/9]"}`}
     >
       <motion.div
         initial={{ opacity: 0, scale: 1.08 }}

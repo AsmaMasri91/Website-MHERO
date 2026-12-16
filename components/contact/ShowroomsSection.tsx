@@ -20,7 +20,7 @@ export default function ShowroomsSection() {
 
   return (
     <Section id="showrooms" tone="tint" className="!bg-mhero-white">
-      <div className="mb-8 flex max-w-2xl flex-col gap-4 md:mb-10">
+      <div className="mb-8 flex max-w-2xl flex-col gap-4">
         <h2 className="heading-2">{t.title}</h2>
         <p className="text-base text-mhero-steel md:text-lg">
           {t.description} {t.callPrefix}{" "}
@@ -31,7 +31,7 @@ export default function ShowroomsSection() {
         </p>
       </div>
 
-      <div role="group" aria-label={t.filterLabel} className="mb-8 flex flex-wrap gap-2 md:mb-10">
+      <div role="group" aria-label={t.filterLabel} className="mb-8 flex flex-wrap gap-2">
         {FILTERS.map((option) => (
           <button
             key={option}

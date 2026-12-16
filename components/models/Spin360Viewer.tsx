@@ -26,7 +26,7 @@ export default function Spin360Viewer({
 
   return (
     <div className="w-full select-none">
-    <div className="group relative h-[440px] w-full overflow-hidden bg-mhero-white">
+    <div className="group relative aspect-[4/3] w-full overflow-hidden md:aspect-[16/9] bg-mhero-white">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src || fallbackSrc}

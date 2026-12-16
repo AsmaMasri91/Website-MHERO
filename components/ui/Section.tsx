@@ -36,7 +36,7 @@ export default function Section({
     >
       <div className="container-mhero">
         {(title || description) && (
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-x-6 gap-y-4 md:mb-16">
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
             <div className="max-w-2xl text-start">
               {showEyebrow && eyebrow && (
                 <p

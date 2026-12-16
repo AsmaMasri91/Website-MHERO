@@ -29,7 +29,7 @@ export default function ArticleCard({
       href={href}
       className="group flex flex-col border border-mhero-fog bg-white transition-shadow duration-300 hover:shadow-xl"
     >
-      <div className="relative h-[315px] w-full overflow-hidden">
+      <div className="relative aspect-[4/3] w-full overflow-hidden">
         {image ? (
           <Image
             src={image}

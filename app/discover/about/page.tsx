@@ -37,7 +37,7 @@ export default function AboutPage() {
 
       <Section light={false} title={dict.discover.technologyParkTitle}>
         <p className="max-w-4xl text-lg text-white/70">{dict.discover.technologyParkBody}</p>
-        <div className="relative mt-12 aspect-[3/2] w-full overflow-hidden md:aspect-[21/9]">
+        <div className="relative mt-8 aspect-[3/2] w-full overflow-hidden md:aspect-[21/9]">
           <Image
             src={IMAGES.root.mheroTechnologyPark}
             alt="MHERO Technology Park aerial view"
@@ -53,7 +53,7 @@ export default function AboutPage() {
           <p>{dict.discover.alGhurairBody2}</p>
           <p>{dict.discover.alGhurairBody3}</p>
         </div>
-        <div className="mt-12">
+        <div className="mt-8">
           <div className="relative aspect-[21/9] w-full overflow-hidden">
             <Image src={IMAGES.gallery.nightExterior} alt="Night exterior lighting signature" fill className="object-cover" />
           </div>

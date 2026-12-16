@@ -30,7 +30,7 @@ export default function ModelsOverviewPage() {
       />
       <section data-tone="dark" className="section-y bg-[#0c0c0d] text-white">
         <div className="container-mhero">
-          <div className="mb-10 flex flex-col gap-2.5 text-start">
+          <div className="mb-8 flex flex-col gap-2 text-start">
             <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px]">
               {dict.home.rangeEyebrow}
             </p>
@@ -43,7 +43,7 @@ export default function ModelsOverviewPage() {
               <Link
                 key={model.slug}
                 href={`/models/${model.slug}`}
-                className="group relative flex h-[440px] flex-col items-start justify-end gap-2 overflow-hidden p-6"
+                className="group relative flex aspect-square flex-col items-start justify-end gap-2 overflow-hidden p-6"
               >
                 <div aria-hidden className="pointer-events-none absolute inset-0">
                   {model.heroImage ? (

@@ -56,7 +56,7 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
 
   return (
     <>
-      <section className="relative flex min-h-[520px] items-end overflow-hidden bg-mhero-black">
+      <section className="relative flex aspect-[3/4] items-end sm:aspect-[16/9] lg:aspect-[9/4] overflow-clip bg-mhero-black">
         {(image || heroImage) && (
           <Image src={image || heroImage} alt={item.name} fill priority className="object-cover" />
         )}

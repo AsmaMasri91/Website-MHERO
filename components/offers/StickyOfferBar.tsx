@@ -17,10 +17,10 @@ export default function StickyOfferBar({
 }) {
   return (
     <div className="sticky top-20 z-30 hidden border-b border-mhero-fog bg-white md:block">
-      <div className="container-mhero flex items-center gap-6 py-2">
+      <div className="container-mhero flex items-center gap-6 py-4">
         <p className="text-sm font-bold uppercase tracking-[1px] text-mhero-black">{title}</p>
         <p className="text-sm text-mhero-steel">{meta}</p>
-        <Link href={ctaHref} className="btn-primary ms-auto !px-4 !py-2.5 text-sm">
+        <Link href={ctaHref} className="btn-primary ms-auto shrink-0 whitespace-nowrap !px-6 !py-3 text-sm">
           {ctaLabel}
         </Link>
       </div>

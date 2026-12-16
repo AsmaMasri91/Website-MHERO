@@ -41,7 +41,7 @@ export default function StatementSection({
         <p className="mt-6 max-w-2xl text-base text-mhero-steel md:text-lg">{body}</p>
       </div>
 
-      <div className="relative mt-12 h-[70vh] min-h-[420px] w-full overflow-hidden">
+      <div className="relative mt-8 aspect-[4/3] w-full overflow-hidden md:aspect-[21/9]">
         {images.map((label, i) => (
           <div
             key={label}

@@ -33,7 +33,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 function Head({ eyebrowText, title, lede, dark }: { eyebrowText: string; title: string; lede?: string; dark?: boolean }) {
   // Same section header as <Section>: eyebrow, H2, description.
   return (
-    <div className="mb-12 max-w-2xl text-start md:mb-16">
+    <div className="mb-8 max-w-2xl text-start">
       {eyebrowText.trim().toLowerCase() !== title.trim().toLowerCase() && (
         <p className={`mb-2.5 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] ${dark ? "text-white" : "text-mhero-steel"}`}>
           {eyebrowText}
@@ -148,7 +148,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
               <span>{L.how.start}</span>
               <span>{L.how.end}</span>
             </div>
-            <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-0">
+            <div className="mt-8 grid gap-8 md:grid-cols-3 md:gap-0">
               {L.how.stops.map(([k, v], i) => (
                 <div key={k} className={`md:px-6 ${i > 0 ? "md:border-s md:border-white/10" : "md:ps-0"}`}>
                   <p className="mb-2 text-base font-bold uppercase text-mhero-primary">{k}</p>

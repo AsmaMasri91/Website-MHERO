@@ -46,7 +46,7 @@ export default function AfterSalesPage() {
           <div className="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service) => (
               <div key={service.id} className="flex flex-col border border-mhero-fog bg-white">
-                <div className="relative h-[232px] w-full bg-mhero-white">
+                <div className="relative aspect-[4/3] w-full bg-mhero-white">
                   {SERVICE_IMAGES[service.id] && (
                     <Image
                       src={SERVICE_IMAGES[service.id]}

@@ -35,7 +35,7 @@ export default function OffersSlider() {
 
   return (
     <section
-      className="relative h-[85vh] min-h-[520px] w-full overflow-hidden bg-mhero-black"
+      className="relative aspect-[9/16] w-full overflow-hidden sm:aspect-[4/3] lg:aspect-[16/9] bg-mhero-black"
       aria-roledescription="carousel"
       aria-label="Current offers"
     >

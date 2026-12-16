@@ -100,7 +100,7 @@ export default function ModelDetailPage({
       {/* Interactive exterior highlights */}
       <section data-tone="light" className="section-y bg-white">
         <div className="container-mhero">
-          <h2 className="heading-2 mb-10">{d.highlightsTitle}</h2>
+          <h2 className="heading-2 mb-8">{d.highlightsTitle}</h2>
           <HotspotFeature
             image={hotspotImages[model.slug]}
             imageLabel={d.exteriorImageLabel}

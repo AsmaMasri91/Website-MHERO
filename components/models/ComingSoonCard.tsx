@@ -35,7 +35,7 @@ export default function ComingSoonCard({
     );
   }
 
-  const shell = variant === "listing" ? "h-[440px] p-6" : "aspect-square p-6";
+  const shell = "aspect-square p-6";
   return (
     <div
       aria-label={`${model.name} - ${label}`}

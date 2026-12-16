@@ -43,12 +43,12 @@ export default function AccessoriesGrid({
             className="group block overflow-hidden border border-mhero-fog bg-white transition-all duration-500 ease-premium hover:-translate-y-1 hover:shadow-md"
           >
             {ACCESSORY_IMAGES[nameEn] ? (
-              <div className="relative h-[232px] w-full">
+              <div className="relative aspect-[4/3] w-full">
                 <Image src={ACCESSORY_IMAGES[nameEn]} alt="" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" />
               </div>
             ) : (
               <div aria-hidden="true">
-                <PlaceholderImage label={name} aspect="aspect-auto h-[232px]" className="h-[232px]" tone="light" />
+                <PlaceholderImage label={name} aspect="aspect-[4/3]" tone="light" />
               </div>
             )}
             <p className="flex items-center justify-between gap-2 p-6 text-lg font-bold leading-[1.35] text-mhero-black">

@@ -30,7 +30,7 @@ export default function CabinTabs({ tabs, image }: { tabs: CabinTab[]; image?: s
       </div>
 
       {/* Image with overlaid caption */}
-      <div className="relative h-[560px] overflow-hidden">
+      <div className="relative aspect-[3/4] overflow-hidden sm:aspect-[4/3] lg:aspect-[16/9]">
         {image && active === 0 ? (
           <Image src={image} alt={tab.imageLabel} fill sizes="(min-width: 768px) 70vw, 100vw" className="object-cover" />
         ) : (

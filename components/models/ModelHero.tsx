@@ -19,7 +19,7 @@ export default function ModelHero({
   const d = model.detailPage;
 
   return (
-    <section className="relative flex h-[88vh] min-h-[640px] items-end overflow-hidden bg-mhero-black md:h-[800px]">
+    <section className="relative flex aspect-[3/4] items-end overflow-clip bg-mhero-black sm:aspect-[4/3] lg:aspect-[16/9]">
       <motion.div
         initial={{ opacity: 0, scale: 1.08 }}
         animate={{ opacity: 1, scale: 1 }}

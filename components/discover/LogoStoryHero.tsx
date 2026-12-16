@@ -17,7 +17,7 @@ export default function LogoStoryHero({
   body: string;
 }) {
   return (
-    <section className="relative flex min-h-[85vh] items-center overflow-hidden bg-mhero-black text-white">
+    <section className="relative flex aspect-[3/4] items-center overflow-clip sm:aspect-[4/3] lg:aspect-[16/9] bg-mhero-black text-white">
       <div className="absolute inset-0">
         <PlaceholderImage
           label="MHERO off-road silhouette against mountain skyline"
