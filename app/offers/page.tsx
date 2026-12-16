@@ -45,21 +45,22 @@ export default function OffersPage() {
               href={`/offers/${offer.slug}`}
               className="group flex flex-col overflow-hidden border border-mhero-fog bg-white transition-shadow duration-300 hover:shadow-xl focus-visible:outline-offset-4"
             >
-              <div className="relative h-[560px] w-full overflow-hidden">
+              <div className="relative aspect-square w-full overflow-hidden bg-mhero-black">
                 {offer.image ? (
                   <Image
                     src={offer.image}
                     alt={offer.imageLabel}
                     fill
-                    className="object-cover transition-transform duration-700 ease-premium group-hover:scale-105"
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    className="object-contain"
                   />
                 ) : (
-                  <PlaceholderImage label={offer.imageLabel} aspect="aspect-auto h-full" className="h-full" tone="accent" />
+                  <PlaceholderImage label={offer.imageLabel} aspect="aspect-square" className="" tone="accent" />
                 )}
               </div>
               <div className="flex flex-1 flex-col gap-4 p-8">
                 {offer.cardEyebrow && (
-                  <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-[#174D56]">
+                  <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
                     {offer.cardEyebrow}
                   </p>
                 )}

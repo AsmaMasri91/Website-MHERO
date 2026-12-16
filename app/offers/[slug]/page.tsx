@@ -16,6 +16,7 @@ import OfferEnquiryForm from "@/components/offers/OfferEnquiryForm";
 import { OfferQuoteProvider } from "@/components/offers/OfferQuote";
 import { getServerDictionary } from "@/lib/i18n/server";
 import { getOffers } from "@/lib/i18n/data";
+import { IMAGES } from "@/lib/images";
 
 const offersEn = offersData as Offer[];
 
@@ -71,8 +72,8 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
         compact
         title={L.heroTitle}
         description={L.heroBody}
-        image={offer.image}
-        imageLabel={offer.imageLabel}
+        image={IMAGES.heroes.offersHero}
+        imageLabel="MHERO current offers"
         actions={
           <>
             <Link href="#enquire" className="btn-primary">
@@ -126,7 +127,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           </div>
           <div className="relative aspect-square w-full max-w-[520px] justify-self-end overflow-hidden border border-mhero-fog lg:w-full">
             {offer.image ? (
-              <Image src={offer.image} alt={offer.imageLabel} fill sizes="520px" className="object-cover" />
+              <Image src={offer.image} alt={offer.imageLabel} fill sizes="520px" className="object-contain" />
             ) : (
               <PlaceholderImage label={offer.imageLabel} aspect="aspect-square" showLabel={false} />
             )}
