@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import modelsData from "@/data/models.json";
 import { VehicleModel } from "@/lib/types";
+import AccessoriesGrid from "@/components/models/AccessoriesGrid";
 import Section from "@/components/ui/Section";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 import { getServerDictionary } from "@/lib/i18n/server";
@@ -118,18 +119,9 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
 
       {others.length > 0 && (
         <Section tone="tint" title={ar ? `المزيد لسيارة ${model.name}` : `More for the ${model.name}`}>
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4">
-            {others.map((o) => (
-              <Link
-                key={o.slug}
-                href={accessoryHref(model.slug, o.slug)}
-                className="group border border-mhero-fog bg-white p-6 transition-all duration-500 ease-premium hover:-translate-y-1 hover:shadow-md"
-              >
-                <p className="text-base font-bold leading-[1.35] text-mhero-black">{o.name}</p>
-                <span aria-hidden="true" className="mt-4 inline-block text-mhero-steel transition-transform group-hover:translate-x-1 rtl:rotate-180">→</span>
-              </Link>
-            ))}
-          </div>
+          <AccessoriesGrid
+            accessories={others.map((o) => ({ name: o.name, nameEn: o.nameEn, href: accessoryHref(model.slug, o.slug) }))}
+          />
         </Section>
       )}
     </>

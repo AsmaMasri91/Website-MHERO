@@ -56,7 +56,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-white/10 bg-mhero-black text-white">
       <div className="container-mhero py-16 md:py-20">
-        <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-[1fr_repeat(4,auto)] lg:gap-x-36">
+        <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-[1fr_repeat(4,auto)] lg:gap-x-10 xl:gap-x-20 2xl:gap-x-36">
           <div className="col-span-2 md:col-span-1">
             <Image
               src={IMAGES.root.mheroLogo}
@@ -91,8 +91,8 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 md:flex-row">
-          <ul className="order-1 flex flex-nowrap items-center justify-center gap-x-2 gap-y-2 md:order-1 md:gap-x-6">
+        <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 lg:flex-row">
+          <ul className="order-1 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 lg:gap-x-6">
             {legalLinks.map((link) => (
               <li key={link.href}>
                 <Link
@@ -105,11 +105,11 @@ export default function Footer() {
             ))}
           </ul>
 
-          <div className="order-2 md:order-3">
+          <div className="order-2 lg:order-3">
             <SocialIcons />
           </div>
 
-          <p className="order-3 whitespace-nowrap text-xs text-white/60 md:order-2">
+          <p className="order-3 whitespace-nowrap text-xs text-white/60 lg:order-2">
             © {new Date().getFullYear()} MHERO. {dict.footer.rights}
           </p>
         </div>

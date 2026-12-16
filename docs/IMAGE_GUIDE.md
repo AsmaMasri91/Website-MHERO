@@ -116,9 +116,9 @@ All image paths used in code live in **`lib/images.ts`** (`IMAGES.<folder>.<name
 | `/images/models/interior-beige.png` | 2866 x 1148 | 3841 | `data/ar/models.json`, `data/models.json` |
 | `/images/models/interior-black.png` | 2324 x 830 | 3774 | `data/ar/models.json`, `data/models.json` |
 | `/images/models/mhero-1-best-of-both.webp` | 474 x 316 | 10 | `app/models/[slug]/page.tsx` |
-| `/images/models/mhero-1-campaign.png` | 1234 x 1264 | 2608 | `components/finance/FinanceCalculator.tsx`, `components/forms/TestDriveForm.tsx`, `components/layout/ModelsMegaMenu.tsx`, `components/models/CompareDragDrop.tsx`, `data/ar/models.json`, `data/models.json` |
+| `/images/models/mhero-1-campaign-trim.png` | 1223 x 1264 | 2608 | `components/finance/FinanceCalculator.tsx`, `components/forms/TestDriveForm.tsx`, `components/layout/ModelsMegaMenu.tsx`, `components/models/CompareDragDrop.tsx`, `data/ar/models.json`, `data/models.json` |
 | `/images/models/mhero-2-best-of-both.webp` | 3840 x 2176 | 248 | `components/home/BestOfBothWorlds.tsx` |
-| `/images/models/mhero-2-campaign.png` | 1192 x 1194 | 2250 | `components/finance/FinanceCalculator.tsx`, `components/forms/TestDriveForm.tsx`, `components/layout/ModelsMegaMenu.tsx`, `components/models/CompareDragDrop.tsx`, `data/ar/models.json`, `data/models.json` |
+| `/images/models/mhero-2-campaign-trim.png` | 1188 x 1194 | 2250 | `components/finance/FinanceCalculator.tsx`, `components/forms/TestDriveForm.tsx`, `components/layout/ModelsMegaMenu.tsx`, `components/models/CompareDragDrop.tsx`, `data/ar/models.json`, `data/models.json` |
 | `/images/models/service-maintenance.webp` | 1000 x 1000 | 336 | `app/after-sales/page.tsx`, `lib/showrooms.ts` |
 | `/images/models/service-software.webp` | 1000 x 750 | 111 | `app/after-sales/page.tsx` |
 | `/images/offers/mhero-0-percent-5-years-mhero2.png` | 1702 x 1698 | 4573 | `data/ar/offers.json`, `data/offers.json` |

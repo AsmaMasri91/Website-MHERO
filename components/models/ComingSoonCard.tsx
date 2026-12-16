@@ -11,12 +11,10 @@ type Model = (typeof COMING_SOON_MODELS)[number];
 export default function ComingSoonCard({
   model,
   label,
-  description,
   variant = "tile",
 }: {
   model: Model;
   label: string;
-  description?: string;
   variant?: "tile" | "listing" | "menu";
 }) {
   // Menu cards match the other model cards: square image, then the name below.
@@ -33,7 +31,6 @@ export default function ComingSoonCard({
               {label}
             </span>
           </div>
-          {description && <p className="mt-1 text-xs text-white/50">{description}</p>}
         </div>
       </div>
     );

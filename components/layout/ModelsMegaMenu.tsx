@@ -93,7 +93,7 @@ export default function ModelsMegaMenu({
                     alt={mhero1.name}
                     fill
                     sizes="25vw"
-                    className="object-contain"
+                    className="object-cover"
                   />
                 </div>
                 <div className="p-4">
@@ -101,7 +101,6 @@ export default function ModelsMegaMenu({
                     <h4 className="text-base font-bold">{mhero1.name}</h4>
                     {mhero1.powertrain && <PowertrainTag value={mhero1.powertrain} />}
                   </div>
-                  <p className="mt-1 text-xs text-white/50">{mhero1.shortDescription}</p>
                 </div>
               </Link>
             )}
@@ -114,7 +113,7 @@ export default function ModelsMegaMenu({
                     alt="MHERO II"
                     fill
                     sizes="25vw"
-                    className="object-contain"
+                    className="object-cover"
                   />
                   <div className="absolute inset-x-0 bottom-0 flex translate-y-2 gap-2 bg-gradient-to-t from-black/85 to-transparent p-4 pt-12 opacity-0 transition-all duration-300 group-focus-within/card:translate-y-0 group-focus-within/card:opacity-100 group-hover/card:translate-y-0 group-hover/card:opacity-100">
                     {[
@@ -137,15 +136,12 @@ export default function ModelsMegaMenu({
                     <h4 className="text-base font-bold">MHERO II</h4>
                     {mhero2Prime.powertrain && <PowertrainTag value={mhero2Prime.powertrain} />}
                   </div>
-                  <p className="mt-1 text-xs text-white/50">
-                    {locale === "ar" ? "اختر الفئة" : "Choose your variant"}
-                  </p>
                 </div>
               </div>
             )}
 
             {COMING_SOON_MODELS.map((m) => (
-              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} description={locale === "ar" ? "التفاصيل قريبًا" : "Details coming soon."} variant="menu" />
+              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} variant="menu" />
             ))}
           </div>
         </div>
