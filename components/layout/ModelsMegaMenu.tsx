@@ -87,13 +87,13 @@ export default function ModelsMegaMenu({
                 onClick={onNavigate}
                 className="group/card overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors hover:border-white/30"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden">
+                <div className="relative aspect-square w-full overflow-hidden">
                   <Image
                     src={modelImages[mhero1.slug]}
                     alt={mhero1.name}
                     fill
                     sizes="25vw"
-                    className="scale-110 object-cover transition-transform duration-700 ease-premium group-hover/card:scale-[1.18]"
+                    className="object-contain"
                   />
                 </div>
                 <div className="p-4">
@@ -108,13 +108,13 @@ export default function ModelsMegaMenu({
 
             {mhero2Prime && mhero2Terrain && (
               <div className="group/card overflow-hidden rounded-2xl border border-white/10 bg-mhero-black transition-colors focus-within:border-white/30 hover:border-white/30">
-                <div className="relative aspect-[4/3] w-full overflow-hidden">
+                <div className="relative aspect-square w-full overflow-hidden">
                   <Image
                     src={modelImages[mhero2Prime.slug]}
                     alt="MHERO II"
                     fill
                     sizes="25vw"
-                    className="scale-110 object-cover transition-transform duration-700 ease-premium group-hover/card:scale-[1.18]"
+                    className="object-contain"
                   />
                   <div className="absolute inset-x-0 bottom-0 flex translate-y-2 gap-2 bg-gradient-to-t from-black/85 to-transparent p-4 pt-12 opacity-0 transition-all duration-300 group-focus-within/card:translate-y-0 group-focus-within/card:opacity-100 group-hover/card:translate-y-0 group-hover/card:opacity-100">
                     {[
@@ -145,7 +145,7 @@ export default function ModelsMegaMenu({
             )}
 
             {COMING_SOON_MODELS.map((m) => (
-              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} variant="menu" />
+              <ComingSoonCard key={m.slug} model={m} label={dict.models.comingSoon} description={locale === "ar" ? "التفاصيل قريبًا" : "Details coming soon."} variant="menu" />
             ))}
           </div>
         </div>
