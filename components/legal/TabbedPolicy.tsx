@@ -39,7 +39,7 @@ function RichText({ text }: { text: string }) {
 
 function Blocks({ blocks }: { blocks: PolicyBlock[] }) {
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       {blocks.map((block, i) => {
         if (block.type === "h3") {
           return (
@@ -50,9 +50,9 @@ function Blocks({ blocks }: { blocks: PolicyBlock[] }) {
         }
         if (block.type === "ul") {
           return (
-            <ul key={i} className="space-y-3">
+            <ul key={i} className="space-y-2">
               {block.items.map((item, j) => (
-                <li key={j} className="flex gap-3 text-sm text-mhero-steel">
+                <li key={j} className="flex gap-2 text-sm text-mhero-steel">
                   <span className="mt-1 shrink-0 text-mhero-black">—</span>
                   <span>
                     <RichText text={item} />
@@ -91,7 +91,7 @@ export default function TabbedPolicy({
   return (
     <div className="grid gap-10 lg:grid-cols-[280px_1fr]">
       <aside className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto">
-        <p className="mb-3 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">
+        <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">
           {contentsLabel}
         </p>
         <nav className="flex flex-col border-s border-mhero-fog">

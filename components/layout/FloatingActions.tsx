@@ -108,12 +108,12 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
 
   return (
     <div className="flex h-[28rem] max-h-[calc(100dvh-20rem)] min-h-[18rem] w-80 flex-col overflow-hidden border border-mhero-fog bg-white shadow-2xl sm:w-96">
-      <div className="flex items-center justify-between bg-mhero-black px-4 py-3 text-white">
+      <div className="flex items-center justify-between bg-mhero-black px-4 py-2 text-white">
         <div className="flex items-center gap-2">
           <BotAvatar />
           <div>
             <p className="text-sm font-semibold leading-tight">{dict.chatbot.title}</p>
-            <p className="flex items-center gap-1.5 text-[11px] leading-tight text-white/50">
+            <p className="flex items-center gap-2 text-[11px] leading-tight text-white/50">
               <span className="h-1.5 w-1.5 rounded-full bg-[#25D366]" />
               {locale === "ar" ? "متصل الآن" : "Online now"}
             </p>
@@ -128,7 +128,7 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
         </button>
       </div>
 
-      <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto p-4">
+      <div ref={scrollRef} className="flex-1 space-y-2 overflow-y-auto p-4">
         {messages.map((m, i) => (
           <div
             key={i}
@@ -136,7 +136,7 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
           >
             {m.from === "bot" && <BotAvatar />}
             <div
-              className={`max-w-[80%] whitespace-pre-line px-3 py-2 text-sm ${
+              className={`max-w-[80%] whitespace-pre-line px-2 py-2 text-sm ${
                 m.from === "bot"
                   ? "rounded-2xl rounded-bl-sm bg-mhero-fog/60 text-mhero-black"
                   : "rounded-2xl rounded-br-sm bg-mhero-black text-white"
@@ -149,7 +149,7 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
         {typing && (
           <div className="flex items-end gap-2">
             <BotAvatar />
-            <div className="flex items-center gap-1 rounded-2xl rounded-bl-sm bg-mhero-fog/60 px-3 py-2.5">
+            <div className="flex items-center gap-1 rounded-2xl rounded-bl-sm bg-mhero-fog/60 px-2 py-2.5">
               <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-mhero-steel [animation-delay:-0.3s]" />
               <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-mhero-steel [animation-delay:-0.15s]" />
               <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-mhero-steel" />
@@ -159,13 +159,13 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
       </div>
 
       {quickReplies.length > 0 && !typing && (
-        <div className="flex flex-wrap gap-2 border-t border-mhero-fog px-4 pt-3">
+        <div className="flex flex-wrap gap-2 border-t border-mhero-fog px-4 pt-2">
           {quickReplies.map((q) => (
             <button
               key={q}
               type="button"
               onClick={() => sendText(q)}
-              className="rounded-full border border-mhero-fog px-3 py-1.5 text-xs font-medium text-mhero-black transition-colors hover:border-mhero-black"
+              className="rounded-full border border-mhero-fog px-2 py-2 text-xs font-medium text-mhero-black transition-colors hover:border-mhero-black"
             >
               {q}
             </button>
@@ -178,7 +178,7 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
           e.preventDefault();
           sendText(input);
         }}
-        className="flex items-center gap-2 p-3"
+        className="flex items-center gap-2 p-2"
       >
         <input
           value={input}
@@ -203,7 +203,7 @@ export default function FloatingActions() {
   const [chatOpen, setChatOpen] = useState(false);
 
   return (
-    <div className="fixed bottom-6 end-6 z-40 flex flex-col items-end gap-3">
+    <div className="fixed bottom-6 end-6 z-40 flex flex-col items-end gap-2">
       {chatOpen && (
         <div className="mb-1">
           <ChatWidget onClose={() => setChatOpen(false)} />
@@ -219,7 +219,7 @@ export default function FloatingActions() {
         <MailIcon />
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute end-full me-3 whitespace-nowrap bg-mhero-black px-3 py-2 text-xs font-semibold opacity-0 shadow-lg transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+          className="pointer-events-none absolute end-full me-4 whitespace-nowrap bg-mhero-black px-2 py-2 text-xs font-semibold opacity-0 shadow-lg transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
         >
           {dict.registerInterest.title}
         </span>

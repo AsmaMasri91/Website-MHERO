@@ -32,7 +32,7 @@ export default function BookServicePage() {
       <div className="border-b border-mhero-fog bg-white">
         <div className="container-mhero grid gap-8 py-12 sm:grid-cols-3">
           {stats.map((stat, i) => (
-            <div key={stat.title} className="flex gap-3">
+            <div key={stat.title} className="flex gap-2">
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mhero-black text-xs font-bold text-white">
                 {String(i + 1).padStart(2, "0")}
               </span>

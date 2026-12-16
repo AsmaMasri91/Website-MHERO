@@ -95,7 +95,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
             {L.stats.map((s, i) => (
               <div key={s.label} className={`px-0 md:px-8 ${i > 0 ? "md:border-s md:border-mhero-fog" : "md:ps-0"} ${i % 2 === 1 ? "border-s border-mhero-fog ps-6 md:ps-8" : ""}`}>
                 <dd className="text-4xl font-bold leading-none text-mhero-black md:text-5xl">{s.value}</dd>
-                <dt className="mt-3 text-sm leading-snug text-mhero-steel">{s.label}</dt>
+                <dt className="mt-4 text-sm leading-snug text-mhero-steel">{s.label}</dt>
               </div>
             ))}
           </dl>
@@ -185,7 +185,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
             {L.banks.list.map((b, i) => (
               <div key={b.name} className={`px-0 lg:px-8 ${i > 0 ? "lg:border-s lg:border-mhero-fog" : "lg:ps-0"} ${i % 2 === 1 ? "border-s border-mhero-fog ps-6 lg:ps-8" : ""}`}>
                 <p className={`heading-4 ${b.live ? "text-mhero-black" : "text-mhero-steel"}`}>{b.name}</p>
-                <p className={`mt-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[1px] ${b.live ? "text-mhero-black" : "text-mhero-steel"}`}>
+                <p className={`mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[1px] ${b.live ? "text-mhero-black" : "text-mhero-steel"}`}>
                   <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
                   {b.status}
                 </p>
@@ -202,7 +202,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           <div className="mx-auto max-w-4xl border-t border-white/20">
             {L.faq.items.map(([q, a], i) => (
               <details key={q} open={i === 0} className="group border-b border-white/20">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 [&::-webkit-details-marker]:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-4 [&::-webkit-details-marker]:hidden">
                   <h3 className="heading-4">{q}</h3>
                   <span aria-hidden="true" className="text-2xl text-mhero-primary group-open:hidden">+</span>
                   <span aria-hidden="true" className="hidden text-2xl text-mhero-primary group-open:inline">–</span>
@@ -218,24 +218,24 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
       <section id="enquire" data-tone="light" className="section-y scroll-mt-32 bg-white">
         <div className="container-mhero">
           <Head eyebrowText={L.enquiry.eyebrow} title={L.enquiry.title} lede={L.enquiry.lede} />
-          <dl className="grid gap-6 border-y border-mhero-fog py-7 text-center sm:grid-cols-3 sm:gap-0">
+          <dl className="grid gap-6 border-y border-mhero-fog py-8 text-center sm:grid-cols-3 sm:gap-0">
             {L.enquiry.trust.map(([k, v], i) => (
               <div key={k} className={`px-6 ${i > 0 ? "sm:border-s sm:border-mhero-fog" : ""}`}>
                 <dt className="text-xl font-bold uppercase text-mhero-black">{k}</dt>
-                <dd className="mt-1.5 text-sm text-mhero-steel">{v}</dd>
+                <dd className="mt-2 text-sm text-mhero-steel">{v}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-3 text-center text-xs text-mhero-steel">{L.enquiry.trustNote}</p>
+          <p className="mt-4 text-center text-xs text-mhero-steel">{L.enquiry.trustNote}</p>
           <div className="mt-14 grid gap-14 lg:grid-cols-2 lg:gap-0">
             <div className="lg:pe-12">
               <OfferEnquiryForm />
             </div>
             <div className="lg:border-s lg:border-mhero-fog lg:ps-12">
               <h3 className="heading-3 text-mhero-black">{L.enquiry.nextTitle}</h3>
-              <ul className="mb-9 mt-6 space-y-4 text-base leading-relaxed text-mhero-steel">
+              <ul className="mb-10 mt-6 space-y-4 text-base leading-relaxed text-mhero-steel">
                 {L.enquiry.next.map((n) => (
-                  <li key={n} className="flex gap-3">
+                  <li key={n} className="flex gap-2">
                     <span aria-hidden="true" className="mt-1 text-mhero-black">—</span>
                     {n}
                   </li>

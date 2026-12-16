@@ -140,7 +140,7 @@ export default function Navbar() {
               onClick={() => setModelsMenuOpen((v) => !v)}
               aria-expanded={modelsMenuOpen}
               aria-current={isActive("/models") ? "page" : undefined}
-              className={`flex items-center gap-1.5 text-sm font-medium transition-colors hover:text-white ${
+              className={`flex items-center gap-2 text-sm font-medium transition-colors hover:text-white ${
                 isActive("/models") ? "text-white" : "text-white/90"
               }`}
             >
@@ -244,7 +244,7 @@ export default function Navbar() {
                       href={link.href}
                       onClick={() => setMobileOpen(false)}
                       aria-current={pathname === link.href ? "page" : undefined}
-                      className="flex items-center justify-between gap-3 border border-white/10 px-5 py-4 text-base font-semibold text-white/90 transition-colors hover:border-white/30 hover:text-white"
+                      className="flex items-center justify-between gap-2 border border-white/10 px-4 py-4 text-base font-semibold text-white/90 transition-colors hover:border-white/30 hover:text-white"
                     >
                       {link.label}
                       {powertrainBySlug[link.href.split("/").pop() ?? ""] && (
@@ -257,7 +257,7 @@ export default function Navbar() {
                   {COMING_SOON_MODELS.map((m) => (
                     <div
                       key={m.slug}
-                      className="flex items-center justify-between gap-3 border border-white/10 px-5 py-4 text-base font-semibold text-white/60"
+                      className="flex items-center justify-between gap-2 border border-white/10 px-4 py-4 text-base font-semibold text-white/60"
                     >
                       {m.name}
                       <span className="bg-white/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest2 text-white">
@@ -274,7 +274,7 @@ export default function Navbar() {
                         className={
                           cta.primary
                             ? "btn-primary w-full justify-between"
-                            : "flex w-full items-center justify-between border border-white/15 px-5 py-3.5 text-sm font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
+                            : "flex w-full items-center justify-between border border-white/15 px-4 py-4 text-sm font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
                         }
                       >
                         {cta.label}
@@ -325,7 +325,7 @@ export default function Navbar() {
                 <LanguageToggle />
               </div>
 
-              <div className="mt-8 flex flex-nowrap items-center justify-center gap-x-3 border-t border-white/10 pt-6">
+              <div className="mt-8 flex flex-nowrap items-center justify-center gap-x-2 border-t border-white/10 pt-6">
                 {legalLinks.map((link) => (
                   <Link
                     key={link.href}

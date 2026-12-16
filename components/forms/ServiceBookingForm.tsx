@@ -226,7 +226,7 @@ function Field({
         {hint && <span className="ms-auto text-[10px] normal-case text-mhero-steel">{hint}</span>}
       </label>
       {children}
-      {error && <p className="mt-1.5 text-xs text-mhero-accent-dark">{error}</p>}
+      {error && <p className="mt-2 text-xs text-mhero-accent-dark">{error}</p>}
     </div>
   );
 }
@@ -249,7 +249,7 @@ function Accordion({
       <button
         type="button"
         onClick={onToggle}
-        className="flex w-full items-center gap-3 p-6 text-start"
+        className="flex w-full items-center gap-2 p-6 text-start"
       >
         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-mhero-black text-xs font-bold text-white">
           {index}
@@ -282,7 +282,7 @@ function YesNoRow({
         <button
           type="button"
           onClick={() => onChange(true)}
-          className={`px-5 py-2 text-sm font-semibold transition-colors ${
+          className={`px-4 py-2 text-sm font-semibold transition-colors ${
             value ? "bg-mhero-black text-white" : "bg-white text-mhero-steel hover:bg-mhero-fog/50"
           }`}
         >
@@ -291,7 +291,7 @@ function YesNoRow({
         <button
           type="button"
           onClick={() => onChange(false)}
-          className={`border-s border-mhero-fog px-5 py-2 text-sm font-semibold transition-colors ${
+          className={`border-s border-mhero-fog px-4 py-2 text-sm font-semibold transition-colors ${
             !value ? "bg-mhero-black text-white" : "bg-white text-mhero-steel hover:bg-mhero-fog/50"
           }`}
         >
@@ -338,7 +338,7 @@ function Checkbox({
 }) {
   return (
     <label
-      className={`flex cursor-pointer items-start gap-3 border p-4 text-sm transition-colors ${
+      className={`flex cursor-pointer items-start gap-2 border p-4 text-sm transition-colors ${
         checked ? "border-mhero-primary bg-mhero-primary/10" : "border-mhero-fog bg-mhero-fog/20"
       } ${highlighted ? "" : ""}`}
     >
@@ -379,7 +379,7 @@ function MapPlaceholder({ label }: { label: string }) {
           <circle cx="0" cy="-6" r="5" fill="#141416" />
         </g>
       </svg>
-      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-3 py-2 text-[11px] uppercase tracking-widest2 text-white/70">
+      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-2 py-2 text-[11px] uppercase tracking-widest2 text-white/70">
         {label}
       </div>
     </div>
@@ -424,7 +424,7 @@ function TermsModal({
             ))}
           </div>
         ))}
-        <div className="mt-6 flex gap-3">
+        <div className="mt-6 flex gap-2">
           <button type="button" onClick={onDecline} className="btn-outline flex-1">
             {declineLabel}
           </button>
@@ -753,16 +753,16 @@ export default function ServiceBookingForm() {
             ) : null}
           </dl>
 
-          <p className="mt-6 border border-mhero-primary bg-mhero-primary/15 p-3 text-xs text-mhero-black">
+          <p className="mt-6 border border-mhero-primary bg-mhero-primary/15 p-2 text-xs text-mhero-black">
             {sb.sentNotice}
           </p>
 
-          <div className="mt-3 flex items-center justify-center gap-6 text-xs text-mhero-steel">
-            <span className="flex items-center gap-1.5">
+          <div className="mt-4 flex items-center justify-center gap-6 text-xs text-mhero-steel">
+            <span className="flex items-center gap-2">
               <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-[9px] text-white">✓</span>
               {sb.emailSent}
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-[9px] text-white">✓</span>
               {sb.whatsappSent}
             </span>
@@ -817,15 +817,15 @@ export default function ServiceBookingForm() {
           yesLabel={dict.forms.yes}
           noLabel={dict.forms.no}
         />
-        <p className="mt-1.5 text-xs text-mhero-ash">{dict.forms.existingCustomerHint}</p>
+        <p className="mt-2 text-xs text-mhero-ash">{dict.forms.existingCustomerHint}</p>
 
         {hasVisitedBefore === true && !otpSent && !lookedUp && (
           <div className="mt-4 border border-mhero-fog p-4">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.verifyMobileTitle}</p>
-            <div className="flex flex-wrap items-end gap-3">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.verifyMobileTitle}</p>
+            <div className="flex flex-wrap items-end gap-2">
               <div className="flex-1" style={{ minWidth: 220 }}>
                 <div className="flex">
-                  <span className="flex items-center border border-e-0 border-mhero-fog bg-mhero-fog/40 px-3 text-sm text-mhero-steel">
+                  <span className="flex items-center border border-e-0 border-mhero-fog bg-mhero-fog/40 px-2 text-sm text-mhero-steel">
                     🇦🇪 +971
                   </span>
                   <input
@@ -852,11 +852,11 @@ export default function ServiceBookingForm() {
         {hasVisitedBefore === true && otpSent && !lookedUp && (
           <div className="mt-4 border border-mhero-fog p-4">
             <p className="mb-1 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.otpEnterTitle}</p>
-            <p className="mb-3 text-sm text-mhero-steel">{maskPhone(lookupPhone)}</p>
-            <p className="mb-3 border border-mhero-primary bg-mhero-primary/15 px-3 py-2 text-xs text-mhero-black">
+            <p className="mb-4 text-sm text-mhero-steel">{maskPhone(lookupPhone)}</p>
+            <p className="mb-4 border border-mhero-primary bg-mhero-primary/15 px-2 py-2 text-xs text-mhero-black">
               {sb.otpDemoHintPrefix} <span className="font-mono font-bold tracking-[3px]">{generatedOtp}</span>
             </p>
-            <div className="flex flex-wrap items-end gap-3">
+            <div className="flex flex-wrap items-end gap-2">
               <input
                 className="input-field-light max-w-[160px] tracking-[4px]"
                 inputMode="numeric"
@@ -891,8 +891,8 @@ export default function ServiceBookingForm() {
 
         {hasVisitedBefore === true && lookedUp && !selectedVehicleId && (
           <div className="mt-4">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.yourVehicles}</p>
-            <div className="grid gap-3 sm:grid-cols-2">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.yourVehicles}</p>
+            <div className="grid gap-2 sm:grid-cols-2">
               {REGISTERED_VEHICLES.map((v) => (
                 <button
                   key={v.id}
@@ -911,7 +911,7 @@ export default function ServiceBookingForm() {
         )}
 
         {hasVisitedBefore === true && lookedUp && selectedVehicleId && selectedVehicle && (
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border border-mhero-primary bg-mhero-primary/15 p-4">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border border-mhero-primary bg-mhero-primary/15 p-4">
             <p className="text-sm text-mhero-black">
               {(() => {
                 const vehicle = `${selectedVehicle.model} — ${selectedVehicle.plateCode} ${selectedVehicle.plateNumber}`;
@@ -934,7 +934,7 @@ export default function ServiceBookingForm() {
       {showFormBody && !isMaskedLookup && (
         <>
           <Accordion index={1} title={dict.forms.personalInformation} open={openPersonal} onToggle={() => setOpenPersonal((v) => !v)}>
-            <div className="grid gap-5 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-3">
               <Field label={dict.forms.title} required error={errors.title?.message}>
                 <LightSelect
                   value={watch("title")}
@@ -965,7 +965,7 @@ export default function ServiceBookingForm() {
               </Field>
             </div>
 
-            <div className="mt-5 grid gap-5 sm:grid-cols-2">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
               <Field label={dict.forms.phoneNumber} error={errors.phone?.message} hint={isMaskedLookup ? sb.lockedFieldHint : undefined}>
                 {isMaskedLookup ? (
                   <>
@@ -979,7 +979,7 @@ export default function ServiceBookingForm() {
                   </>
                 ) : (
                   <div className="flex">
-                    <span className="flex items-center border border-e-0 border-mhero-fog bg-mhero-fog/40 px-3 text-sm text-mhero-steel">
+                    <span className="flex items-center border border-e-0 border-mhero-fog bg-mhero-fog/40 px-2 text-sm text-mhero-steel">
                       🇦🇪 +971
                     </span>
                     <input className="input-field-light" type="tel" placeholder="50 123 4567" {...register("phone")} />
@@ -1005,7 +1005,7 @@ export default function ServiceBookingForm() {
           </Accordion>
 
           <Accordion index={2} title={dict.forms.vehicleDetails} open={openVehicle} onToggle={() => setOpenVehicle((v) => !v)}>
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className="grid gap-4 sm:grid-cols-2">
               <Field label={sb.country} required error={errors.country?.message} hint={isMaskedLookup ? sb.lockedFieldHint : undefined}>
                 <LightSelect
                   value={watch("country")}
@@ -1029,7 +1029,7 @@ export default function ServiceBookingForm() {
               </Field>
             </div>
 
-            <div className="mt-5 grid grid-cols-[1fr_1fr_auto] gap-5">
+            <div className="mt-6 grid grid-cols-[1fr_1fr_auto] gap-4">
               <Field label={dict.forms.plateCode} required error={errors.plateCode?.message} hint={sb.plateLettersHint}>
                 <input
                   className="input-field-light text-center uppercase"
@@ -1073,8 +1073,8 @@ export default function ServiceBookingForm() {
             open={openAppointment}
             onToggle={() => setOpenAppointment((v) => !v)}
           >
-            <div className="space-y-5">
-              <div className="grid gap-5 sm:grid-cols-3">
+            <div className="space-y-4">
+              <div className="grid gap-4 sm:grid-cols-3">
                 <Field label={dict.forms.purposeOfVisit} required error={errors.purpose?.message}>
                   <LightSelect
                     value={purpose}
@@ -1126,7 +1126,7 @@ export default function ServiceBookingForm() {
                 </Field>
               </div>
 
-              <div className="grid gap-5 sm:grid-cols-3">
+              <div className="grid gap-4 sm:grid-cols-3">
                 <Field label={sb.serviceCenter} required error={errors.serviceCenter?.message}>
                   <LightSelect
                     value={serviceCenter}
@@ -1155,7 +1155,7 @@ export default function ServiceBookingForm() {
               </div>
 
               {arrivalWindow && (
-                <div className="flex items-start gap-3 border border-mhero-primary bg-mhero-primary/15 px-4 py-3 text-sm text-mhero-black">
+                <div className="flex items-start gap-2 border border-mhero-primary bg-mhero-primary/15 px-4 py-2 text-sm text-mhero-black">
                   <span
                     aria-hidden="true"
                     className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mhero-primary text-xs font-bold text-white"
@@ -1173,7 +1173,7 @@ export default function ServiceBookingForm() {
               )}
 
               {LATE_SLOTS.includes(appointmentTime) && (
-                <p className="border border-mhero-primary bg-mhero-primary/15 px-3 py-2 text-xs text-mhero-black">
+                <p className="border border-mhero-primary bg-mhero-primary/15 px-2 py-2 text-xs text-mhero-black">
                   {sb.lateAppointmentNotice}
                 </p>
               )}
@@ -1223,11 +1223,11 @@ export default function ServiceBookingForm() {
               onClick={() => pickupDropoffEnabled && setValue("pickupType", "both", { shouldValidate: true })}
             />
           </div>
-          {!pickupDropoffEnabled && <p className="mt-3 text-xs text-mhero-ash">{sb.pickupDropoffDisabledHint}</p>}
+          {!pickupDropoffEnabled && <p className="mt-4 text-xs text-mhero-ash">{sb.pickupDropoffDisabledHint}</p>}
 
           {pickupType !== "not-required" && (
-            <div className="mt-5">
-              <p className="mb-4 border border-mhero-primary bg-mhero-primary/15 px-3 py-2 text-xs text-mhero-black">
+            <div className="mt-6">
+              <p className="mb-4 border border-mhero-primary bg-mhero-primary/15 px-2 py-2 text-xs text-mhero-black">
                 {sb.transportServiceNotice}
               </p>
               <Checkbox
@@ -1245,12 +1245,12 @@ export default function ServiceBookingForm() {
                   {sb.tcLinkLabel}
                 </button>
               </Checkbox>
-              {errors.tcAcknowledged && <p className="mt-1.5 text-xs text-mhero-accent-dark">{errors.tcAcknowledged.message}</p>}
+              {errors.tcAcknowledged && <p className="mt-2 text-xs text-mhero-accent-dark">{errors.tcAcknowledged.message}</p>}
             </div>
           )}
 
           {pickupType !== "not-required" && tcAcknowledged && centerCharges && selectedCenter && (
-            <div className="mt-5 flex items-start gap-3 border border-mhero-primary bg-mhero-primary/15 px-4 py-3 text-sm text-mhero-black">
+            <div className="mt-6 flex items-start gap-2 border border-mhero-primary bg-mhero-primary/15 px-4 py-2 text-sm text-mhero-black">
               <span
                 aria-hidden="true"
                 className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mhero-primary text-xs font-bold text-white"
@@ -1278,8 +1278,8 @@ export default function ServiceBookingForm() {
             <div className="mt-6 border border-mhero-fog bg-white p-6">
               <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.pickupOptionPickUp}</p>
               <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
-                <div className="space-y-5">
-                  <div className="grid gap-5 sm:grid-cols-2">
+                <div className="space-y-4">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     <Field label={sb.pickUpAddress} required error={errors.pickUpAddress?.message}>
                       <input className="input-field-light" placeholder={sb.pickUpAddressPlaceholder} {...register("pickUpAddress")} />
                     </Field>
@@ -1288,11 +1288,11 @@ export default function ServiceBookingForm() {
                     </Field>
                   </div>
 
-                  <p className="border border-mhero-primary bg-mhero-primary/15 px-3 py-2 text-xs text-mhero-black">
+                  <p className="border border-mhero-primary bg-mhero-primary/15 px-2 py-2 text-xs text-mhero-black">
                     {sb.pickupDateMatchNotice}
                   </p>
 
-                  <div className="grid gap-5 sm:grid-cols-2">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     <Field label={sb.preferredPickUpDate}>
                       <input className="input-field-light cursor-not-allowed bg-mhero-fog/20 text-mhero-steel" readOnly value={formatDateDisplay(appointmentDate, locale)} />
                     </Field>
@@ -1323,8 +1323,8 @@ export default function ServiceBookingForm() {
             <div className="mt-6 border border-mhero-fog bg-white p-6">
               <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.pickupOptionDropOff}</p>
               <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
-                <div className="space-y-5">
-                  <div className="grid gap-5 sm:grid-cols-2">
+                <div className="space-y-4">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     <Field label={sb.pickUpAddress}>
                       <input className="input-field-light cursor-not-allowed bg-mhero-fog/20 text-mhero-steel" readOnly value={(locale === "ar" ? selectedCenter?.addressAr : selectedCenter?.address) ?? ""} />
                     </Field>
@@ -1363,9 +1363,9 @@ export default function ServiceBookingForm() {
           {errors.agreePrivacy && <p className="text-xs text-mhero-accent-dark">{errors.agreePrivacy.message}</p>}
 
           <div className="border border-mhero-fog bg-white p-6">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.captchaLabel}</p>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">{sb.captchaLabel}</p>
             <div className="flex flex-wrap items-center gap-4">
-              <div className="flex items-center gap-3 border-y-2 border-mhero-primary bg-mhero-fog/20 px-6 py-3">
+              <div className="flex items-center gap-2 border-y-2 border-mhero-primary bg-mhero-fog/20 px-6 py-2">
                 <span className="font-mono text-xl font-bold tracking-[6px] text-mhero-black">{captcha}</span>
                 <button
                   type="button"

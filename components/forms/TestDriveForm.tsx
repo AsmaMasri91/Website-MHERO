@@ -98,7 +98,7 @@ type FormValues = z.infer<typeof schema>;
 
 function SectionHeader({ index, title }: { index: number; title: string }) {
   return (
-    <div className="flex items-center gap-3 py-2">
+    <div className="flex items-center gap-2 py-2">
       <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
         {index}
       </span>
@@ -138,13 +138,13 @@ export function FormField({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-col gap-1.5">
+    <div className="flex flex-col gap-2">
       <label className="block text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
         {label}
         {required && " *"}
       </label>
       {children}
-      {error && <p className="mt-1.5 text-xs text-mhero-accent-dark">{error}</p>}
+      {error && <p className="mt-2 text-xs text-mhero-accent-dark">{error}</p>}
     </div>
   );
 }
@@ -253,7 +253,7 @@ export default function TestDriveForm() {
         <h3 className="heading-3 text-mhero-black">
           {locale === "ar" ? "تم طلب تجربة القيادة" : "Test Drive Requested"}
         </h3>
-        <p className="mt-3 text-mhero-steel">
+        <p className="mt-4 text-mhero-steel">
           {locale === "ar"
             ? "شكرًا لك. سيتواصل فريقنا معك قريبًا لتأكيد موعد تجربة القيادة."
             : "Thank you. Our team will contact you shortly to confirm your test drive appointment."}
@@ -285,7 +285,7 @@ export default function TestDriveForm() {
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-10 bg-white p-6 shadow-[0_20px_60px_rgba(0,0,0,0.08)] sm:p-10 lg:p-14" noValidate>
       <SectionHeader index={1} title={dict.testDrive.chooseYourMhero} />
-      <div className="flex items-center gap-3 border border-mhero-primary bg-mhero-primary/20 px-4 py-3 text-sm text-mhero-black">
+      <div className="flex items-center gap-2 border border-mhero-primary bg-mhero-primary/20 px-4 py-2 text-sm text-mhero-black">
         <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5">
           <circle cx="10" cy="10" r="8" />
           <path d="M10 9v5M10 6.5v.01" strokeLinecap="round" />
@@ -308,7 +308,7 @@ export default function TestDriveForm() {
           )}
         </div>
         <div className="flex flex-col gap-4">
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-2">
           {models.map((m) => {
             const isActive = m.slug === selectedModelSlug;
             return (
@@ -326,7 +326,7 @@ export default function TestDriveForm() {
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
                   <Image src={carImages[m.slug]} alt={m.name} fill sizes="(min-width: 1024px) 20vw, 50vw" className="object-cover" />
                 </div>
-                <div className="flex flex-col gap-0.5 bg-mhero-fog/40 p-3">
+                <div className="flex flex-col gap-0.5 bg-mhero-fog/40 p-2">
                   <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[2px] text-mhero-black">{m.name}</p>
                   <p className="text-xs text-mhero-steel">
                     {dict.common.startingFrom} {formatCurrency(m.startingPrice, m.currency)}
@@ -410,7 +410,7 @@ export default function TestDriveForm() {
                 disabled={o.disabled || !!noSlotsMessage}
                 aria-pressed={selectedTime === o.value}
                 onClick={() => setValue("time", o.value, { shouldValidate: true })}
-                className={`border py-3 text-xs font-medium tracking-wider transition-colors ${
+                className={`border py-2 text-xs font-medium tracking-wider transition-colors ${
                   selectedTime === o.value
                     ? "border-mhero-black bg-mhero-black text-white"
                     : o.disabled
@@ -432,7 +432,7 @@ export default function TestDriveForm() {
                 type="button"
                 aria-pressed={selectedTime === w}
                 onClick={() => setValue("time", w, { shouldValidate: true })}
-                className={`border py-3 text-xs font-medium tracking-wider transition-colors ${
+                className={`border py-2 text-xs font-medium tracking-wider transition-colors ${
                   selectedTime === w
                     ? "border-mhero-black bg-mhero-black text-white"
                     : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"
@@ -445,7 +445,7 @@ export default function TestDriveForm() {
         </FormField>
       </div>
       {selectedShowroom === "Private Viewing" && (
-        <div className="flex items-start gap-3 border border-mhero-primary bg-mhero-primary/25 px-4 py-3 text-sm text-mhero-black">
+        <div className="flex items-start gap-2 border border-mhero-primary bg-mhero-primary/25 px-4 py-2 text-sm text-mhero-black">
           <span
             aria-hidden="true"
             className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mhero-primary text-xs font-bold text-white"
@@ -461,14 +461,14 @@ export default function TestDriveForm() {
         </div>
       )}
       {noSlotsMessage && (
-        <p className="border border-mhero-fog bg-mhero-fog/30 px-4 py-3 text-sm text-mhero-steel">{noSlotsMessage}</p>
+        <p className="border border-mhero-fog bg-mhero-fog/30 px-4 py-2 text-sm text-mhero-steel">{noSlotsMessage}</p>
       )}
 
       <div
         className={`flex flex-col gap-10 transition-opacity ${detailsReady ? "" : "pointer-events-none opacity-40"}`}
         aria-disabled={!detailsReady}
       >
-      <div className="flex flex-wrap items-baseline gap-3">
+      <div className="flex flex-wrap items-baseline gap-2">
         <SectionHeader index={3} title={dict.testDrive.yourDetails} />
         {!detailsReady && (
           <span className="text-xs text-mhero-steel">
@@ -519,7 +519,7 @@ export default function TestDriveForm() {
       </FormField>
 
       <div className="flex flex-col gap-4">
-        <label className="flex cursor-pointer items-center gap-3 text-sm text-mhero-steel">
+        <label className="flex cursor-pointer items-center gap-2 text-sm text-mhero-steel">
           <input type="checkbox" className="checkbox-field-light" {...register("acceptTerms")} />
           <span>
             {dict.testDrive.acceptTermsPrefix}{" "}
@@ -530,7 +530,7 @@ export default function TestDriveForm() {
           </span>
         </label>
         {errors.acceptTerms && <p className="text-xs text-mhero-accent-dark">{errors.acceptTerms.message}</p>}
-        <label className="flex cursor-pointer items-center gap-3 text-sm text-mhero-steel">
+        <label className="flex cursor-pointer items-center gap-2 text-sm text-mhero-steel">
           <input type="checkbox" className="checkbox-field-light" {...register("marketingConsent")} />
           <span>{dict.testDrive.marketingConsent}</span>
         </label>

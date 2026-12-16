@@ -67,7 +67,7 @@ export default function OffersPage() {
                 <h3 className="heading-3 text-mhero-black">
                   {offer.cardTitle ?? offer.title}
                 </h3>
-                <div className="mb-auto flex flex-col gap-3 text-base text-mhero-steel">
+                <div className="mb-auto flex flex-col gap-2 text-base text-mhero-steel">
                   {offer.cardHighlights ? (
                     offer.cardHighlights.map((line) => <p key={line}>{line}</p>)
                   ) : (

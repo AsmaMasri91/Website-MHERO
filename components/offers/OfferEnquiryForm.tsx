@@ -32,7 +32,7 @@ export default function OfferEnquiryForm() {
 
   if (sent) {
     return (
-      <div role="status" className="border border-mhero-black p-7 text-base leading-relaxed text-mhero-black">
+      <div role="status" className="border border-mhero-black p-8 text-base leading-relaxed text-mhero-black">
         <b className="heading-4 mb-2 block text-mhero-black">{Q.okTitle}</b>
         {Q.okBody}
       </div>

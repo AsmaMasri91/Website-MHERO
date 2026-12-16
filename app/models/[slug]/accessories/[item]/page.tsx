@@ -72,7 +72,7 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
               <li aria-current="page" className="font-medium text-white">{item.name}</li>
             </ol>
           </nav>
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[3px] text-[#8fb5a6]">
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[3px] text-[#8fb5a6]">
             {model.name} · {kindLabel}
           </p>
           <h1 className="heading-1 max-w-3xl">{item.name}</h1>
@@ -129,7 +129,7 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
                 className="group border border-mhero-fog bg-white p-6 transition-all duration-500 ease-premium hover:-translate-y-1 hover:shadow-md"
               >
                 <p className="text-base font-bold leading-[1.35] text-mhero-black">{o.name}</p>
-                <span aria-hidden="true" className="mt-3 inline-block text-mhero-steel transition-transform group-hover:translate-x-1 rtl:rotate-180">→</span>
+                <span aria-hidden="true" className="mt-4 inline-block text-mhero-steel transition-transform group-hover:translate-x-1 rtl:rotate-180">→</span>
               </Link>
             ))}
           </div>

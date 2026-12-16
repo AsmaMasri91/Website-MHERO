@@ -26,7 +26,7 @@ export default function FaqsPage() {
                 <button
                   onClick={() => setOpen(open === i ? null : i)}
                   aria-expanded={open === i}
-                  className={`flex w-full items-center justify-between gap-4 pt-6 text-start ${open === i ? "pb-3" : "pb-6"}`}
+                  className={`flex w-full items-center justify-between gap-4 pt-6 text-start ${open === i ? "pb-2" : "pb-6"}`}
                 >
                   <span className="text-lg font-bold leading-[1.35] text-mhero-black">{faq.q}</span>
                   <span className="text-2xl font-bold leading-[1.3] text-mhero-black">{open === i ? "–" : "+"}</span>

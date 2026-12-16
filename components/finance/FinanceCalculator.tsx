@@ -146,7 +146,7 @@ export default function FinanceCalculator({
               step={5}
               value={downPaymentPct}
               onChange={(e) => setDownPaymentPct(Number(e.target.value))}
-              className="range-field-light mt-3"
+              className="range-field-light mt-4"
             />
             <div className="mt-1 flex justify-between text-xs text-mhero-steel">
               <span>20%</span>
@@ -169,7 +169,7 @@ export default function FinanceCalculator({
               step={6}
               value={durationMonths}
               onChange={(e) => setDurationMonths(Number(e.target.value))}
-              className="range-field-light mt-3"
+              className="range-field-light mt-4"
             />
             <div className="mt-1 flex justify-between text-xs text-mhero-steel">
               <span>12 {dict.finance.monthsAbbrev}</span>

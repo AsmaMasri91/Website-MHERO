@@ -78,7 +78,7 @@ export default function NumberedSlider({
           <p className="mt-4 text-sm font-semibold tabular-nums text-mhero-accent-light" aria-hidden="true">
             {index + 1}/{total}
           </p>
-          <div aria-live="polite" className="min-h-[14rem]">
+          <div aria-live="polite" className="min-h-[6rem]">
             <AnimatePresence mode="wait">
               <motion.div
                 key={index}
@@ -87,7 +87,7 @@ export default function NumberedSlider({
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.4 }}
               >
-                <h3 id={headingId} className="heading-3 mt-3 text-white">
+                <h3 id={headingId} className="heading-3 mt-4 text-white">
                   {active.title}
                 </h3>
                 <p className="mt-4 max-w-md text-white/70">{active.body}</p>
@@ -95,7 +95,7 @@ export default function NumberedSlider({
             </AnimatePresence>
           </div>
 
-          <div className="mt-10 flex items-center gap-4 border-t border-white/10 pt-6">
+          <div className="mt-6 flex items-center gap-4 border-t border-white/10 pt-6">
             <button
               type="button"
               onClick={() => goTo(index - 1)}

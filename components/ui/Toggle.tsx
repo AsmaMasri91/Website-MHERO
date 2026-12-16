@@ -21,7 +21,7 @@ export default function Toggle({
         aria-checked={value}
         aria-label={ariaLabel}
         onClick={() => onChange(true)}
-        className={`rounded-full px-5 py-2 transition-colors duration-300 ${
+        className={`rounded-full px-4 py-2 transition-colors duration-300 ${
           value ? "bg-mhero-accent text-mhero-black" : "text-white/50 hover:text-white"
         }`}
       >
@@ -33,7 +33,7 @@ export default function Toggle({
         aria-checked={!value}
         aria-label={ariaLabel}
         onClick={() => onChange(false)}
-        className={`rounded-full px-5 py-2 transition-colors duration-300 ${
+        className={`rounded-full px-4 py-2 transition-colors duration-300 ${
           !value ? "bg-mhero-accent text-mhero-black" : "text-white/50 hover:text-white"
         }`}
       >

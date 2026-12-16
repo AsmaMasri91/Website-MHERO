@@ -42,7 +42,7 @@ export default function ArticleCard({
           <PlaceholderImage label={imageLabel} aspect="aspect-auto h-full" className="h-full" showLabel={false} />
         )}
       </div>
-      <div className="flex flex-col gap-3 p-6">
+      <div className="flex flex-col gap-2 p-6">
         <p className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{meta}</p>
         <Heading className="heading-4 text-mhero-black">{title}</Heading>
         <p className="text-sm text-mhero-steel">{excerpt}</p>

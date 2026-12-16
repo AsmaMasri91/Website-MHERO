@@ -77,7 +77,7 @@ export default function OffersSlider() {
             <h2 className="heading-2 text-white">
               {offer.title}
             </h2>
-            <p className="mt-5 text-base text-white/70 md:text-lg">
+            <p className="mt-6 text-base text-white/70 md:text-lg">
               {offer.shortDescription}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">

@@ -89,7 +89,7 @@ export default function HeroSlider() {
             <h1 className="heading-1 text-white">
               {slide.title}
             </h1>
-            <p className="mt-5 text-base text-white/70 md:text-lg">
+            <p className="mt-6 text-base text-white/70 md:text-lg">
               {slide.description}
             </p>
             <div className="mt-8 flex flex-wrap gap-4">

@@ -30,7 +30,7 @@ function Field({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="mb-1.5 block text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
+      <label htmlFor={id} className="mb-2 block text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
         {label}
       </label>
       {children}
@@ -71,7 +71,7 @@ export default function OffersHeroForm() {
       {submitted ? (
         <div role="status" className="py-6 text-center">
           <h2 className="heading-3">{o.formSuccessTitle}</h2>
-          <p className="mt-3 text-sm text-mhero-steel">{o.formSuccessBody}</p>
+          <p className="mt-4 text-sm text-mhero-steel">{o.formSuccessBody}</p>
           <button type="button" onClick={() => setSubmitted(false)} className="btn-dark mt-6 w-full">
             {o.formAnother}
           </button>
@@ -101,7 +101,7 @@ export default function OffersHeroForm() {
               </select>
             </Field>
             <div>
-              <label className="flex items-center gap-3 text-sm text-mhero-steel">
+              <label className="flex items-center gap-2 text-sm text-mhero-steel">
                 <input type="checkbox" className="checkbox-field-light shrink-0" {...register("consent")} />
                 <span>{o.formConsent}</span>
               </label>
@@ -111,7 +111,7 @@ export default function OffersHeroForm() {
                 </p>
               )}
             </div>
-            <button type="submit" disabled={isSubmitting} className="btn-dark w-full py-3.5 disabled:opacity-60">
+            <button type="submit" disabled={isSubmitting} className="btn-dark w-full py-4 disabled:opacity-60">
               {isSubmitting ? dict.forms.sending : o.formSubmit}
             </button>
           </form>

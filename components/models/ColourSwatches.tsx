@@ -28,12 +28,12 @@ export default function ColourSwatches({
 
   return (
     <div className="mx-auto max-w-6xl">
-      <div className="mb-5 flex gap-8 border-b border-mhero-fog">
+      <div className="mb-6 flex gap-8 border-b border-mhero-fog">
         <button
           type="button"
           onClick={() => selectTab("exterior")}
           aria-current={tab === "exterior"}
-          className={`-mb-px border-b-2 pb-3 text-sm font-medium transition-colors ${
+          className={`-mb-px border-b-2 pb-2 text-sm font-medium transition-colors ${
             tab === "exterior"
               ? "border-mhero-black text-mhero-black"
               : "border-transparent text-mhero-steel hover:text-mhero-black"
@@ -45,7 +45,7 @@ export default function ColourSwatches({
           type="button"
           onClick={() => selectTab("interior")}
           aria-current={tab === "interior"}
-          className={`-mb-px border-b-2 pb-3 text-sm font-medium transition-colors ${
+          className={`-mb-px border-b-2 pb-2 text-sm font-medium transition-colors ${
             tab === "interior"
               ? "border-mhero-black text-mhero-black"
               : "border-transparent text-mhero-steel hover:text-mhero-black"
@@ -59,7 +59,7 @@ export default function ColourSwatches({
         frames={colour.image ? [colour.image] : []}
         alt={`${modelName} in ${colour.name}`}
         overlay={
-          <div className="flex flex-wrap justify-center gap-5">
+          <div className="flex flex-wrap justify-center gap-4">
             {colours.map((c, i) => (
               <button
                 key={c.name}

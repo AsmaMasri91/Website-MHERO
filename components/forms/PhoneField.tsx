@@ -36,7 +36,7 @@ const PhoneField = forwardRef<HTMLInputElement, PhoneFieldProps & InputHTMLAttri
     return (
       <div dir="ltr" className="flex border border-mhero-fog bg-white focus-within:border-mhero-black">
         {/* The native select sits invisibly over the flag + code, so it stays keyboard and touch friendly. */}
-        <div className="relative flex shrink-0 items-center gap-2 border-r border-mhero-fog px-3 text-sm text-mhero-black focus-within:bg-mhero-primary/15">
+        <div className="relative flex shrink-0 items-center gap-2 border-r border-mhero-fog px-2 text-sm text-mhero-black focus-within:bg-mhero-primary/15">
           {country.iso === "AE" ? (
             <UaeFlag />
           ) : (
@@ -66,7 +66,7 @@ const PhoneField = forwardRef<HTMLInputElement, PhoneFieldProps & InputHTMLAttri
           type="tel"
           autoComplete="tel-national"
           placeholder="50 123 4567"
-          className="min-w-0 flex-1 bg-white px-4 py-[14px] text-sm text-mhero-black outline-none placeholder:text-mhero-ash"
+          className="min-w-0 flex-1 bg-white px-4 py-4 text-sm text-mhero-black outline-none placeholder:text-mhero-ash"
           {...inputProps}
         />
       </div>

@@ -42,7 +42,7 @@ const defaultValues: FormValues = {
 
 function StepHeading({ index, title }: { index: number; title: string }) {
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex items-center gap-2">
       <span
         aria-hidden="true"
         className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-xs font-semibold text-mhero-primary"
@@ -147,9 +147,9 @@ export default function ContactForm() {
         <p className="text-base text-mhero-steel">{dict.contact.sendMessageDescription}</p>
       </div>
 
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-4">
         <StepHeading index={1} title={dict.contact.yourDetails} />
-        <div className="grid gap-5 sm:grid-cols-[120px_1fr_1fr]">
+        <div className="grid gap-4 sm:grid-cols-[120px_1fr_1fr]">
           <FormField label={dict.forms.title}>
             <LightSelect
               {...select("title")}
@@ -164,7 +164,7 @@ export default function ContactForm() {
             <input className="input-field-light" autoComplete="family-name" {...register("lastName")} />
           </FormField>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           <FormField label={dict.forms.emailAddress} required error={errors.email?.message}>
             <input className="input-field-light" type="email" autoComplete="email" {...register("email")} />
           </FormField>
@@ -179,9 +179,9 @@ export default function ContactForm() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-4">
         <StepHeading index={2} title={dict.contact.enquiryDetails} />
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           <FormField label={dict.contact.model} required error={errors.model?.message}>
             <LightSelect
               {...select("model")}
@@ -207,7 +207,7 @@ export default function ContactForm() {
         </FormField>
       </div>
 
-      <div className="flex flex-col items-start gap-5 border-t border-mhero-fog pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col items-start gap-4 border-t border-mhero-fog pt-8 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-xs text-sm text-mhero-steel">
           {dict.contact.responseNote}{" "}
           <a href="tel:80064370" className="link-underline whitespace-nowrap font-semibold text-mhero-black">

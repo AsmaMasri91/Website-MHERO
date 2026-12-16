@@ -10,7 +10,7 @@ export const SOCIAL_LINKS = [
 
 export default function SocialIcons({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex items-center gap-3 ${className}`}>
+    <div className={`flex items-center gap-2 ${className}`}>
       {SOCIAL_LINKS.map(({ label, href, Icon }) => (
         <a
           key={label}

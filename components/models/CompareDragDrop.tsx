@@ -206,7 +206,7 @@ export default function CompareDragDrop() {
         <div>
           <p className="eyebrow mb-1">{dict.models.allModels}</p>
           <p className="mb-4 text-xs text-mhero-steel">{dict.models.allModelsHint}</p>
-          <div className="flex flex-col gap-3 lg:max-h-[420px] lg:overflow-y-auto lg:pe-1">
+          <div className="flex flex-col gap-2 lg:max-h-[420px] lg:overflow-y-auto lg:pe-1">
             {models.map((model) => {
               const isPlaced = slots.some((s) => s?.slug === model.slug);
               return (
@@ -218,7 +218,7 @@ export default function CompareDragDrop() {
                     e.dataTransfer.effectAllowed = "move";
                   }}
                   onClick={() => handleCardClick(model)}
-                  className={`flex cursor-grab select-none items-center gap-3 border p-3 text-mhero-black transition-all active:cursor-grabbing ${
+                  className={`flex cursor-grab select-none items-center gap-2 border p-2 text-mhero-black transition-all active:cursor-grabbing ${
                     isPlaced
                       ? "border-mhero-fog bg-mhero-fog/40 opacity-50"
                       : "border-mhero-fog bg-white hover:border-mhero-black/40"
@@ -279,7 +279,7 @@ export default function CompareDragDrop() {
         <div className="mt-14">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-mhero-fog pb-4">
             <h2 className="heading-3 text-mhero-black">{dict.models.specComparison}</h2>
-            <label className="flex cursor-pointer items-center gap-3 text-sm text-mhero-steel">
+            <label className="flex cursor-pointer items-center gap-2 text-sm text-mhero-steel">
               {dict.models.showDifferencesOnly}
               <span
                 onClick={() => setShowDifferencesOnly((v) => !v)}
@@ -445,7 +445,7 @@ function DropSlot({
         isDragOver ? "border-mhero-black bg-mhero-fog" : "border-mhero-fog bg-white"
       }`}
     >
-      <div className="mb-3 flex items-center justify-between">
+      <div className="mb-4 flex items-center justify-between">
         <p className="text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
           {index === 0 ? `1 · ${label}` : `${index + 1} · ${label}`}
         </p>
@@ -475,12 +475,12 @@ function DropSlot({
           <p className="text-sm text-mhero-steel">{model.tagline}</p>
 
           {model.colours.length > 0 && entry && (
-            <div className="mt-3">
+            <div className="mt-4">
               <p className="mb-2 text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
                 {dict.models.selectColour}
                 {colour && <span className="ms-2 normal-case tracking-normal text-mhero-black">{colour.name}</span>}
               </p>
-              <div className="flex items-center gap-3" role="group" aria-label={dict.models.selectColour}>
+              <div className="flex items-center gap-2" role="group" aria-label={dict.models.selectColour}>
                 {model.colours.map((c) => {
                   const active = c.name === entry.colourName;
                   return (
@@ -516,7 +516,7 @@ function DropSlot({
                       type="button"
                       aria-pressed={active}
                       onClick={() => onVariantChange(v.id)}
-                      className={`border px-3 py-2 text-xs font-semibold transition-colors ${
+                      className={`border px-2 py-2 text-xs font-semibold transition-colors ${
                         active
                           ? "border-mhero-black bg-mhero-black text-white"
                           : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"

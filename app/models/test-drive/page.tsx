@@ -31,8 +31,8 @@ export default function TestDrivePage() {
       <div className="border-b border-mhero-fog bg-white">
         <div className="container-mhero grid gap-12 py-12 sm:grid-cols-3">
           {steps.map((step, i) => (
-            <div key={step.title} className="flex flex-col gap-1.5">
-              <div className="flex items-center gap-3">
+            <div key={step.title} className="flex flex-col gap-2">
+              <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
                   {String(i + 1).padStart(2, "0")}
                 </span>

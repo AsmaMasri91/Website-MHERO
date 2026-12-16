@@ -49,7 +49,7 @@ export default function AccessoriesGrid({
             ) : (
               <PlaceholderImage label={name} aspect="aspect-auto h-[232px]" className="h-[232px]" tone="light" />
             )}
-            <p className="flex items-center justify-between gap-3 p-6 text-lg font-bold leading-[1.35] text-mhero-black">
+            <p className="flex items-center justify-between gap-2 p-6 text-lg font-bold leading-[1.35] text-mhero-black">
               <span>{name}</span>
               <span aria-hidden="true" className="transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1">→</span>
             </p>

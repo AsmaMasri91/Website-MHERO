@@ -52,15 +52,15 @@ export default function ModelsMegaMenu({
         <div className="container-mhero grid grid-cols-12 gap-8 py-8">
           {/* Left rail */}
           <div className="col-span-3 flex flex-col border-e border-white/10 pe-8">
-            <p className="eyebrow mb-3">{dict.nav.modelsRange}</p>
+            <p className="eyebrow mb-4">{dict.nav.modelsRange}</p>
             <h3 className="heading-3 text-white">
               {dict.nav.exploreEveryModel}
             </h3>
-            <p className="mt-3 text-sm text-white/50">
+            <p className="mt-4 text-sm text-white/50">
               {dict.nav.exploreEveryModelDesc}
             </p>
 
-            <div className="mt-8 flex flex-col gap-3">
+            <div className="mt-8 flex flex-col gap-2">
               {ctas.map((cta) => (
                 <Link
                   key={cta.href}
@@ -69,7 +69,7 @@ export default function ModelsMegaMenu({
                   className={
                     cta.primary
                       ? "btn-primary w-full justify-between"
-                      : "flex w-full items-center justify-between rounded-none border border-white/15 px-6 py-3.5 text-sm font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
+                      : "flex w-full items-center justify-between rounded-none border border-white/15 px-6 py-4 text-sm font-semibold text-white/90 transition-colors hover:border-white hover:text-white"
                   }
                 >
                   {cta.label}
@@ -125,7 +125,7 @@ export default function ModelsMegaMenu({
                         key={v.slug}
                         href={`/models/${v.slug}`}
                         onClick={onNavigate}
-                        className="flex-1 border border-white/30 bg-black/50 px-3 py-2.5 text-center text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-mhero-black"
+                        className="flex-1 border border-white/30 bg-black/50 px-2 py-2.5 text-center text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-mhero-black"
                       >
                         {v.label}
                       </Link>

@@ -13,7 +13,7 @@ export default function StatsBar({
           {stats.map((stat) => (
             <div key={stat.label} className="p-6">
               <p className="text-[11px] font-medium uppercase leading-[1.4] tracking-widest2">{stat.label}</p>
-              <p className="mt-3 text-2xl font-medium leading-[1.3]">{stat.value}</p>
+              <p className="mt-4 text-2xl font-medium leading-[1.3]">{stat.value}</p>
             </div>
           ))}
         </div>

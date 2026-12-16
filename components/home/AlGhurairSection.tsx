@@ -23,7 +23,7 @@ export default function AlGhurairSection() {
           <h2 className="heading-2 text-mhero-black">
             {dict.discover.alGhurairTitle}
           </h2>
-          <div className="mt-6 space-y-5 text-lg text-mhero-steel">
+          <div className="mt-6 space-y-4 text-lg text-mhero-steel">
             <p>{dict.discover.alGhurairBody1}</p>
             <p>{dict.discover.alGhurairBody2}</p>
           </div>

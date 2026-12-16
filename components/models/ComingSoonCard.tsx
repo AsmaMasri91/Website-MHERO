@@ -34,7 +34,7 @@ export default function ComingSoonCard({
       >
         {model.name}
       </span>
-      <span className="relative bg-white/10 px-3 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-white">
+      <span className="relative bg-white/10 px-2 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-white">
         {label}
       </span>
       <h3 className={`relative text-white ${variant === "menu" ? "heading-4" : "heading-3"}`}>{model.name}</h3>

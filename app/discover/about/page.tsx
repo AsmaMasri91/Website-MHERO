@@ -48,7 +48,7 @@ export default function AboutPage() {
       </Section>
 
       <Section title={dict.discover.alGhurairTitle}>
-        <div className="max-w-4xl space-y-5 text-lg text-mhero-steel">
+        <div className="max-w-4xl space-y-4 text-lg text-mhero-steel">
           <p>{dict.discover.alGhurairBody1}</p>
           <p>{dict.discover.alGhurairBody2}</p>
           <p>{dict.discover.alGhurairBody3}</p>

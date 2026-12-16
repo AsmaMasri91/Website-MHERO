@@ -8,7 +8,7 @@ export default function SpecsTable({ groups }: { groups: ModelSpecGroup[] }) {
           <h3 className="heading-label text-mhero-black">
             {group.label}
           </h3>
-          <dl className="mt-4 space-y-3">
+          <dl className="mt-4 space-y-2">
             {group.items.map((item) => (
               <div
                 key={item.label}

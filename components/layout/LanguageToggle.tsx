@@ -14,7 +14,7 @@ export default function LanguageToggle() {
           <button
             onClick={() => setLocale(l)}
             aria-pressed={locale === l}
-            className={`px-3 py-1.5 transition-colors ${
+            className={`px-2 py-2 transition-colors ${
               locale === l ? "bg-white text-mhero-black" : "text-white/70 hover:text-white"
             }`}
           >

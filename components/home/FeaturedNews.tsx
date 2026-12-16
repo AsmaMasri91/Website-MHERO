@@ -41,7 +41,7 @@ export default function FeaturedNews() {
                   { year: "numeric", month: "long", day: "numeric" }
                 )}
               </p>
-              <h3 className="heading-4 mt-3 text-mhero-black">
+              <h3 className="heading-4 mt-4 text-mhero-black">
                 {article.title}
               </h3>
               <p className="mt-2 text-sm text-mhero-steel">
@@ -49,7 +49,7 @@ export default function FeaturedNews() {
               </p>
               <Link
                 href={`/discover/news/${article.slug}`}
-                className="link-underline mt-5 inline-block text-sm font-semibold text-mhero-black"
+                className="link-underline mt-6 inline-block text-sm font-semibold text-mhero-black"
               >
                 {dict.common.readMore} <span className="inline-block rtl:rotate-180">→</span>
               </Link>

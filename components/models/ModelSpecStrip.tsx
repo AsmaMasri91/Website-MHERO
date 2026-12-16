@@ -106,7 +106,7 @@ export default function ModelSpecStrip({ model }: { model: VehicleModel }) {
               <dt className="text-[11px] font-medium uppercase tracking-widest2 text-white/60 md:text-xs">
                 {s.label}
               </dt>
-              <dd className="mt-3 flex items-center gap-2 text-xl font-medium md:text-2xl">
+              <dd className="mt-4 flex items-center gap-2 text-xl font-medium md:text-2xl">
                 {s.icon}
                 <span>{s.value}</span>
               </dd>

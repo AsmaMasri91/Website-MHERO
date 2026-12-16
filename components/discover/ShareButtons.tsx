@@ -116,7 +116,7 @@ export default function ShareButtons({ title }: { title: string }) {
   };
 
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex items-center gap-2">
       <p className="text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">
         {locale === "ar" ? "شارك" : "Share"}
       </p>

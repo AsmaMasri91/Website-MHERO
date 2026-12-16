@@ -57,9 +57,9 @@ export default function ModelHero({
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-            className="mb-5 inline-flex items-stretch border border-white"
+            className="mb-6 inline-flex items-stretch border border-white"
           >
-            <span className="bg-mhero-primary px-3 py-2 text-xs font-semibold uppercase tracking-[3px] text-mhero-black">
+            <span className="bg-mhero-primary px-2 py-2 text-xs font-semibold uppercase tracking-[3px] text-mhero-black">
               {model.powertrain}
             </span>
             <span className="px-4 py-2 text-sm text-white">
@@ -79,7 +79,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.45 }}
-          className="mt-5 max-w-[680px] text-lg leading-[1.6] text-white"
+          className="mt-6 max-w-[680px] text-lg leading-[1.6] text-white"
         >
           {d.heroSubcopy}
         </motion.p>
@@ -106,7 +106,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.75 }}
-          className="mt-5 text-xs font-semibold uppercase tracking-[3px] text-white"
+          className="mt-6 text-xs font-semibold uppercase tracking-[3px] text-white"
         >
           {dict.common.startingFrom} {formatCurrency(model.startingPrice, model.currency)}
         </motion.p>

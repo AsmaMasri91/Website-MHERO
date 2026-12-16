@@ -18,7 +18,7 @@ export default function CabinTabs({ tabs, image }: { tabs: CabinTab[]; image?: s
             key={t.label}
             onClick={() => setActive(i)}
             aria-current={i === active}
-            className={`shrink-0 px-5 py-3 text-start text-sm font-semibold transition-colors ${
+            className={`shrink-0 px-4 py-2 text-start text-sm font-semibold transition-colors ${
               i === active
                 ? "bg-white text-mhero-black"
                 : "bg-mhero-graphite text-white hover:bg-white/10"

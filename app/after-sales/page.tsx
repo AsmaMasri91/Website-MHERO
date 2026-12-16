@@ -68,7 +68,7 @@ export default function AfterSalesPage() {
       </section>
 
       <section data-tone="dark" className="section-y bg-[#0c0c0d] text-center text-white">
-        <div className="container-mhero flex flex-col items-center gap-5">
+        <div className="container-mhero flex flex-col items-center gap-4">
           <h2 className="heading-2">{dict.afterSales.bookServiceCtaTitle}</h2>
           <p className="text-lg leading-[1.6]">{dict.afterSales.bookServiceCtaDescription}</p>
           <Link href="/after-sales/book-service" className="btn-primary">

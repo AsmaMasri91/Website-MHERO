@@ -75,7 +75,7 @@ export default function LightSelect({
                   onChange(o.value);
                   setOpen(false);
                 }}
-                className={`flex w-full items-center justify-between px-4 py-3 text-start text-sm transition-colors ${
+                className={`flex w-full items-center justify-between px-4 py-2 text-start text-sm transition-colors ${
                   o.disabled
                     ? "cursor-not-allowed text-mhero-fog line-through"
                     : value === o.value
@@ -85,7 +85,7 @@ export default function LightSelect({
               >
                 <span>{o.label}</span>
                 {o.badge && (
-                  <span className="ms-3 shrink-0 text-[10px] font-semibold uppercase tracking-widest2 text-mhero-steel">
+                  <span className="ms-4 shrink-0 text-[10px] font-semibold uppercase tracking-widest2 text-mhero-steel">
                     {o.badge}
                   </span>
                 )}

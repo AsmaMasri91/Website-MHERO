@@ -25,7 +25,7 @@ function TabButton({
   return (
     <button
       onClick={onClick}
-      className={`px-3.5 py-2.5 text-sm font-medium transition-colors ${
+      className={`px-4 py-2.5 text-sm font-medium transition-colors ${
         active ? "bg-[#d9d9d9] text-mhero-black" : "text-white hover:text-white/80"
       }`}
       style={{

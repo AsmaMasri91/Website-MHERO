@@ -22,7 +22,7 @@ export default function PreOwnedGallery({ label }: { label: string }) {
         aspect="aspect-[16/10]"
         className="rounded-2xl"
       />
-      <div className="mt-4 grid grid-cols-4 gap-3">
+      <div className="mt-4 grid grid-cols-4 gap-2">
         {slides.map((slide, i) => (
           <button
             key={slide}

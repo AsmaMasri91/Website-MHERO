@@ -63,7 +63,7 @@ export default function ModelsOverviewPage() {
                   <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/85" />
                 </div>
                 {model.powertrain && (
-                  <span className="relative bg-mhero-primary px-3 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-black">
+                  <span className="relative bg-mhero-primary px-2 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-black">
                     {model.powertrain}
                   </span>
                 )}

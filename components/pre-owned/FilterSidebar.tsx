@@ -38,7 +38,7 @@ function FilterGroup({
   children: React.ReactNode;
 }) {
   return (
-    <details className="group border-b border-mhero-fog px-5 py-4 open:pb-5" open={defaultOpen}>
+    <details className="group border-b border-mhero-fog px-4 py-4 open:pb-4" open={defaultOpen}>
       <summary className="flex cursor-pointer list-none items-center justify-between text-sm font-medium text-mhero-black">
         {title}
         <span className="text-mhero-steel transition-transform group-open:rotate-180">⌄</span>

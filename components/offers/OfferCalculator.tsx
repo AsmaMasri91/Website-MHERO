@@ -65,7 +65,7 @@ export default function OfferCalculator() {
           <span>AED {fmt.format(MIN)}</span>
           <span>AED {fmt.format(MAX)}</span>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <p className="mb-2 text-xs font-medium uppercase tracking-[3px] text-mhero-steel">{C.term}</p>
             <LightSelect
@@ -101,7 +101,7 @@ export default function OfferCalculator() {
           [C.firstDue, r.first],
           [C.total, `AED ${fmt.format(r.total)}`],
         ].map(([k, v]) => (
-          <div key={k} className="flex justify-between gap-4 border-b border-mhero-fog py-3 text-sm">
+          <div key={k} className="flex justify-between gap-4 border-b border-mhero-fog py-2 text-sm">
             <span className="text-mhero-steel">{k}</span>
             <b className="text-end font-semibold text-mhero-black">{v}</b>
           </div>

@@ -35,7 +35,7 @@ export default function VehicleCard({ vehicle }: { vehicle: PreOwnedVehicle }) {
         </div>
         <p className="mt-2 text-sm text-mhero-steel">{vehicle.description}</p>
 
-        <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 border-t border-mhero-fog pt-5">
+        <dl className="mt-6 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-mhero-fog pt-4">
           <Spec label={dict.preOwned.modelYear} value={String(vehicle.year)} />
           <Spec label={dict.preOwned.kilometers} value={`${vehicle.km.toLocaleString()} km`} />
           <Spec label={dict.preOwned.colours} value={vehicle.colour} />

@@ -30,7 +30,7 @@ export default function OfferEligibility() {
                     type="button"
                     aria-pressed={ans[q.key] === val}
                     onClick={() => setAns((a) => ({ ...a, [q.key]: val as boolean }))}
-                    className={`px-5 py-2.5 text-xs font-medium uppercase tracking-[2px] transition-colors first:border-e first:border-mhero-fog ${
+                    className={`px-4 py-2.5 text-xs font-medium uppercase tracking-[2px] transition-colors first:border-e first:border-mhero-fog ${
                       ans[q.key] === val ? "bg-mhero-black text-white" : "bg-white text-mhero-steel hover:text-mhero-black"
                     }`}
                   >
@@ -49,20 +49,20 @@ export default function OfferEligibility() {
         ) : pass ? (
           <div>
             <p className="heading-4 text-mhero-black">{E.passTitle}</p>
-            <p className="mt-3 text-sm leading-relaxed text-mhero-steel">{ans.bank ? E.passBank : E.passNoBank}</p>
-            <a href="#enquire" className="btn-primary mt-5">
+            <p className="mt-4 text-sm leading-relaxed text-mhero-steel">{ans.bank ? E.passBank : E.passNoBank}</p>
+            <a href="#enquire" className="btn-primary mt-6">
               {E.passCta}
             </a>
           </div>
         ) : (
           <div>
             <p className="heading-4 text-mhero-black">{E.failTitle}</p>
-            <p className="mt-3 text-sm leading-relaxed text-mhero-steel">
+            <p className="mt-4 text-sm leading-relaxed text-mhero-steel">
               {E.failIntro}
               {reasons.join(", and ")}
               {E.failOutro}
             </p>
-            <a href="#enquire" className="btn-outline mt-5">
+            <a href="#enquire" className="btn-outline mt-6">
               {E.failCta}
             </a>
           </div>

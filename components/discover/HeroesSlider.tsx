@@ -17,7 +17,7 @@ export default function HeroesSlider() {
         </h3>
         <p className="mt-4 max-w-2xl text-white/60">{items[index].body}</p>
 
-        <div className="mt-8 flex items-center gap-3">
+        <div className="mt-8 flex items-center gap-2">
           {items.map((item, i) => (
             <button
               key={item.title}

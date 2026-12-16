@@ -75,7 +75,7 @@ export default function Footer() {
               <h2 className="heading-label text-white/60">
                 {col.title}
               </h2>
-              <ul className="mt-5 space-y-4">
+              <ul className="mt-6 space-y-4">
                 {col.links.map((link) => (
                   <li key={link.href}>
                     <Link
@@ -92,7 +92,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 md:flex-row">
-          <ul className="order-1 flex flex-nowrap items-center justify-center gap-x-3 gap-y-2 md:order-1 md:gap-x-6">
+          <ul className="order-1 flex flex-nowrap items-center justify-center gap-x-2 gap-y-2 md:order-1 md:gap-x-6">
             {legalLinks.map((link) => (
               <li key={link.href}>
                 <Link
