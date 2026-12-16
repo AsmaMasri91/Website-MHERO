@@ -99,7 +99,7 @@ type FormValues = z.infer<typeof schema>;
 function SectionHeader({ index, title }: { index: number; title: string }) {
   return (
     <div className="flex items-center gap-2 py-2">
-      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
+      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-xs font-medium leading-none text-white">
         {index}
       </span>
       <h3 className="heading-4 text-mhero-black">{title}</h3>

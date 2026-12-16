@@ -46,7 +46,7 @@ export default function PlaceholderImage({
         loading="lazy"
       />
       {showLabel && (
-        <span className="absolute bottom-2 end-2 rounded-full bg-black/50 px-2.5 py-1 text-[10px] font-medium uppercase tracking-wide text-white/80 backdrop-blur-sm">
+        <span className="absolute bottom-2 end-2 rounded-full bg-black/50 px-2.5 py-1 text-xs font-medium uppercase tracking-wide text-white/80 backdrop-blur-sm">
           {label}
         </span>
       )}

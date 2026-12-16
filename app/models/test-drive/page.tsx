@@ -33,7 +33,7 @@ export default function TestDrivePage() {
           {steps.map((step, i) => (
             <div key={step.title} className="flex flex-col gap-2">
               <div className="flex items-center gap-2">
-                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-[11px] font-medium leading-none text-white">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mhero-black text-xs font-medium leading-none text-white">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <p className="text-sm font-semibold leading-[1.4] text-mhero-black">{step.title}</p>

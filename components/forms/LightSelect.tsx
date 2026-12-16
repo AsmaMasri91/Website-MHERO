@@ -85,7 +85,7 @@ export default function LightSelect({
               >
                 <span>{o.label}</span>
                 {o.badge && (
-                  <span className="ms-4 shrink-0 text-[10px] font-semibold uppercase tracking-widest2 text-mhero-steel">
+                  <span className="ms-4 shrink-0 text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
                     {o.badge}
                   </span>
                 )}

@@ -232,7 +232,7 @@ export default function CompareDragDrop() {
                     <p className="text-xs text-mhero-steel">
                       {dict.common.startingFrom} {formatCurrency(comparePrice(model), model.currency)}
                     </p>
-                    <p className="mt-0.5 text-[11px] uppercase tracking-widest2 text-mhero-steel">
+                    <p className="mt-0.5 text-xs uppercase tracking-widest2 text-mhero-steel">
                       {isPlaced ? dict.models.inComparison : dict.models.dragOrTap}
                     </p>
                   </div>
@@ -446,7 +446,7 @@ function DropSlot({
       }`}
     >
       <div className="mb-4 flex items-center justify-between">
-        <p className="text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
+        <p className="text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
           {index === 0 ? `1 · ${label}` : `${index + 1} · ${label}`}
         </p>
         {model && (
@@ -476,7 +476,7 @@ function DropSlot({
 
           {model.colours.length > 0 && entry && (
             <div className="mt-4">
-              <p className="mb-2 text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
                 {dict.models.selectColour}
                 {colour && <span className="ms-2 normal-case tracking-normal text-mhero-black">{colour.name}</span>}
               </p>
@@ -504,7 +504,7 @@ function DropSlot({
 
           {model.variants.length > 1 && entry && (
             <div className="mt-4">
-              <p className="mb-2 text-[11px] font-semibold uppercase tracking-widest2 text-mhero-steel">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
                 {dict.models.selectVariant}
               </p>
               <div className="flex flex-wrap gap-2" role="group" aria-label={dict.models.selectVariant}>
@@ -537,7 +537,7 @@ function DropSlot({
 
           <div className="mt-4 flex items-center gap-2">
             {bestPrice && (
-              <span className="bg-mhero-black px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest2 text-white">
+              <span className="bg-mhero-black px-2 py-0.5 text-xs font-semibold uppercase tracking-widest2 text-white">
                 {bestPriceLabel}
               </span>
             )}

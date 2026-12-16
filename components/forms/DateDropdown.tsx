@@ -108,7 +108,7 @@ export default function DateDropdown({
               </button>
             </div>
 
-            <div className="mt-4 grid grid-cols-7 gap-1 text-center text-[10px] font-semibold uppercase text-mhero-steel">
+            <div className="mt-4 grid grid-cols-7 gap-1 text-center text-xs font-semibold uppercase text-mhero-steel">
               {weekDayLabels.map((w, i) => (
                 <div key={`${w}-${i}`}>{w}</div>
               ))}

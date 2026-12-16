@@ -152,7 +152,7 @@ export default function ModelsMegaMenu({
 
 function PowertrainTag({ value }: { value: string }) {
   return (
-    <span className="bg-[#8fb5a6] px-2 py-0.5 text-[10px] font-bold tracking-widest2 text-mhero-black">
+    <span className="bg-[#8fb5a6] px-2 py-0.5 text-xs font-bold tracking-widest2 text-mhero-black">
       {value}
     </span>
   );

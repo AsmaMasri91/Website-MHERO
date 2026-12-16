@@ -121,7 +121,7 @@ export default function BestOfBothWorlds() {
                 exit={{ opacity: 0, y: 10 }}
                 transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
               >
-                <p className="text-[11px] font-semibold uppercase tracking-widest2 text-white/70">
+                <p className="text-xs font-semibold uppercase tracking-widest2 text-white/70">
                   {spec.label}
                 </p>
                 <p className="mt-1 text-2xl font-extrabold text-white md:text-3xl">

@@ -26,8 +26,7 @@ export default function ComingSoonCard({
         </div>
         <div className="p-4">
           <div className="flex flex-wrap items-center gap-2">
-            <h4 className="text-base font-bold">{model.name}</h4>
-            <span className="bg-mhero-primary px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest2 text-mhero-black">
+            <span className="bg-mhero-primary px-2 py-0.5 text-xs font-bold uppercase tracking-widest2 text-mhero-black">
               {label}
             </span>
           </div>
@@ -53,7 +52,6 @@ export default function ComingSoonCard({
       <span className="relative bg-mhero-primary px-2 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-mhero-black">
         {label}
       </span>
-      <h3 className="heading-3 relative text-white">{model.name}</h3>
     </div>
   );
 }

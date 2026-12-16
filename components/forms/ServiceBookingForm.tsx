@@ -223,7 +223,7 @@ function Field({
       <label className="mb-2 flex items-center gap-1 text-xs font-medium uppercase tracking-widest2 text-mhero-steel">
         {label}
         {required && <span className="text-mhero-primary">*</span>}
-        {hint && <span className="ms-auto text-[10px] normal-case text-mhero-steel">{hint}</span>}
+        {hint && <span className="ms-auto text-xs normal-case text-mhero-steel">{hint}</span>}
       </label>
       {children}
       {error && <p className="mt-2 text-xs text-[#b42318]">{error}</p>}
@@ -379,7 +379,7 @@ function MapPlaceholder({ label }: { label: string }) {
           <circle cx="0" cy="-6" r="5" fill="#141416" />
         </g>
       </svg>
-      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-2 py-2 text-[11px] uppercase tracking-widest2 text-white/70">
+      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-2 py-2 text-xs uppercase tracking-widest2 text-white/70">
         {label}
       </div>
     </div>
@@ -759,11 +759,11 @@ export default function ServiceBookingForm() {
 
           <div className="mt-4 flex items-center justify-center gap-6 text-xs text-mhero-steel">
             <span className="flex items-center gap-2">
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-[9px] text-white">✓</span>
+              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-xs text-white">✓</span>
               {sb.emailSent}
             </span>
             <span className="flex items-center gap-2">
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-[9px] text-white">✓</span>
+              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-mhero-primary text-xs text-white">✓</span>
               {sb.whatsappSent}
             </span>
           </div>

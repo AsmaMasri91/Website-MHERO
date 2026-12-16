@@ -248,7 +248,7 @@ export default function Navbar() {
                     >
                       {link.label}
                       {powertrainBySlug[link.href.split("/").pop() ?? ""] && (
-                        <span className="bg-[#8fb5a6] px-2 py-0.5 text-[10px] font-bold tracking-widest2 text-mhero-black">
+                        <span className="bg-[#8fb5a6] px-2 py-0.5 text-xs font-bold tracking-widest2 text-mhero-black">
                           {powertrainBySlug[link.href.split("/").pop() ?? ""]}
                         </span>
                       )}
@@ -260,7 +260,7 @@ export default function Navbar() {
                       className="flex items-center justify-between gap-2 border border-white/10 px-4 py-4 text-base font-semibold text-white/60"
                     >
                       {m.name}
-                      <span className="bg-white/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest2 text-white">
+                      <span className="bg-white/10 px-2 py-0.5 text-xs font-bold uppercase tracking-widest2 text-white">
                         {dict.models.comingSoon}
                       </span>
                     </div>

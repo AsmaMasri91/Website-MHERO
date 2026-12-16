@@ -36,7 +36,7 @@ export default function ContactPage() {
             </h2>
             {rows.map(([label, value]) => (
               <div key={label} className="flex flex-col gap-1">
-                <p className="text-[11px] font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{label}</p>
+                <p className="text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">{label}</p>
                 <p className="text-sm text-mhero-black">{value}</p>
               </div>
             ))}

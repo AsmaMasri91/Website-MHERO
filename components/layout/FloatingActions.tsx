@@ -57,7 +57,7 @@ interface ChatMessage {
 
 function BotAvatar() {
   return (
-    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-mhero-black text-[10px] font-bold text-white">
+    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-mhero-black text-xs font-bold text-white">
       M
     </span>
   );
@@ -113,7 +113,7 @@ function ChatWidget({ onClose }: { onClose: () => void }) {
           <BotAvatar />
           <div>
             <p className="text-sm font-semibold leading-tight">{dict.chatbot.title}</p>
-            <p className="flex items-center gap-2 text-[11px] leading-tight text-white/50">
+            <p className="flex items-center gap-2 text-xs leading-tight text-white/50">
               <span className="h-1.5 w-1.5 rounded-full bg-[#25D366]" />
               {locale === "ar" ? "متصل الآن" : "Online now"}
             </p>

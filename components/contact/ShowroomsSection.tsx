@@ -65,7 +65,7 @@ export default function ShowroomsSection() {
               </div>
               <div className="flex flex-1 flex-col items-start gap-2 p-6">
                 <span
-                  className={`mb-1 px-2 py-2 text-[11px] font-semibold uppercase leading-[1.4] tracking-[2px] ${
+                  className={`mb-1 px-2 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[2px] ${
                     location.type === "service" ? "bg-mhero-black text-white" : "bg-mhero-primary text-mhero-black"
                   }`}
                 >

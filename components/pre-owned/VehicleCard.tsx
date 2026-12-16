@@ -9,7 +9,7 @@ import { useLocale } from "@/components/i18n/LocaleProvider";
 function Spec({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <dt className="text-[11px] font-medium uppercase tracking-widest2 text-mhero-steel">{label}</dt>
+      <dt className="text-xs font-medium uppercase tracking-widest2 text-mhero-steel">{label}</dt>
       <dd className="mt-0.5 text-sm font-semibold text-mhero-black">{value}</dd>
     </div>
   );
