@@ -117,7 +117,7 @@ export default function ShareButtons({ title }: { title: string }) {
 
   return (
     <div className="flex items-center gap-2">
-      <p className="text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">
+      <p className="text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
         {locale === "ar" ? "شارك" : "Share"}
       </p>
       {links.map(({ label, Icon, href }) => (

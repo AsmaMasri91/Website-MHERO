@@ -59,10 +59,10 @@ export default function ModelHero({
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             className="mb-6 inline-flex items-stretch border border-white"
           >
-            <span className="bg-mhero-primary px-2 py-2 text-xs font-semibold uppercase tracking-[3px] text-mhero-black">
+            <span className="flex items-center justify-center bg-mhero-primary px-4 py-2 text-xs font-semibold uppercase leading-none tracking-[3px] text-mhero-black">
               {model.powertrain}
             </span>
-            <span className="px-4 py-2 text-sm text-white">
+            <span className="flex items-center px-4 py-2 text-sm leading-none text-white">
               {dict.models.powertrainNames[model.powertrain]}
             </span>
           </motion.div>

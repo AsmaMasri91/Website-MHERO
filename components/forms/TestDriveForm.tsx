@@ -3,7 +3,7 @@
 import { useForm } from "react-hook-form";
 import { useLocalizedResolver } from "@/lib/forms/localizedResolver";
 import { z } from "zod";
-import { useEffect, useState } from "react";
+import { cloneElement, isValidElement, useEffect, useId, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale } from "@/components/i18n/LocaleProvider";
@@ -137,14 +137,23 @@ export function FormField({
   error?: string;
   children: React.ReactNode;
 }) {
+  const autoId = useId();
+  // Tie the label to a native control so screen readers announce it.
+  let control = children;
+  let controlId: string | undefined;
+  if (isValidElement(children) && typeof children.type === "string" && ["input", "textarea", "select"].includes(children.type)) {
+    const props = children.props as { id?: string };
+    controlId = props.id ?? autoId;
+    control = cloneElement(children as React.ReactElement<{ id?: string }>, { id: controlId });
+  }
   return (
     <div className="flex flex-col gap-2">
-      <label className="block text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
+      <label htmlFor={controlId} className="block text-xs font-medium uppercase leading-[1.4] tracking-[3px] text-mhero-steel">
         {label}
         {required && " *"}
       </label>
-      {children}
-      {error && <p className="mt-2 text-xs text-mhero-accent-dark">{error}</p>}
+      {control}
+      {error && <p className="mt-2 text-xs text-[#b42318]">{error}</p>}
     </div>
   );
 }
@@ -414,7 +423,7 @@ export default function TestDriveForm() {
                   selectedTime === o.value
                     ? "border-mhero-black bg-mhero-black text-white"
                     : o.disabled
-                    ? "cursor-not-allowed border-mhero-fog text-mhero-ash line-through"
+                    ? "cursor-not-allowed border-mhero-fog text-mhero-steel line-through"
                     : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"
                 }`}
               >
@@ -529,7 +538,7 @@ export default function TestDriveForm() {
             *
           </span>
         </label>
-        {errors.acceptTerms && <p className="text-xs text-mhero-accent-dark">{errors.acceptTerms.message}</p>}
+        {errors.acceptTerms && <p className="text-xs text-[#b42318]">{errors.acceptTerms.message}</p>}
         <label className="flex cursor-pointer items-center gap-2 text-sm text-mhero-steel">
           <input type="checkbox" className="checkbox-field-light" {...register("marketingConsent")} />
           <span>{dict.testDrive.marketingConsent}</span>

@@ -91,7 +91,7 @@ export default function TabbedPolicy({
   return (
     <div className="grid gap-10 lg:grid-cols-[280px_1fr]">
       <aside className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-ash">
+        <p className="mb-4 text-xs font-semibold uppercase tracking-widest2 text-mhero-steel">
           {contentsLabel}
         </p>
         <nav className="flex flex-col border-s border-mhero-fog">

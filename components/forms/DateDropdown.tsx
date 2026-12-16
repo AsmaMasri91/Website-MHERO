@@ -65,7 +65,7 @@ export default function DateDropdown({
           disabled ? "cursor-not-allowed bg-mhero-fog/20 text-mhero-steel" : ""
         }`}
       >
-        <span className={value ? "text-mhero-black" : "text-mhero-ash"}>
+        <span className={value ? "text-mhero-black" : "text-mhero-steel"}>
           {value ? formatDateDisplay(value, locale) : placeholder}
         </span>
         <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="shrink-0 text-mhero-steel">
@@ -108,7 +108,7 @@ export default function DateDropdown({
               </button>
             </div>
 
-            <div className="mt-4 grid grid-cols-7 gap-1 text-center text-[10px] font-semibold uppercase text-mhero-ash">
+            <div className="mt-4 grid grid-cols-7 gap-1 text-center text-[10px] font-semibold uppercase text-mhero-steel">
               {weekDayLabels.map((w, i) => (
                 <div key={`${w}-${i}`}>{w}</div>
               ))}

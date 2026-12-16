@@ -204,7 +204,7 @@ export default function CompareDragDrop() {
       <div className="grid gap-8 lg:grid-cols-[280px_1fr]">
         {/* All models tray */}
         <div>
-          <p className="eyebrow mb-1">{dict.models.allModels}</p>
+          <p className="eyebrow mb-1 !text-mhero-steel">{dict.models.allModels}</p>
           <p className="mb-4 text-xs text-mhero-steel">{dict.models.allModelsHint}</p>
           <div className="flex flex-col gap-2 lg:max-h-[420px] lg:overflow-y-auto lg:pe-1">
             {models.map((model) => {
@@ -244,7 +244,7 @@ export default function CompareDragDrop() {
 
         {/* Compare slots */}
         <div>
-          <p className="eyebrow mb-1">{dict.models.compareUpTo.replace("{n}", String(slotCount))}</p>
+          <p className="eyebrow mb-1 !text-mhero-steel">{dict.models.compareUpTo.replace("{n}", String(slotCount))}</p>
           <p className="mb-4 text-xs text-mhero-steel">{dict.models.compareHint}</p>
           <div className={`grid gap-4 ${slotCount === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
             {entries.map((entry, index) => (

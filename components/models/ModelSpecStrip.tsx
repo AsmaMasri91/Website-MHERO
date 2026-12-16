@@ -96,11 +96,8 @@ export default function ModelSpecStrip({ model }: { model: VehicleModel }) {
           ))}
         </div>
 
-        <dl
-          role="tabpanel"
-          aria-labelledby={`spec-tab-${variant.id}`}
-          className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5"
-        >
+        <div role="tabpanel" aria-labelledby={`spec-tab-${variant.id}`}>
+        <dl className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
           {stats.map((s) => (
             <div key={s.label} className="p-6">
               <dt className="text-[11px] font-medium uppercase tracking-widest2 text-white/60 md:text-xs">
@@ -113,6 +110,7 @@ export default function ModelSpecStrip({ model }: { model: VehicleModel }) {
             </div>
           ))}
         </dl>
+        </div>
       </div>
     </section>
   );

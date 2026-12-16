@@ -141,6 +141,7 @@ export default function FinanceCalculator({
             </div>
             <input
               type="range"
+              aria-label={dict.finance.downPayment}
               min={20}
               max={80}
               step={5}
@@ -164,6 +165,7 @@ export default function FinanceCalculator({
             </div>
             <input
               type="range"
+              aria-label={dict.finance.financeTerm}
               min={12}
               max={60}
               step={6}

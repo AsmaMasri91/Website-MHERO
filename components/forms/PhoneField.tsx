@@ -66,7 +66,7 @@ const PhoneField = forwardRef<HTMLInputElement, PhoneFieldProps & InputHTMLAttri
           type="tel"
           autoComplete="tel-national"
           placeholder="50 123 4567"
-          className="min-w-0 flex-1 bg-white px-4 py-4 text-sm text-mhero-black outline-none placeholder:text-mhero-ash"
+          className="min-w-0 flex-1 bg-white px-4 py-4 text-sm text-mhero-black outline-none placeholder:text-mhero-steel"
           {...inputProps}
         />
       </div>

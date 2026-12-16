@@ -51,7 +51,7 @@ export default function LightSelect({
           disabled ? "cursor-not-allowed bg-mhero-fog/20 text-mhero-steel" : ""
         }`}
       >
-        <span className={value ? "text-mhero-black" : "text-mhero-ash"}>
+        <span className={value ? "text-mhero-black" : "text-mhero-steel"}>
           {selected?.label || placeholder}
         </span>
         <SelectChevron open={open} />

@@ -26,6 +26,7 @@ export const IMAGES = {
     testDriveHero: "/images/heroes/test-drive-hero.webp",
   },
   models: {
+    x700ComingSoon: "/images/models/x700-coming-soon-desert.webp",
     accessoryCargoNet: "/images/models/accessory-cargo-net.webp",
     accessoryRoofPlatform: "/images/models/accessory-roof-platform.webp",
     accessoryRoofRack: "/images/models/accessory-roof-rack.webp",

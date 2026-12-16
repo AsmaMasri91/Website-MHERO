@@ -65,7 +65,7 @@ function CheckboxRow({
         <input type="checkbox" className="checkbox-field" checked={checked} onChange={onChange} />
         {label}
       </span>
-      {count !== undefined && <span className="text-xs text-mhero-ash">({count})</span>}
+      {count !== undefined && <span className="text-xs text-mhero-steel">({count})</span>}
     </label>
   );
 }

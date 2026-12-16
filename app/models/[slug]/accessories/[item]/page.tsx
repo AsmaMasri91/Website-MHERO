@@ -72,9 +72,6 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
               <li aria-current="page" className="font-medium text-white">{item.name}</li>
             </ol>
           </nav>
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[3px] text-[#8fb5a6]">
-            {model.name} · {kindLabel}
-          </p>
           <h1 className="heading-1 max-w-3xl">{item.name}</h1>
         </div>
       </section>
