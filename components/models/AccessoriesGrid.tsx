@@ -24,12 +24,8 @@ export default function AccessoriesGrid({
   factoryOptionalEquipment,
   factoryOptionalEquipmentTabLabel = "Factory Optional Equipment",
 }: AccessoriesGridProps) {
-  const groups = [
-    { title: accessoriesTabLabel, items: accessories },
-    ...(factoryOptionalEquipment && factoryOptionalEquipment.length > 0
-      ? [{ title: factoryOptionalEquipmentTabLabel, items: factoryOptionalEquipment }]
-      : []),
-  ];
+  // Accessories and factory optional equipment are shown together in one grid.
+  const groups = [{ title: accessoriesTabLabel, items: [...accessories, ...(factoryOptionalEquipment ?? [])] }];
 
   return (
     <div className="flex flex-col gap-12">

@@ -87,10 +87,10 @@ export default function OfferCalculator() {
         </div>
       </div>
 
-      <div className="border-t border-mhero-fog bg-mhero-fog/30 p-6 md:p-10 lg:border-s lg:border-t-0">
+      <div className="border-t border-mhero-fog bg-mhero-white p-6 md:p-10 lg:border-s lg:border-t-0">
         <h3 className="heading-3 mb-6 text-mhero-black">{C.result}</h3>
         <div className="border-y border-mhero-fog py-6">
-          <p className="text-4xl font-bold leading-none text-[#174D56] md:text-5xl" aria-live="polite">
+          <p className="text-4xl font-bold leading-none text-mhero-black md:text-5xl" aria-live="polite">
             AED {fmt.format(r.monthly)}
           </p>
           <p className="mt-2 text-sm text-mhero-steel">{cap}</p>

@@ -32,8 +32,8 @@ export default function OfferEnquiryForm() {
 
   if (sent) {
     return (
-      <div role="status" className="border border-[#174D56] p-7 text-base leading-relaxed text-mhero-black">
-        <b className="heading-4 mb-2 block text-[#174D56]">{Q.okTitle}</b>
+      <div role="status" className="border border-mhero-black p-7 text-base leading-relaxed text-mhero-black">
+        <b className="heading-4 mb-2 block text-mhero-black">{Q.okTitle}</b>
         {Q.okBody}
       </div>
     );
@@ -74,7 +74,7 @@ export default function OfferEnquiryForm() {
         <input className="input-field-light" type="email" autoComplete="email" value={vals.email} onChange={(e) => set("email")(e.target.value)} />
       </FormField>
       {quote && (
-        <p className="text-sm font-medium text-[#174D56]">
+        <p className="text-sm font-medium text-mhero-black">
           {Q.quoteAttached} {quote}
         </p>
       )}

@@ -42,13 +42,13 @@ export default function OfferEligibility() {
           ))}
         </div>
       </div>
-      <div className="border-t border-mhero-fog bg-mhero-fog/30 p-6 md:p-10 lg:border-s lg:border-t-0" aria-live="polite">
+      <div className="border-t border-mhero-fog bg-mhero-white p-6 md:p-10 lg:border-s lg:border-t-0" aria-live="polite">
         <h3 className="heading-3 mb-6 text-mhero-black">{E.resultHeading}</h3>
         {!done ? (
           <p className="text-base text-mhero-steel">{E.placeholder}</p>
         ) : pass ? (
           <div>
-            <p className="heading-4 text-[#174D56]">{E.passTitle}</p>
+            <p className="heading-4 text-mhero-black">{E.passTitle}</p>
             <p className="mt-3 text-sm leading-relaxed text-mhero-steel">{ans.bank ? E.passBank : E.passNoBank}</p>
             <a href="#enquire" className="btn-primary mt-5">
               {E.passCta}

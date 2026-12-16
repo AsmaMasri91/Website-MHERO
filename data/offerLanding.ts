@@ -5,7 +5,6 @@
  */
 export const OFFER_LANDING = {
   updated: "Offer details updated 21 September 2026.",
-  flag: "Live now · limited period offer",
   heroTitle: "0% finance on a MHERO for up to five years",
   heroBody:
     "Up to five years at 0% on selected MHERO I and MHERO II from Al Ghurair Mobility. No down payment, subject to bank approval, and nothing to pay for the first four months. Salaried buyers from AED 10,000 a month, through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank.",
@@ -43,7 +42,7 @@ export const OFFER_LANDING = {
       "The four months at the start are not free months bolted on to the end. The full amount is spread across the 56 instalments that remain, so the agreement still closes at month 60 and the total you repay is still the price of the car.",
   },
   eligibility: {
-    eyebrow: "Eligibility",
+    eyebrow: "Who can apply",
     title: "Eligibility",
     lede:
       "Salaried UAE nationals and expatriates earning AED 10,000 a month or more are eligible for the MHERO 0% finance offer, subject to bank approval.",
@@ -106,7 +105,7 @@ export const OFFER_LANDING = {
     cta: "Send me this quote",
   },
   banks: {
-    eyebrow: "Finance partners",
+    eyebrow: "Banks",
     title: "Finance partners",
     lede:
       "MHERO finance in the UAE runs through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank, with First Abu Dhabi Bank joining. Approval, the down payment and the final schedule are decided by the bank.",
@@ -118,7 +117,7 @@ export const OFFER_LANDING = {
     ],
   },
   faq: {
-    eyebrow: "Questions",
+    eyebrow: "FAQ",
     title: "Questions",
     items: [
       ["How long does the 0% offer run?", "It is a limited period offer. The date is not fixed, so this page is the place to check whether it is still running."],
@@ -165,7 +164,7 @@ export const OFFER_LANDING = {
     required: "Please fill in this field",
   },
   terms: {
-    eyebrow: "Terms and conditions",
+    eyebrow: "The small print",
     title: "Full terms and conditions",
     lede: "Printed here rather than hidden behind a link, so nothing about it has to be taken on trust.",
     items: [

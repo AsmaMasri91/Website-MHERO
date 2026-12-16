@@ -29,14 +29,17 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   return { title: offer.title, description: offer.shortDescription };
 }
 
-const eyebrow = "text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-[#174D56]";
-
 function Head({ eyebrowText, title, lede, dark }: { eyebrowText: string; title: string; lede?: string; dark?: boolean }) {
+  // Same section header as <Section>: eyebrow, H2, description.
   return (
-    <div className="mb-10 max-w-3xl md:mb-14">
-      <p className={`mb-3 ${dark ? "text-xs font-semibold uppercase tracking-[3px] text-[#bee1d6]" : eyebrow}`}>{eyebrowText}</p>
-      <h2 className={`heading-2 ${dark ? "text-white" : "text-mhero-black"}`}>{title}</h2>
-      {lede && <p className={`mt-4 text-base leading-relaxed md:text-lg ${dark ? "text-white/70" : "text-mhero-steel"}`}>{lede}</p>}
+    <div className="mb-12 max-w-2xl text-start md:mb-16">
+      {eyebrowText.trim().toLowerCase() !== title.trim().toLowerCase() && (
+        <p className={`mb-2.5 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] ${dark ? "text-white" : "text-mhero-steel"}`}>
+          {eyebrowText}
+        </p>
+      )}
+      <h2 className="heading-2">{title}</h2>
+      {lede && <p className={`mt-4 text-base md:text-lg ${dark ? "text-white/60" : "text-mhero-steel"}`}>{lede}</p>}
     </div>
   );
 }
@@ -70,18 +73,12 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
         description={L.heroBody}
         image={offer.image}
         imageLabel={offer.imageLabel}
-        badge={
-          <span className="inline-flex items-center gap-2.5 border border-[#bee1d6]/50 bg-black/60 px-4 py-2 text-xs font-bold uppercase tracking-[2px] text-[#bee1d6] backdrop-blur">
-            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#bee1d6]" />
-            {L.flag}
-          </span>
-        }
         actions={
           <>
             <Link href="#enquire" className="btn-primary">
               {dict.offers.enquire}
             </Link>
-            <Link href="/models/test-drive" className="btn-outline !border-white !text-white hover:!bg-white hover:!text-mhero-black">
+            <Link href="/models/test-drive" className="btn-outline-light">
               {dict.common.bookTestDrive}
             </Link>
           </>
@@ -96,7 +93,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           <dl className="grid grid-cols-2 gap-y-10 md:grid-cols-4">
             {L.stats.map((s, i) => (
               <div key={s.label} className={`px-0 md:px-8 ${i > 0 ? "md:border-s md:border-mhero-fog" : "md:ps-0"} ${i % 2 === 1 ? "border-s border-mhero-fog ps-6 md:ps-8" : ""}`}>
-                <dd className="text-4xl font-bold leading-none text-[#174D56] md:text-5xl">{s.value}</dd>
+                <dd className="text-4xl font-bold leading-none text-mhero-black md:text-5xl">{s.value}</dd>
                 <dt className="mt-3 text-sm leading-snug text-mhero-steel">{s.label}</dt>
               </div>
             ))}
@@ -106,7 +103,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
       </section>
 
       {/* What the offer includes */}
-      <section data-tone="tint" id="offer" className="section-y bg-mhero-fog/30">
+      <section data-tone="tint" id="offer" className="section-y bg-mhero-white">
         <div className="container-mhero grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-20">
           <div>
             <Head eyebrowText={L.includes.eyebrow} title={L.includes.title} lede={L.includes.lede} />
@@ -144,7 +141,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           <div className="mx-auto max-w-4xl">
             <div className="flex h-2 overflow-hidden bg-white/10" role="img" aria-label={L.how.stops.map((s) => s.join(": ")).join(". ")}>
               <span className="w-[6.67%] shrink-0 bg-[repeating-linear-gradient(90deg,#8fb5a6_0_4px,transparent_4px_9px)]" />
-              <span className="flex-1 bg-[#bee1d6]" />
+              <span className="flex-1 bg-mhero-primary" />
             </div>
             <div className="mt-2.5 flex justify-between text-sm text-white/60">
               <span>{L.how.start}</span>
@@ -153,7 +150,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
             <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-0">
               {L.how.stops.map(([k, v], i) => (
                 <div key={k} className={`md:px-6 ${i > 0 ? "md:border-s md:border-white/10" : "md:ps-0"}`}>
-                  <p className="mb-2 text-base font-bold uppercase text-[#bee1d6]">{k}</p>
+                  <p className="mb-2 text-base font-bold uppercase text-mhero-primary">{k}</p>
                   <p className="text-sm leading-relaxed text-white/80">{v}</p>
                 </div>
               ))}
@@ -172,7 +169,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
       </section>
 
       {/* Monthly cost */}
-      <section id="calculator" data-tone="tint" className="section-y bg-mhero-fog/30">
+      <section id="calculator" data-tone="tint" className="section-y bg-mhero-white">
         <div className="container-mhero">
           <Head eyebrowText={L.calculator.eyebrow} title={L.calculator.title} lede={L.calculator.lede} />
           <OfferCalculator />
@@ -187,7 +184,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
             {L.banks.list.map((b, i) => (
               <div key={b.name} className={`px-0 lg:px-8 ${i > 0 ? "lg:border-s lg:border-mhero-fog" : "lg:ps-0"} ${i % 2 === 1 ? "border-s border-mhero-fog ps-6 lg:ps-8" : ""}`}>
                 <p className={`heading-4 ${b.live ? "text-mhero-black" : "text-mhero-steel"}`}>{b.name}</p>
-                <p className={`mt-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[1px] ${b.live ? "text-[#174D56]" : "text-mhero-steel"}`}>
+                <p className={`mt-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[1px] ${b.live ? "text-mhero-black" : "text-mhero-steel"}`}>
                   <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
                   {b.status}
                 </p>
@@ -204,10 +201,10 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           <div className="mx-auto max-w-4xl border-t border-white/20">
             {L.faq.items.map(([q, a], i) => (
               <details key={q} open={i === 0} className="group border-b border-white/20">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg font-bold [&::-webkit-details-marker]:hidden">
-                  <h3 className="text-lg font-bold">{q}</h3>
-                  <span aria-hidden="true" className="text-2xl text-[#bee1d6] group-open:hidden">+</span>
-                  <span aria-hidden="true" className="hidden text-2xl text-[#bee1d6] group-open:inline">–</span>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 [&::-webkit-details-marker]:hidden">
+                  <h3 className="heading-4">{q}</h3>
+                  <span aria-hidden="true" className="text-2xl text-mhero-primary group-open:hidden">+</span>
+                  <span aria-hidden="true" className="hidden text-2xl text-mhero-primary group-open:inline">–</span>
                 </summary>
                 <p className="pb-6 pe-10 text-base leading-relaxed text-white/80">{a}</p>
               </details>
@@ -223,7 +220,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
           <dl className="grid gap-6 border-y border-mhero-fog py-7 text-center sm:grid-cols-3 sm:gap-0">
             {L.enquiry.trust.map(([k, v], i) => (
               <div key={k} className={`px-6 ${i > 0 ? "sm:border-s sm:border-mhero-fog" : ""}`}>
-                <dt className="text-xl font-bold uppercase text-[#174D56]">{k}</dt>
+                <dt className="text-xl font-bold uppercase text-mhero-black">{k}</dt>
                 <dd className="mt-1.5 text-sm text-mhero-steel">{v}</dd>
               </div>
             ))}
@@ -238,7 +235,7 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
               <ul className="mb-9 mt-6 space-y-4 text-base leading-relaxed text-mhero-steel">
                 {L.enquiry.next.map((n) => (
                   <li key={n} className="flex gap-3">
-                    <span aria-hidden="true" className="mt-1 text-[#174D56]">—</span>
+                    <span aria-hidden="true" className="mt-1 text-mhero-black">—</span>
                     {n}
                   </li>
                 ))}
@@ -253,13 +250,13 @@ export default function OfferDetailPage({ params }: { params: { slug: string } }
       </section>
 
       {/* Terms, printed in full */}
-      <section id="terms" data-tone="tint" className="section-y bg-mhero-fog/30">
+      <section id="terms" data-tone="tint" className="section-y bg-mhero-white">
         <div className="container-mhero">
           <Head eyebrowText={L.terms.eyebrow} title={L.terms.title} lede={L.terms.lede} />
           <ol className="max-w-5xl gap-x-14 md:columns-2">
             {L.terms.items.map((t, i) => (
               <li key={t} className="relative mb-4 break-inside-avoid ps-10 text-sm leading-relaxed text-mhero-steel md:text-base">
-                <span className="absolute start-0 top-0.5 text-sm font-bold tabular-nums text-[#174D56]">{String(i + 1).padStart(2, "0")}</span>
+                <span className="absolute start-0 top-0.5 text-sm font-bold tabular-nums text-mhero-black">{String(i + 1).padStart(2, "0")}</span>
                 {t}
               </li>
             ))}
