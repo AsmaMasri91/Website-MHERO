@@ -62,7 +62,7 @@ export const OFFER_LANDING = {
       "Your bank is already on the offer, so an application can start today. Final approval, the down payment and the exact schedule are the bank’s decision.",
     passNoBank:
       "The offer runs through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank. First Abu Dhabi Bank is being added.",
-    passCta: "Get my quote",
+    passCta: "Get My Quote",
     failTitle: "This offer is not the right one for you",
     failIntro: "On the published terms ",
     failReasons: {
@@ -102,7 +102,7 @@ export const OFFER_LANDING = {
     profitValue: "None",
     firstDue: "First instalment due",
     total: "Total you repay",
-    cta: "Send me this quote",
+    cta: "Send Me This Quote",
   },
   banks: {
     eyebrow: "Banks",
@@ -149,7 +149,7 @@ export const OFFER_LANDING = {
     locationUnsure: "Not sure yet",
     email: "Email (optional)",
     quoteAttached: "Quote attached:",
-    submit: "Call me back",
+    submit: "Call Me Back",
     okTitle: "Request received",
     okBody: "Someone from the MHERO team will call you on the number you gave. If it is urgent, 800 MHERO reaches the showroom directly.",
     consent:

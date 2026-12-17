@@ -22,8 +22,8 @@ export interface BotReply {
 const DEFAULT_QUICK_REPLIES_EN = [
   "MHERO I pricing",
   "Current offers",
-  "Book a test drive",
-  "Compare models",
+  "Book a Test Drive",
+  "Compare Models",
 ];
 const DEFAULT_QUICK_REPLIES_AR = [
   "أسعار MHERO I",
@@ -109,7 +109,7 @@ export function getBotReply(rawText: string, ctx: BotContext): BotReply {
         text: modelSummary(mentionedModel, locale),
         quickReplies: isAr
           ? ["احسب التمويل", "قارن الموديلات", "احجز تجربة قيادة"]
-          : ["Calculate finance", "Compare models", "Book a test drive"],
+          : ["Calculate Finance", "Compare Models", "Book a Test Drive"],
       };
     }
     const lines = models
@@ -134,7 +134,7 @@ export function getBotReply(rawText: string, ctx: BotContext): BotReply {
       text: isAr
         ? `${model.name}: القوة ${power ?? "-"}، السرعة القصوى ${speed ?? "-"}، التسارع 0-100 كم/س في ${accel ?? "-"}، عزم الدوران ${torque ?? "-"}.`
         : `${model.name}: ${power ?? "-"} power, ${speed ?? "-"} top speed, 0–100 km/h in ${accel ?? "-"}, ${torque ?? "-"} torque.`,
-      quickReplies: isAr ? ["مدى البطارية", "أسعار الموديل", "قارن الموديلات"] : ["Battery range", "Model pricing", "Compare models"],
+      quickReplies: isAr ? ["مدى البطارية", "أسعار الموديل", "قارن الموديلات"] : ["Battery range", "Model pricing", "Compare Models"],
     };
   }
 
@@ -160,7 +160,7 @@ export function getBotReply(rawText: string, ctx: BotContext): BotReply {
       text: isAr
         ? `الألوان المتاحة لـ ${model.name}: ${names}.`
         : `${model.name} is available in: ${names}.`,
-      quickReplies: isAr ? ["اطلع على المواصفات", "احجز تجربة قيادة"] : ["See full specs", "Book a test drive"],
+      quickReplies: isAr ? ["اطلع على المواصفات", "احجز تجربة قيادة"] : ["See Full Specs", "Book a Test Drive"],
     };
   }
 
@@ -181,7 +181,7 @@ export function getBotReply(rawText: string, ctx: BotContext): BotReply {
       text: isAr
         ? `يمكنك استخدام حاسبة التمويل لدينا لتقدير القسط الشهري.${zeroPercentOffer ? ` كما لدينا حاليًا عرض "${zeroPercentOffer.title}".` : ""}`
         : `You can use our Finance Calculator to estimate monthly payments.${zeroPercentOffer ? ` We also currently have a "${zeroPercentOffer.title}" offer running.` : ""}`,
-      quickReplies: isAr ? ["افتح حاسبة التمويل", "العروض الحالية"] : ["Open finance calculator", "Current offers"],
+      quickReplies: isAr ? ["افتح حاسبة التمويل", "العروض الحالية"] : ["Open Finance Calculator", "Current offers"],
     };
   }
 
@@ -196,7 +196,7 @@ export function getBotReply(rawText: string, ctx: BotContext): BotReply {
     const lines = offers.map((o) => `• ${o.title}`).join("\n");
     return {
       text: isAr ? `العروض الحالية:\n${lines}` : `Here are our current offers:\n${lines}`,
-      quickReplies: isAr ? ["احسب التمويل", "احجز تجربة قيادة"] : ["Calculate finance", "Book a test drive"],
+      quickReplies: isAr ? ["احسب التمويل", "احجز تجربة قيادة"] : ["Calculate Finance", "Book a Test Drive"],
     };
   }
 

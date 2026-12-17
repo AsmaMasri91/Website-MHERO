@@ -38,7 +38,7 @@ export default function ShowroomsSection() {
             type="button"
             aria-pressed={filter === option}
             onClick={() => setFilter(option)}
-            className={`border px-4 py-2 text-xs font-semibold uppercase leading-[1.4] tracking-[2px] transition-colors ${
+            className={`border px-4 py-2 text-sm font-semibold leading-[1.4] transition-colors ${
               filter === option
                 ? "border-mhero-black bg-mhero-black text-white"
                 : "border-mhero-fog bg-white text-mhero-black hover:border-mhero-black"
@@ -81,7 +81,7 @@ export default function ShowroomsSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${t.getDirections}: ${name}`}
-                  className="link-underline mt-6 text-xs font-semibold uppercase tracking-[2px] text-mhero-black"
+                  className="link-underline mt-6 text-sm font-semibold text-mhero-black"
                 >
                   {t.getDirections} <span aria-hidden="true" className="inline-block rtl:rotate-180">→</span>
                 </a>

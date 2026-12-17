@@ -105,7 +105,7 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
             </dl>
             <div className="flex flex-wrap gap-4">
               <Link href="/contact#contact-form" className="btn-primary">
-                {ar ? "استفسر عن هذا الإكسسوار" : "Enquire about this accessory"}
+                {ar ? "استفسر عن هذا الإكسسوار" : "Enquire About This Accessory"}
               </Link>
               <Link href={`/models/test-drive?model=${model.slug}`} className="btn-outline">
                 {dict.common.bookTestDrive}
