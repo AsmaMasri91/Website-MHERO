@@ -21,13 +21,17 @@ export default function OffersPage() {
   return (
     <>
       <PageHero
-        tall
+        compact
         title={dict.offers.title}
         description={dict.offers.description}
         image={IMAGES.heroes.offersHero}
         imageLabel="MHERO current offers"
-        aside={<OffersHeroForm />}
       />
+      <section data-tone="tint" className="border-b border-mhero-fog bg-mhero-fog/20 py-10 lg:py-12">
+        <div className="container-mhero">
+          <OffersHeroForm />
+        </div>
+      </section>
       {offers.length === 0 ? (
         <NoOfferLive
           title={dict.offers.noOfferTitle}

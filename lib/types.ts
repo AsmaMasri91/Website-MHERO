@@ -101,6 +101,8 @@ export interface VehicleModel {
   currency: string;
   heroImageLabel: string;
   heroImage?: string;
+  /** Wide photo for the full-width page banner */
+  bannerImage?: string;
   gallery: string[];
   overview: string;
   specs: ModelSpecGroup[];

@@ -38,7 +38,7 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
   if (!item) notFound();
 
   const image = ACCESSORY_IMAGES[item.nameEn];
-  const heroImage = model.heroImage ?? "";
+  const heroImage = model.bannerImage ?? "";
   const others = all.filter((a) => a.slug !== item.slug);
   const fits = modelsOffering(item.slug);
   const kindLabel =

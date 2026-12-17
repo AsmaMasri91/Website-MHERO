@@ -67,7 +67,7 @@ export default function OffersHeroForm() {
   const o = dict.offers;
 
   return (
-    <div className="bg-white p-6 text-mhero-black sm:p-8">
+    <div className="text-mhero-black">
       {submitted ? (
         <div role="status" className="py-6 text-center">
           <h2 className="heading-3">{o.formSuccessTitle}</h2>
@@ -78,9 +78,9 @@ export default function OffersHeroForm() {
         </div>
       ) : (
         <>
-          <h2 className="heading-2">{o.formTitle}</h2>
-          <p className="mt-4 text-sm text-mhero-steel">{o.formSubtitle}</p>
-          <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-4 space-y-4">
+          <h2 className="heading-3">{o.formTitle}</h2>
+          <p className="mt-2 text-sm text-mhero-steel">{o.formSubtitle}</p>
+          <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-6 grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Field id="oh-name" label={dict.forms.fullName} error={errors.fullName?.message}>
               <input id="oh-name" autoComplete="name" placeholder="Enter your full name" className="input-field-light" {...register("fullName")} />
             </Field>
@@ -100,7 +100,7 @@ export default function OffersHeroForm() {
                 ))}
               </select>
             </Field>
-            <div>
+            <div className="self-center sm:col-span-2 lg:col-span-3">
               <label className="flex items-center gap-2 text-sm text-mhero-steel">
                 <input type="checkbox" className="checkbox-field-light shrink-0" {...register("consent")} />
                 <span>{o.formConsent}</span>
@@ -111,7 +111,7 @@ export default function OffersHeroForm() {
                 </p>
               )}
             </div>
-            <button type="submit" disabled={isSubmitting} className="btn-dark w-full py-4 disabled:opacity-60">
+            <button type="submit" disabled={isSubmitting} className="btn-dark w-full py-4 disabled:opacity-60 sm:col-span-2 lg:col-span-1">
               {isSubmitting ? dict.forms.sending : o.formSubmit}
             </button>
           </form>

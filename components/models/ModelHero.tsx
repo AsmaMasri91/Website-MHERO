@@ -20,8 +20,8 @@ export default function ModelHero({
 
   return (
     <section className="relative flex flex-col overflow-clip bg-mhero-black">
-      {model.heroImage ? (
-        <HeroImage src={model.heroImage} alt={model.heroImageLabel} />
+      {model.bannerImage ? (
+        <HeroImage src={model.bannerImage} alt={model.heroImageLabel} large />
       ) : (
         <div className="relative mt-20 aspect-[16/9] w-full lg:aspect-[12/5]">
           <PlaceholderImage label={model.heroImageLabel} aspect="aspect-auto" className="h-full w-full" />
@@ -58,7 +58,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.45 }}
-          className="mt-6 max-w-[640px] text-lg leading-[1.6] text-white"
+          className="mt-4 max-w-[480px] text-base leading-[1.6] text-white"
         >
           {d.heroSubcopy}
         </motion.p>

@@ -60,7 +60,7 @@ export default function HeroSlider() {
 
   return (
     <section
-      className="relative aspect-[2/3] w-full overflow-hidden sm:aspect-[4/3] lg:aspect-[12/5] bg-mhero-black"
+      className="relative h-[560px] w-full overflow-hidden md:h-[600px] lg:h-[min(720px,100svh)] bg-mhero-black"
       aria-roledescription="carousel"
       aria-label="Featured highlights"
     >
