@@ -159,7 +159,7 @@ export default function ModelDetailPage({
       {/* Final CTA */}
       <Section tone="tint" className="!bg-mhero-white text-center">
         <h2 className="heading-2 !text-center">
-          {locale === "ar" ? `جاهز لتجربة ${model.name}؟` : `Ready to experience ${model.name}?`}
+          {locale === "ar" ? `جاهز لتجربة ${model.name}؟` : `Ready to Experience ${model.name}?`}
         </h2>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link href="/models/test-drive" className="btn-primary">

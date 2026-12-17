@@ -5,10 +5,10 @@
  */
 export const OFFER_LANDING = {
   updated: "Offer details updated 21 September 2026.",
-  heroTitle: "0% finance on a MHERO for up to five years",
+  heroTitle: "0% Finance on a MHERO for Up to Five Years",
   heroBody:
     "Up to five years at 0% on selected MHERO I and MHERO II from Al Ghurair Mobility. No down payment, subject to bank approval, and nothing to pay for the first four months. Salaried buyers from AED 10,000 a month, through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank.",
-  sticky: { title: "0% finance for up to five years", meta: "Limited period offer · MHERO I and MHERO II · salaried, AED 10,000+" },
+  sticky: { title: "0% Finance for Up to Five Years", meta: "Limited period offer · MHERO I and MHERO II · salaried, AED 10,000+" },
   stats: [
     { value: "0%", label: "Interest or profit, for up to five years" },
     { value: "AED 0", label: "Down payment, subject to bank approval" },
@@ -17,7 +17,7 @@ export const OFFER_LANDING = {
   ],
   includes: {
     eyebrow: "The campaign",
-    title: "What the offer includes",
+    title: "What the Offer Includes",
     lede:
       "The MHERO offer in the UAE is 0% finance for up to five years on selected MHERO I and MHERO II from Al Ghurair Mobility, with no down payment subject to bank approval and nothing to pay until 2027.",
     rows: [
@@ -28,7 +28,7 @@ export const OFFER_LANDING = {
   },
   how: {
     eyebrow: "How it works",
-    title: "How “nothing to pay until 2027” works",
+    title: "How “Nothing to Pay Until 2027” Works",
     lede:
       "On this MHERO offer the first instalment falls four months after delivery, and the full price is then repaid over the 56 instalments left in the five-year term, so the total paid is unchanged.",
     start: "Delivery",
@@ -46,7 +46,7 @@ export const OFFER_LANDING = {
     title: "Eligibility",
     lede:
       "Salaried UAE nationals and expatriates earning AED 10,000 a month or more are eligible for the MHERO 0% finance offer, subject to bank approval.",
-    heading: "Four questions",
+    heading: "Four Questions",
     questions: [
       { key: "salaried", text: "Are you employed on a salary?" },
       { key: "salary", text: "Is your monthly salary AED 10,000 or more?" },
@@ -55,15 +55,15 @@ export const OFFER_LANDING = {
     ],
     yes: "Yes",
     no: "No",
-    resultHeading: "Your result",
+    resultHeading: "Your Result",
     placeholder: "Answer the four questions and the result appears here.",
-    passTitle: "You meet the published criteria",
+    passTitle: "You Meet the Published Criteria",
     passBank:
       "Your bank is already on the offer, so an application can start today. Final approval, the down payment and the exact schedule are the bank’s decision.",
     passNoBank:
       "The offer runs through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank. First Abu Dhabi Bank is being added.",
     passCta: "Get My Quote",
-    failTitle: "This offer is not the right one for you",
+    failTitle: "This Offer Is Not the Right One for You",
     failIntro: "On the published terms ",
     failReasons: {
       salaried: "it is open to salaried applicants",
@@ -75,10 +75,10 @@ export const OFFER_LANDING = {
   },
   calculator: {
     eyebrow: "The numbers",
-    title: "Monthly cost",
+    title: "Monthly Cost",
     lede:
       "At 0% the monthly instalment on a MHERO is the vehicle price divided by the number of instalments, 56 on a five-year agreement deferred by four months.",
-    setFigures: "Set your figures",
+    setFigures: "Set Your Figures",
     price: "Vehicle price in dirhams",
     term: "Term",
     first: "First payment",
@@ -93,7 +93,7 @@ export const OFFER_LANDING = {
       { value: 6, label: "After 6 months" },
       { value: 0, label: "Next month" },
     ],
-    result: "Your monthly instalment",
+    result: "Your Monthly Instalment",
     perMonth: "a month, across {n} instalments",
     perMonthInstead: "a month, across {n} instalments instead of {t}",
     down: "Down payment",
@@ -106,7 +106,7 @@ export const OFFER_LANDING = {
   },
   banks: {
     eyebrow: "Banks",
-    title: "Finance partners",
+    title: "Finance Partners",
     lede:
       "MHERO finance in the UAE runs through Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank, with First Abu Dhabi Bank joining. Approval, the down payment and the final schedule are decided by the bank.",
     list: [
@@ -118,22 +118,22 @@ export const OFFER_LANDING = {
   },
   faq: {
     eyebrow: "Good to know",
-    title: "Your questions answered",
+    title: "Your Questions Answered",
     items: [
-      ["How long does the 0% offer run?", "It is a limited period offer. The date is not fixed, so this page is the place to check whether it is still running."],
-      ["Does 0% mean the price goes up instead?", "No. The total you repay across the term is the price of the vehicle. This is a subvention arrangement, which means the profit the bank would normally charge is covered under that arrangement rather than moved into the price."],
-      ["What is the catch with nothing to pay until 2027?", "There is a mechanical detail worth knowing. The first instalment falls four months after delivery, and the full amount is then spread across the 56 instalments left rather than 60. Each instalment is therefore a little higher than price divided by 60, and the total is unchanged."],
-      ["Do I really pay nothing at all up front?", "A zero down payment is available subject to bank approval. If the bank does ask for one, that amount can be financed over up to two years with the same bank, so it still does not have to be paid up front."],
-      ["Which MHERO models are included?", "Selected MHERO I and MHERO II vehicles held in stock. The campaign image shows a MHERO II, but the terms cover both."],
-      ["Am I eligible as an expatriate?", "Yes. UAE nationals and expatriates are on the same terms. What matters is that you are salaried and earning AED 10,000 a month or more."],
-      ["Which banks can I use?", "Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank today. First Abu Dhabi Bank is being added."],
-      ["What if my salary is below AED 10,000?", "This offer will not work, but standard bank finance on a MHERO might. Send an enquiry and the team will tell you what is possible rather than leaving you to guess."],
-      ["Can I settle early?", "Early settlement is governed by your agreement with the bank, not by this offer. Ask the bank for its settlement terms before you sign."],
+      ["How Long Does the 0% Offer Run?", "It is a limited period offer. The date is not fixed, so this page is the place to check whether it is still running."],
+      ["Does 0% Mean the Price Goes Up Instead?", "No. The total you repay across the term is the price of the vehicle. This is a subvention arrangement, which means the profit the bank would normally charge is covered under that arrangement rather than moved into the price."],
+      ["What Is the Catch with Nothing to Pay Until 2027?", "There is a mechanical detail worth knowing. The first instalment falls four months after delivery, and the full amount is then spread across the 56 instalments left rather than 60. Each instalment is therefore a little higher than price divided by 60, and the total is unchanged."],
+      ["Do I Really Pay Nothing at All Up Front?", "A zero down payment is available subject to bank approval. If the bank does ask for one, that amount can be financed over up to two years with the same bank, so it still does not have to be paid up front."],
+      ["Which MHERO Models Are Included?", "Selected MHERO I and MHERO II vehicles held in stock. The campaign image shows a MHERO II, but the terms cover both."],
+      ["Am I Eligible as an Expatriate?", "Yes. UAE nationals and expatriates are on the same terms. What matters is that you are salaried and earning AED 10,000 a month or more."],
+      ["Which Banks Can I Use?", "Emirates NBD, Dubai Islamic Bank and Abu Dhabi Islamic Bank today. First Abu Dhabi Bank is being added."],
+      ["What If My Salary Is Below AED 10,000?", "This offer will not work, but standard bank finance on a MHERO might. Send an enquiry and the team will tell you what is possible rather than leaving you to guess."],
+      ["Can I Settle Early?", "Early settlement is governed by your agreement with the bank, not by this offer. Ask the bank for its settlement terms before you sign."],
     ] as [string, string][],
   },
   enquiry: {
     eyebrow: "Enquiries",
-    title: "Ask about this offer",
+    title: "Ask About This Offer",
     lede: "Leave your name and number. The MHERO team calls you back with the instalment for the vehicle you want.",
     trust: [
       ["10-year warranty*", "Unlimited kilometres"],
@@ -150,22 +150,22 @@ export const OFFER_LANDING = {
     email: "Email (optional)",
     quoteAttached: "Quote attached:",
     submit: "Call Me Back",
-    okTitle: "Request received",
+    okTitle: "Request Received",
     okBody: "Someone from the MHERO team will call you on the number you gave. If it is urgent, 800 MHERO reaches the showroom directly.",
     consent:
       "By sending this you agree to Al Ghurair Mobility contacting you about MHERO by phone, email or WhatsApp. No sales sequence, and your number is not passed to a third party.",
-    nextTitle: "What happens next",
+    nextTitle: "What Happens Next",
     next: [
       "A member of the team calls you back, not an automated sequence.",
       "You get the instalment for the exact vehicle, not a range.",
       "The bank application only starts once you have seen the numbers and said yes.",
     ],
-    callTitle: "Or just call",
+    callTitle: "Or Just Call",
     required: "Please fill in this field",
   },
   terms: {
     eyebrow: "The small print",
-    title: "Full terms and conditions",
+    title: "Full Terms and Conditions",
     lede: "Printed here rather than hidden behind a link, so nothing about it has to be taken on trust.",
     items: [
       "A subvention arrangement provides up to five years at 0% interest or profit on selected MHERO I and MHERO II vehicles.",

@@ -57,9 +57,9 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
 
   return (
     <>
-      <section className="relative flex flex-col overflow-clip bg-mhero-black lg:aspect-[12/5] lg:flex-row lg:items-end">
+      <section className="relative flex flex-col overflow-clip bg-mhero-black">
         {(image || heroImage) && <HeroImage src={image || heroImage} alt={item.name} />}
-        <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-32">
+        <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 lg:peer-data-[wide=true]:absolute lg:peer-data-[wide=true]:inset-x-0 lg:peer-data-[wide=true]:bottom-0 lg:peer-data-[wide=true]:pt-0">
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-white/70">
               <li><Link href="/" className="hover:text-white">MHERO UAE</Link></li>

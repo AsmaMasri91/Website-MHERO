@@ -19,16 +19,16 @@ export default function ModelHero({
   const d = model.detailPage;
 
   return (
-    <section className="relative flex flex-col overflow-clip bg-mhero-black lg:aspect-[12/5] lg:flex-row lg:items-end">
+    <section className="relative flex flex-col overflow-clip bg-mhero-black">
       {model.heroImage ? (
         <HeroImage src={model.heroImage} alt={model.heroImageLabel} />
       ) : (
-        <div className="absolute inset-0">
+        <div className="relative mt-20 aspect-[16/9] w-full lg:aspect-[12/5]">
           <PlaceholderImage label={model.heroImageLabel} aspect="aspect-auto" className="h-full w-full" />
         </div>
       )}
 
-      <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-28">
+      <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 lg:peer-data-[wide=true]:absolute lg:peer-data-[wide=true]:inset-x-0 lg:peer-data-[wide=true]:bottom-0 lg:peer-data-[wide=true]:pt-0">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -55,7 +55,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="heading-1 max-w-[720px] uppercase text-white"
+          className="heading-1 max-w-[720px] text-white"
         >
           {d.heroHeadline}
         </motion.h1>

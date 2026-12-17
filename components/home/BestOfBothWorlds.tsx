@@ -91,7 +91,7 @@ export default function BestOfBothWorlds() {
       {/* Car image with highlighted spec callout */}
       <Link
         href={`/models/${car.slug}`}
-        className="group relative mt-6 block overflow-hidden border border-white/10"
+        className="full-bleed group relative mt-6 block overflow-hidden border-y border-white/10"
       >
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-mhero-charcoal sm:aspect-[16/9] lg:aspect-[24/9] lg:max-h-[max(280px,calc(100dvh-21rem))]">
           <AnimatePresence mode="wait">

@@ -10,6 +10,7 @@
   body {
     @apply bg-white text-mhero-black antialiased;
     font-feature-settings: "ss01" 1;
+    overflow-x: clip;
   }
 
   input, select, textarea, button {
@@ -38,11 +39,11 @@
      Each size grows smoothly with the screen, from 360px to 1920px wide. */
   .heading-1 {
     @apply font-extrabold leading-[1.1] tracking-tight;
-    font-size: clamp(2rem, 1.423rem + 2.564vw, 4.5rem); /* 32-72px */
+    font-size: clamp(1.75rem, 1.39rem + 1.6vw, 3.25rem); /* 28-52px */
   }
   .heading-2 {
     @apply font-bold leading-[1.2] tracking-tight;
-    font-size: clamp(1.5rem, 1.212rem + 1.282vw, 2.75rem); /* 24-44px */
+    font-size: clamp(1.5rem, 1.32rem + 0.8vw, 2.25rem); /* 24-36px */
   }
   .heading-3 {
     @apply font-bold leading-[1.3];
@@ -54,6 +55,12 @@
   }
   .heading-label {
     @apply text-xs font-semibold uppercase leading-[1.4] tracking-widest2 md:text-sm;
+  }
+
+  /* Edge to edge from inside a container. */
+  .full-bleed {
+    width: 100vw;
+    margin-inline-start: calc(50% - 50vw);
   }
 
   .container-mhero {

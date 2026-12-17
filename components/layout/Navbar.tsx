@@ -64,7 +64,6 @@ export default function Navbar() {
 
   const discoverLinks = [
     { label: dict.nav.discoverLinks.about, href: "/discover/about" },
-    { label: dict.afterSales.bookService, href: "/after-sales/book-service" },
     { label: dict.nav.discoverLinks.news, href: "/discover/news" },
     { label: dict.nav.discoverLinks.blog, href: "/discover/blog" },
   ];

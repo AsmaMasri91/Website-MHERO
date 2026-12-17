@@ -94,7 +94,7 @@ const en = {
     rangeTitle: "The Full Range. Zero Compromise.",
     rangeDescription:
       "Every MHERO is engineered from the ground up for power, precision, and presence.",
-    bestOfBothTitle: "The best of both worlds, delivered.",
+    bestOfBothTitle: "The Best of Both Worlds, Delivered.",
     bestOfBoth: {
       maxPower: "Max Power",
       combinedRange: "Combined Range",
@@ -246,7 +246,7 @@ const en = {
     howItWorks: "How it works",
     enquire: "Enquire About This Offer",
     stickyLabel: "Offer",
-    noOfferTitle: "No offer is live right now",
+    noOfferTitle: "No Offer Is Live Right Now",
     noOfferBody: "Our current promotion has ended. Leave your details and we will tell you first when the next MHERO offer launches.",
     noOfferRegister: "Register Interest",
     noOfferModels: "Explore Models",
@@ -413,23 +413,23 @@ const en = {
     title: "Frequently Asked Questions",
     items: [
       {
-        q: "How do I book a test drive?",
+        q: "How Do I Book a Test Drive?",
         a: "You can book a test drive from any model page or via the dedicated Book a Test Drive page under the Models menu. Fill in your details and our team will confirm your appointment within 24 hours.",
       },
       {
-        q: "What financing options are available?",
+        q: "What Financing Options Are Available?",
         a: "MHERO offers financing through approved partners, with options ranging from standard installment plans to limited-time 0% interest offers. Use our Finance Calculator to estimate your monthly payment.",
       },
       {
-        q: "Do pre-owned MHERO vehicles come with a warranty?",
+        q: "Do Pre-owned MHERO Vehicles Come with a Warranty?",
         a: "Yes, all certified pre-owned MHERO vehicles are multi-point inspected and backed by a limited warranty. Specific coverage details are available on each vehicle's detail page.",
       },
       {
-        q: "How often should I service my MHERO?",
+        q: "How Often Should I Service My MHERO?",
         a: "Scheduled maintenance intervals vary by model and usage. Your MHERO's onboard system will notify you when a service is due, and you can book an appointment directly through the After Sales page.",
       },
       {
-        q: "Can I trade in my current vehicle?",
+        q: "Can I Trade in My Current Vehicle?",
         a: "Yes, trade-ins are accepted regardless of make or model. Visit an MHERO showroom for a valuation, or ask about our current trade-in bonus offer.",
       },
     ],
@@ -486,7 +486,7 @@ const en = {
     responseNote: "We typically respond within one business day. For urgent matters, call",
     countryCode: "Country code",
     emailSubject: "Website enquiry",
-    draftTitle: "Finish in your email app",
+    draftTitle: "Finish in Your Email App",
     draftBody: "We've prepared an email with your details. Press Send in your email app so our team receives your message.",
     draftFallback: "Nothing opened? Email us at",
     editDetails: "Edit Details",
@@ -522,7 +522,7 @@ const en = {
     selectTime: "Select Time",
     selectServices: "Select Services",
     chooseModel: "Choose a Model",
-    existingCustomerQuestion: "Are you an existing customer?",
+    existingCustomerQuestion: "Are You an Existing Customer?",
     existingCustomerHint: "Existing customers only need to confirm their phone number.",
     autoPopulateHint: "Your name, email and location will be auto-populated from your MHERO profile.",
     booking: "Booking…",
@@ -580,7 +580,7 @@ const en = {
     verifying: "Verifying…",
     sendOtp: "Send OTP",
     sendingOtp: "Sending…",
-    otpEnterTitle: "Enter the OTP sent to your mobile number",
+    otpEnterTitle: "Enter the OTP Sent to Your Mobile Number",
     otpPlaceholder: "6-digit code",
     verifyOtp: "Verify OTP",
     verifyingOtp: "Verifying…",
@@ -715,7 +715,7 @@ const en = {
     title: "Register Interest",
   },
   showrooms: {
-    title: "Showrooms and service centre in the Emirates",
+    title: "Showrooms and Service Centre in the Emirates",
     description: "Visit an MHERO by Al Ghurair showroom for a private consultation or a test drive, or our service centre for aftersales support.",
     callPrefix: "Call",
     getDirections: "Get Directions",

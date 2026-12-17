@@ -30,31 +30,25 @@ export default function PageHero({
   actions?: ReactNode;
   /** Figma "Hero/Page" layout: larger white description. */
   compact?: boolean;
-  /** Offers hero with the form aside: the photo sits above the title. */
+  /** Offers hero with the form aside: the text never overlays the photo. */
   tall?: boolean;
 }) {
   return (
-    <section
-      className={`relative flex flex-col overflow-clip bg-mhero-black ${
-        tall ? "" : "lg:aspect-[12/5] lg:flex-row lg:items-end"
-      }`}
-    >
-      {!tall &&
-        (image ? (
-          <HeroImage src={image} alt={imageLabel} />
-        ) : (
-          <div className="absolute inset-0">
-            <PlaceholderImage label={imageLabel} aspect="aspect-auto" className="h-full w-full" />
-          </div>
-        ))}
+    <section className="relative flex flex-col overflow-clip bg-mhero-black">
+      {image ? (
+        <HeroImage src={image} alt={imageLabel} />
+      ) : (
+        <div className="relative mt-20 aspect-[16/9] w-full lg:aspect-[12/5]">
+          <PlaceholderImage label={imageLabel} aspect="aspect-auto" className="h-full w-full" />
+        </div>
+      )}
 
       <div
-        className={`container-mhero relative pb-12 text-white lg:pb-16 ${
-          tall ? "pt-28" : "pt-6 lg:pt-32"
+        className={`container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 ${
+          tall ? "" : "lg:peer-data-[wide=true]:absolute lg:peer-data-[wide=true]:inset-x-0 lg:peer-data-[wide=true]:bottom-0 lg:peer-data-[wide=true]:pt-0"
         } ${aside ? "grid items-end gap-10 lg:grid-cols-[1fr_440px] lg:gap-16" : ""}`}
       >
         <div>
-        {tall && image && <HeroImage src={image} alt={imageLabel} inline />}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}

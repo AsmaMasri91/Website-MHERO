@@ -27,7 +27,7 @@ export default function HotspotFeature({
   };
 
   return (
-    <div className="relative aspect-[16/9] w-full overflow-hidden bg-mhero-charcoal">
+    <div className="full-bleed relative aspect-[16/9] overflow-hidden bg-mhero-charcoal">
       {image ? (
         <Image src={image} alt={imageLabel} fill className="object-cover" priority />
       ) : (
