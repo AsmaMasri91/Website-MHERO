@@ -129,7 +129,7 @@ export default function Navbar() {
         </Link>
 
         {/* Nav links (right) */}
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-8 xl:flex" aria-label="Primary">
           <div
             className="group relative flex h-20 items-center"
             data-nav-dropdown
@@ -177,10 +177,40 @@ export default function Navbar() {
               />
             </Link>
           ))}
+
+          {/* Discover dropdown: opens on hover and on keyboard focus */}
+          <div className="group relative flex h-20 items-center">
+            <button
+              type="button"
+              aria-haspopup="true"
+              className="flex items-center gap-2 text-sm font-medium text-white/90 transition-colors hover:text-white"
+            >
+              {dict.footer.discover}
+              <ChevronDown />
+            </button>
+            <span
+              className={`absolute inset-x-0 bottom-0 h-0.5 origin-center bg-[#8fb5a6] transition-transform duration-300 group-hover:scale-x-100 ${
+                discoverLinks.some((l) => isActive(l.href)) ? "scale-x-100" : "scale-x-0"
+              }`}
+            />
+            <div className="invisible absolute start-0 top-full min-w-[220px] border border-white/10 bg-mhero-charcoal py-2 opacity-0 shadow-2xl transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              {discoverLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => e.currentTarget.blur()}
+                  aria-current={isActive(link.href) ? "page" : undefined}
+                  className="block px-6 py-3 text-sm font-medium text-white/80 transition-colors hover:bg-white/5 hover:text-white"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </nav>
 
         {/* Right cluster: search, language, book a test drive */}
-        <div className="hidden items-center gap-4 lg:flex">
+        <div className="hidden items-center gap-4 xl:flex">
           <SearchBox />
           <LanguageToggle />
           <Link href="/models/test-drive" className="btn-primary">
@@ -189,7 +219,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile menu button (right on mobile) */}
-        <div className="flex items-center gap-1 lg:hidden">
+        <div className="flex items-center gap-1 xl:hidden">
           <SearchBox />
           <button
             className="flex items-center gap-2 p-2 text-white"
@@ -212,7 +242,7 @@ export default function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[60] overflow-y-auto bg-mhero-black lg:hidden"
+            className="fixed inset-0 z-[60] overflow-y-auto bg-mhero-black xl:hidden"
           >
             <div className="container-mhero flex h-20 items-center justify-between">
               <Image

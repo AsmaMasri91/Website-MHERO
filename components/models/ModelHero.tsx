@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
+import HeroImage from "@/components/ui/HeroImage";
 import { formatCurrency } from "@/lib/financeMath";
 import { VehicleModel } from "@/lib/types";
 import { Dictionary } from "@/lib/i18n";
@@ -19,32 +19,16 @@ export default function ModelHero({
   const d = model.detailPage;
 
   return (
-    <section className="relative flex aspect-[3/4] items-end overflow-clip bg-mhero-black sm:aspect-[4/3] lg:aspect-[16/9]">
-      <motion.div
-        initial={{ opacity: 0, scale: 1.08 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute inset-0 h-full w-full"
-      >
-        {model.heroImage ? (
-          <Image
-            src={model.heroImage}
-            alt={model.heroImageLabel}
-            fill
-            priority
-            className="object-cover"
-          />
-        ) : (
-          <PlaceholderImage
-            label={model.heroImageLabel}
-            aspect="aspect-auto"
-            className="h-full w-full"
-          />
-        )}
-      </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-b from-black/5 to-black/85" />
+    <section className="relative flex flex-col overflow-clip bg-mhero-black lg:aspect-[12/5] lg:flex-row lg:items-end">
+      {model.heroImage ? (
+        <HeroImage src={model.heroImage} alt={model.heroImageLabel} />
+      ) : (
+        <div className="absolute inset-0">
+          <PlaceholderImage label={model.heroImageLabel} aspect="aspect-auto" className="h-full w-full" />
+        </div>
+      )}
 
-      <div className="container-mhero relative pb-24 text-white">
+      <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-28">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -71,7 +55,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="heading-1 max-w-[900px] uppercase text-white"
+          className="heading-1 max-w-[720px] uppercase text-white"
         >
           {d.heroHeadline}
         </motion.h1>
@@ -79,7 +63,7 @@ export default function ModelHero({
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.45 }}
-          className="mt-6 max-w-[680px] text-lg leading-[1.6] text-white"
+          className="mt-6 max-w-[640px] text-lg leading-[1.6] text-white"
         >
           {d.heroSubcopy}
         </motion.p>

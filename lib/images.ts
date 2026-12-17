@@ -33,7 +33,7 @@ export const IMAGES = {
     accessoryTowing: "/images/models/accessory-towing.webp",
     cabinPremium: "/images/models/cabin-premium.webp",
     mhero1BestOfBoth: "/images/models/mhero-1-best-of-both.webp",
-    mhero1Campaign: "/images/models/mhero-1-campaign-trim.png",
+    mhero1Campaign: "/images/models/mhero-1-campaign-trim-i.png",
     mhero2BestOfBoth: "/images/models/mhero-2-best-of-both.webp",
     mhero2Campaign: "/images/models/mhero-2-campaign-trim.png",
     serviceMaintenance: "/images/models/service-maintenance.webp",

@@ -40,10 +40,10 @@ export default function HotspotFeature({
           onClick={() => setActiveIndex(i)}
           aria-label={f.title}
           style={{ left: `${f.x}%`, top: `${f.y}%` }}
-          className="group absolute flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+          className="group absolute flex h-8 w-8 sm:h-14 sm:w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
         >
-          <span className="absolute h-14 w-14 animate-ping rounded-full bg-white/40" />
-          <span className="relative flex h-11 w-11 items-center justify-center rounded-full bg-white text-mhero-black shadow-lg transition-transform group-hover:scale-110">
+          <span className="absolute h-8 w-8 sm:h-14 sm:w-14 animate-ping rounded-full bg-white/40" />
+          <span className="relative flex h-7 w-7 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-white text-mhero-black shadow-lg transition-transform group-hover:scale-110">
             <PlusIcon />
           </span>
         </button>

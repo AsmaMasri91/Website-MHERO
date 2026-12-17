@@ -8,7 +8,7 @@
     "startingPrice": 339900,
     "currency": "AED",
     "heroImageLabel": "MHERO I — Hero",
-    "heroImage": "/images/models/mhero-1-campaign-trim.png",
+    "heroImage": "/images/models/mhero-1-campaign-trim-i.png",
     "gallery": [
       "Front three-quarter view",
       "Rear profile in motion",
@@ -166,29 +166,29 @@
       "highlightsTitle": "Tap To Discover",
       "highlights": [
         {
-          "x": 60,
+          "x": 54,
           "y": 30,
           "imageLabel": "MHERO I front sunroof detail",
           "title": "Front & Rear Sunroof",
           "body": "Two sunroofs flood the cabin with natural light, and close on demand to cut glare and keep the cabin cool in every season."
         },
         {
-          "x": 33,
-          "y": 50,
+          "x": 57,
+          "y": 52,
           "imageLabel": "MHERO I headlight detail",
           "title": "Signature Light Bar",
           "body": "Striking LED headlights, adorned with a band of light, amplify the bold presence and make MHERO I unmistakable after dark."
         },
         {
-          "x": 41,
-          "y": 62,
+          "x": 74,
+          "y": 56,
           "imageLabel": "MHERO I grille detail",
           "title": "Adaptive Grille Shutters",
           "body": "Aerodynamic active grille shutters open and close automatically to balance cooling and efficiency across every terrain."
         },
         {
-          "x": 53,
-          "y": 80,
+          "x": 45,
+          "y": 81,
           "imageLabel": "MHERO I forged alloy wheel detail",
           "title": "22\" Forged Alloy Wheels",
           "body": "Forged for strength and finished for presence, the 22-inch alloy wheels are built to handle everything from tarmac to trail."
@@ -551,29 +551,29 @@
       "highlightsTitle": "Tap To Discover",
       "highlights": [
         {
-          "x": 60,
-          "y": 30,
+          "x": 52,
+          "y": 32,
           "imageLabel": "MHERO II panoramic roof detail",
           "title": "Panoramic Roof",
           "body": "A panoramic sunroof with a powered sunshade brings more light into the cabin and enhances the feeling of space."
         },
         {
-          "x": 33,
-          "y": 50,
+          "x": 51,
+          "y": 49,
           "imageLabel": "MHERO II headlight detail",
           "title": "A Sharper Light Signature",
           "body": "LED front headlamps, rear combination taillights, and a high-mounted brake light give MHERO II a distinctive presence on the road."
         },
         {
-          "x": 41,
-          "y": 62,
+          "x": 39,
+          "y": 43,
           "imageLabel": "MHERO II grille and mirror detail",
           "title": "Details With Distinction",
           "body": "An illuminated grille and frameless exterior mirrors add refinement to a design that already stands apart."
         },
         {
-          "x": 53,
-          "y": 80,
+          "x": 45,
+          "y": 68,
           "imageLabel": "MHERO II aerodynamic alloy wheel detail",
           "title": "20\" Aerodynamic Alloy Wheels",
           "body": "Aerodynamically profiled alloy wheels cut drag without cutting presence, tuned for both city streets and open road."
@@ -885,29 +885,29 @@
       "highlightsTitle": "Tap To Discover",
       "highlights": [
         {
-          "x": 60,
-          "y": 30,
+          "x": 52,
+          "y": 32,
           "imageLabel": "MHERO II Terrain panoramic roof detail",
           "title": "Panoramic Roof",
           "body": "A panoramic sunroof with a powered sunshade brings more light into the cabin and enhances the feeling of space."
         },
         {
-          "x": 33,
-          "y": 50,
+          "x": 51,
+          "y": 49,
           "imageLabel": "MHERO II Terrain headlight detail",
           "title": "A Sharper Light Signature",
           "body": "LED front headlamps, rear combination taillights, and a high-mounted brake light give MHERO II - Terrain a distinctive presence on the road."
         },
         {
-          "x": 41,
-          "y": 62,
+          "x": 39,
+          "y": 43,
           "imageLabel": "MHERO II Terrain grille and mirror detail",
           "title": "Details With Distinction",
           "body": "An illuminated grille and frameless exterior mirrors add refinement to a design that already stands apart."
         },
         {
-          "x": 53,
-          "y": 80,
+          "x": 45,
+          "y": 68,
           "imageLabel": "MHERO II Terrain all-terrain alloy wheel detail",
           "title": "20\" All-Terrain Alloy Wheels",
           "body": "All-terrain alloy wheels cut drag without cutting presence, tuned for both city streets and open road."

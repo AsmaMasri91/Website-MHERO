@@ -11,7 +11,7 @@ Sizes are the on-screen boxes measured at 1440px and 375px wide. "Too small" mea
 | `best-of-both-mhero-2.webp` | 1328×747 | 16:9 | 327×184 | 2752×1536 | OK | MHERO II |
 | `gallery/blog-battery-care.webp` | 425×318 | 4:3 | 325×244 | 1080×664 | OK | Blog |
 | `gallery/blog-design-philosophy.webp` | 425×318 | 4:3 | 325×244 | 1200×1001 | OK | Blog |
-| `gallery/blog-life-with-mhero.webp` | 1440×640, 425×318 | 9:4, 4:3 | 375×500, 325×244 | 1200×800 | Too small | News, Blog |
+| `gallery/blog-life-with-mhero.webp` | 780×520, 425×318 | 3:2, 4:3 | 375×250, 325×244 | 1200×800 | OK | News, Blog |
 | `gallery/mhero-photo-04.webp` | 663×663, 312×234 | 1:1, 4:3 | 325×325, 150×112 | 2600×1734 | OK | Model pages |
 | `gallery/mhero-photo-08.webp` | 312×234 | 4:3 | 150×112 | 1080×720 | OK | MHERO I |
 | `gallery/mhero-photo-09.webp` | 663×663 | 1:1 | 325×325 | 2000×1333 | OK | About |
@@ -36,19 +36,19 @@ Sizes are the on-screen boxes measured at 1440px and 375px wide. "Too small" mea
 | `gallery/mhero-photo-42.webp` | 208×208, 490×368 | 1:1, 4:3 | 156×156, 325×244 | 1380×848 | OK | Home, Pre-Owned |
 | `gallery/mhero-photo-45.webp` | 490×368 | 4:3 | 325×244 | 2000×2000 | OK | Pre-Owned |
 | `gallery/night-exterior.webp` | 1328×569 | 21:9 | 327×140 | 2000×1333 | OK | About |
-| `heroes/about-hero.webp` | 1440×640 | 9:4 | 375×500 | 2000×1125 | OK | About |
-| `heroes/after-sales-hero.webp` | 1440×640 | 9:4 | 375×500 | 2000×1669 | OK | After Sales |
-| `heroes/blog-hero.webp` | 1440×640 | 9:4 | 375×500 | 2000×1333 | OK | Blog |
-| `heroes/book-service-hero.webp` | 1440×640 | 9:4 | 375×500 | 1080×754 | Too small | Book a Service |
-| `heroes/contact-hero.webp` | 1440×640 | 9:4 | 375×500 | 2922×1586 | OK | Contact, Compare |
+| `heroes/about-hero.webp` | 925×520 | 16:9 | 375×211 | 2000×1125 | OK | About |
+| `heroes/after-sales-hero.webp` | 623×520 | 1.20:1 | 375×313 | 2000×1669 | OK | After Sales |
+| `heroes/blog-hero.webp` | 780×520 | 3:2 | 375×250 | 2000×1333 | OK | Blog |
+| `heroes/book-service-hero.webp` | 745×520 | 1.43:1 | 375×262 | 1080×754 | OK | Book a Service |
+| `heroes/contact-hero.webp` | 957×520 | 1.84:1 | 375×203 | 2922×1586 | OK | Contact, Compare |
 | `heroes/heroes-h1.png` | 1440×810 | 16:9 | 375×211 | 1504×846 | OK | About |
 | `heroes/heroes-h2.png` | 1440×810 | 16:9 | 375×211 | 1504×846 | OK | About |
 | `heroes/heroes-h3.png` | 1440×810 | 16:9 | 375×211 | 1504×855 | OK | About |
 | `heroes/heroes-h4.png` | 1440×810 | 16:9 | 375×211 | 1504×846 | OK | About |
-| `heroes/legal-hero.webp` | 1440×640 | 9:4 | 375×500 | 2000×2000 | OK | Pre-Owned, legal |
-| `heroes/models-hero.png` | 1440×640 | 9:4 | 375×500 | 1280×720 | Too small | Models |
-| `heroes/offers-hero.webp` | 1440×836, 1440×640 | 1.72:1, 9:4 | 375×1025, 375×631 | 2000×1086 | OK | Offers |
-| `heroes/test-drive-hero.webp` | 1440×640 | 9:4 | 375×500 | 1600×1068 | OK | Test Drive |
+| `heroes/legal-hero.webp` | 520×520 | 1:1 | 375×375 | 2000×2000 | OK | Pre-Owned, legal |
+| `heroes/models-hero.png` | 924×520 | 16:9 | 375×211 | 1280×720 | OK | Models |
+| `heroes/offers-hero.webp` | 824×447, 958×520 | 1.84:1 | 327×177, 375×203 | 2000×1086 | OK | Offers |
+| `heroes/test-drive-hero.webp` | 779×520 | 3:2 | 375×250 | 1600×1068 | OK | Test Drive |
 | `mhero-1-colour-racing-green.webp` | 1152×648 | 16:9 | 327×245 | 1916×1277 | OK | MHERO I |
 | `mhero-2-colour-clouds-white.png` | 1152×648 | 16:9 | 327×245 | 2302×818 | OK | MHERO II |
 | `mhero-logo.png` | 238×48, 278×56 | 4.96:1 | 278×56 | 392×79 | OK | All pages |
@@ -57,12 +57,12 @@ Sizes are the on-screen boxes measured at 1440px and 375px wide. "Too small" mea
 | `models/accessory-roof-platform.webp` | 312×234 | 4:3 | 150×112 | 1200×800 | OK | Model pages |
 | `models/accessory-roof-rack.webp` | 312×234 | 4:3 | 150×112 | 1200×675 | OK | MHERO II, Accessory |
 | `models/accessory-towing.webp` | 312×234 | 4:3 | 150×112 | 1200×800 | OK | MHERO II, Accessory |
-| `models/cabin-premium.webp` | 1056×594, 1440×640 | 16:9, 9:4 | 327×436, 375×500 | 1800×1200 | OK | Model pages, Finance |
+| `models/cabin-premium.webp` | 1056×594, 780×520 | 16:9, 3:2 | 327×436, 375×250 | 1800×1200 | OK | Model pages, Finance |
 | `models/mhero-1-best-of-both.webp` | 1328×747 | 16:9 | 327×184 | 474×316 | Too small | MHERO I |
-| `models/mhero-1-campaign-trim.png` | 1440×810, 733×412, 440×440, 427×427, 425×425 | 16:9, 1:1 | 375×644, 327×327, 325×325 | 1223×1264 | Too small | Menu, Home, Models, hero, tools |
-| `models/mhero-2-campaign-trim.png` | 1440×810, 1440×640, 427×427, 425×425 | 16:9, 9:4, 1:1 | 375×713, 375×500, 327×327, 325×325 | 1188×1194 | Too small | Menu, Home, Models, hero, tools |
+| `models/mhero-1-campaign-trim.png` | 618×640, 733×412, 440×440, 427×427, 425×425 | 0.97:1, 16:9, 1:1 | 375×387, 327×327, 325×325 | 1223×1264 | OK | Menu, Home, Models, hero, tools |
+| `models/mhero-2-campaign-trim.png` | 637×640, 517×520, 427×427, 425×425 | 1:1 | 375×377, 327×327, 325×325 | 1188×1194 | OK | Menu, Home, Models, hero, tools |
 | `models/service-maintenance.webp` | 312×234, 425×239 | 4:3, 16:9 | 325×244, 325×183 | 1000×1000 | OK | After Sales, Contact |
 | `models/service-software.webp` | 312×234 | 4:3 | 325×244 | 1000×750 | OK | After Sales |
 | `models/x700-coming-soon-desert.webp` | 425×425 | 1:1 | 325×325 | 1440×1440 | OK | Home, Models, menu |
 | `offers/mhero-0-percent-5-years-mhero2.png` | 646×646 | 1:1 | 325×325 | 1702×1698 | OK | Offers |
-| `offers/mhero-0-percent-5-years.png` | 1440×810, 646×646, 518×518 | 16:9, 1:1 | 375×667, 325×325 | 1702×1700 | OK | Home slider, Offers |
+| `offers/mhero-0-percent-5-years.png` | 1440×720, 646×646, 518×518 | 2:1, 1:1 | 375×667, 325×325 | 1702×1700 | OK | Home slider, Offers |

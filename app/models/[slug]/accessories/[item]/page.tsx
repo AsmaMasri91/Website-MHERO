@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import HeroImage from "@/components/ui/HeroImage";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import modelsData from "@/data/models.json";
@@ -56,12 +57,9 @@ export default function AccessoryPage({ params }: { params: { slug: string; item
 
   return (
     <>
-      <section className="relative flex aspect-[3/4] items-end sm:aspect-[16/9] lg:aspect-[9/4] overflow-clip bg-mhero-black">
-        {(image || heroImage) && (
-          <Image src={image || heroImage} alt={item.name} fill priority className="object-cover" />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-black/20" />
-        <div className="container-mhero relative pb-16 pt-32 text-white">
+      <section className="relative flex flex-col overflow-clip bg-mhero-black lg:aspect-[12/5] lg:flex-row lg:items-end">
+        {(image || heroImage) && <HeroImage src={image || heroImage} alt={item.name} />}
+        <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-32">
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-white/70">
               <li><Link href="/" className="hover:text-white">MHERO UAE</Link></li>

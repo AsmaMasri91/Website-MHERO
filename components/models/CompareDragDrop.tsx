@@ -124,10 +124,6 @@ export default function CompareDragDrop() {
     label: dict.models.pricingAndBody,
     rows: [
       {
-        label: dict.models.variant,
-        values: entries.map((e) => (e ? variantOf(e)?.name ?? null : null)),
-      },
-      {
         label: dict.models.colourLabel,
         values: entries.map((e) => (e ? colourOf(e)?.name ?? null : null)),
       },

@@ -60,7 +60,7 @@ export default function HeroSlider() {
 
   return (
     <section
-      className="relative aspect-[9/16] w-full overflow-hidden sm:aspect-[4/3] lg:aspect-[16/9] bg-mhero-black"
+      className="relative aspect-[2/3] w-full overflow-hidden sm:aspect-[4/3] lg:aspect-[12/5] bg-mhero-black"
       aria-roledescription="carousel"
       aria-label="Featured highlights"
     >
@@ -76,7 +76,7 @@ export default function HeroSlider() {
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/35 to-black/10" />
 
-      <div className="container-mhero relative flex h-full flex-col justify-end pb-24 pt-32 md:justify-center md:pb-0">
+      <div className="container-mhero relative flex h-full flex-col justify-end pb-24 pt-24 md:justify-center md:pb-0 lg:pt-20">
         <AnimatePresence mode="wait">
           <motion.div
             key={index}
