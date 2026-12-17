@@ -36,7 +36,7 @@ export default function PageHero({
   return (
     <section className="relative flex flex-col overflow-clip bg-mhero-black">
       {image ? (
-        <HeroImage src={image} alt={imageLabel} />
+        <HeroImage src={image} alt={imageLabel} overlay={!tall} />
       ) : (
         <div className="relative mt-20 aspect-[16/9] w-full lg:aspect-[12/5]">
           <PlaceholderImage label={imageLabel} aspect="aspect-auto" className="h-full w-full" />
@@ -45,7 +45,7 @@ export default function PageHero({
 
       <div
         className={`container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 ${
-          tall ? "" : "lg:peer-data-[wide=true]:absolute lg:peer-data-[wide=true]:inset-x-0 lg:peer-data-[wide=true]:bottom-0 lg:peer-data-[wide=true]:pt-0"
+          tall ? "" : "md:absolute md:inset-x-0 md:bottom-0 md:pt-0"
         } ${aside ? "grid items-end gap-10 lg:grid-cols-[1fr_440px] lg:gap-16" : ""}`}
       >
         <div>

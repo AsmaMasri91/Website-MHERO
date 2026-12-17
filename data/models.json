@@ -8,7 +8,7 @@
     "startingPrice": 339900,
     "currency": "AED",
     "heroImageLabel": "MHERO I — Hero",
-    "heroImage": "/images/models/mhero-1-campaign-trim-i.png",
+    "heroImage": "/images/models/mhero-1-campaign-trim-s.png",
     "gallery": [
       "Front three-quarter view",
       "Rear profile in motion",
@@ -393,7 +393,7 @@
     "startingPrice": 239900,
     "currency": "AED",
     "heroImageLabel": "MHERO II — Hero",
-    "heroImage": "/images/models/mhero-2-campaign-trim.png",
+    "heroImage": "/images/models/mhero-2-campaign-trim-s.png",
     "gallery": [
       "Front three-quarter studio shot",
       "Side profile silhouette",
@@ -727,7 +727,7 @@
     "startingPrice": 199900,
     "currency": "AED",
     "heroImageLabel": "MHERO II Terrain — Hero",
-    "heroImage": "/images/models/mhero-2-campaign-trim.png",
+    "heroImage": "/images/models/mhero-2-campaign-trim-s.png",
     "gallery": [
       "Front three-quarter studio shot",
       "Side profile silhouette",

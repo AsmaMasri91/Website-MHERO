@@ -28,7 +28,7 @@ export default function ModelHero({
         </div>
       )}
 
-      <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 lg:peer-data-[wide=true]:absolute lg:peer-data-[wide=true]:inset-x-0 lg:peer-data-[wide=true]:bottom-0 lg:peer-data-[wide=true]:pt-0">
+      <div className="container-mhero relative pb-12 pt-6 text-white lg:pb-16 lg:pt-12 md:absolute md:inset-x-0 md:bottom-0 md:pt-0">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -37,19 +37,14 @@ export default function ModelHero({
           <Breadcrumbs current={model.name} />
         </motion.div>
         {model.powertrain && (
-          <motion.div
+          <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-            className="mb-6 inline-flex items-stretch border border-white"
+            className="mb-4 text-xs font-semibold uppercase leading-[1.4] tracking-[3px] text-white/70"
           >
-            <span className="flex items-center justify-center bg-mhero-primary px-4 py-2 text-xs font-semibold uppercase leading-none tracking-[3px] text-mhero-black">
-              {model.powertrain}
-            </span>
-            <span className="flex items-center px-4 py-2 text-sm leading-none text-white">
-              {dict.models.powertrainNames[model.powertrain]}
-            </span>
-          </motion.div>
+            {model.powertrain} · {dict.models.powertrainNames[model.powertrain]}
+          </motion.p>
         )}
         <motion.h1
           initial={{ opacity: 0, y: 24 }}

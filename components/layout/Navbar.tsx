@@ -277,7 +277,7 @@ export default function Navbar() {
                     >
                       {link.label}
                       {powertrainBySlug[link.href.split("/").pop() ?? ""] && (
-                        <span className="bg-[#8fb5a6] px-2 py-0.5 text-xs font-bold tracking-widest2 text-mhero-black">
+                        <span className="text-xs font-semibold uppercase leading-[1.4] tracking-[3px] opacity-70">
                           {powertrainBySlug[link.href.split("/").pop() ?? ""]}
                         </span>
                       )}

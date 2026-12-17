@@ -39,19 +39,19 @@
      Each size grows smoothly with the screen, from 360px to 1920px wide. */
   .heading-1 {
     @apply font-extrabold leading-[1.1] tracking-tight;
-    font-size: clamp(1.75rem, 1.39rem + 1.6vw, 3.25rem); /* 28-52px */
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2.5rem); /* 24-40px */
   }
   .heading-2 {
     @apply font-bold leading-[1.2] tracking-tight;
-    font-size: clamp(1.5rem, 1.32rem + 0.8vw, 2.25rem); /* 24-36px */
+    font-size: clamp(1.25rem, 1.11rem + 0.6vw, 1.75rem); /* 20-28px */
   }
   .heading-3 {
     @apply font-bold leading-[1.3];
-    font-size: clamp(1.25rem, 1.135rem + 0.513vw, 1.75rem); /* 20-28px */
+    font-size: clamp(1.125rem, 1.05rem + 0.32vw, 1.375rem); /* 18-22px */
   }
   .heading-4 {
     @apply font-bold leading-[1.35];
-    font-size: clamp(1rem, 0.942rem + 0.256vw, 1.25rem); /* 16-20px */
+    font-size: clamp(1rem, 0.97rem + 0.13vw, 1.125rem); /* 16-18px */
   }
   .heading-label {
     @apply text-xs font-semibold uppercase leading-[1.4] tracking-widest2 md:text-sm;
